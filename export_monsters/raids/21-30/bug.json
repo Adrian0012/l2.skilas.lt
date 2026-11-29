@@ -1,0 +1,132 @@
+[
+    {
+        "id": 25360,
+        "name": "Tiger Hornet",
+        "level": 26,
+        "type": "RaidBoss",
+        "race": "Bug",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 80.5847458431164,
+            "pDef": 315.08454,
+            "mAtk": 5.07203897395622,
+            "mDef": 153.72,
+            "maxHp": 45036.2099497452,
+            "maxMp": 273.0,
+            "critRate": 8.0
+        },
+        "exp": 621174,
+        "sp": 53601,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 316,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.035408
+                        },
+                        {
+                            "itemId": 317,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.035408
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 58,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.053458
+                        },
+                        {
+                            "itemId": 59,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.077029
+                        },
+                        {
+                            "itemId": 349,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.053458
+                        },
+                        {
+                            "itemId": 350,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.053458
+                        },
+                        {
+                            "itemId": 351,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.048191
+                        },
+                        {
+                            "itemId": 378,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.077029
+                        },
+                        {
+                            "itemId": 379,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.077028
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 2030,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.333715
+                        },
+                        {
+                            "itemId": 6576,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.665764
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 2
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4928,
+                "level": 1
+            }
+        ]
+    }
+]

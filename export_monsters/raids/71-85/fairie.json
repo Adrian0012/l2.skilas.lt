@@ -1,0 +1,99 @@
+[
+    {
+        "id": 25293,
+        "name": "Hestia Guardian Deity of the Hot Springs",
+        "level": 78,
+        "type": "RaidBoss",
+        "race": "Fairie",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2592.71886885803,
+            "pDef": 998.10183,
+            "mAtk": 929.620860138406,
+            "mDef": 486.92,
+            "maxHp": 410600.548543185,
+            "maxMp": 1607.4,
+            "critRate": 1.0
+        },
+        "exp": 4671563,
+        "sp": 943547,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6684,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.043765
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.039486
+                        },
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.394857
+                        },
+                        {
+                            "itemId": 6577,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.006582
+                        },
+                        {
+                            "itemId": 6711,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.157213
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4185,
+                "level": 8
+            },
+            {
+                "id": 4187,
+                "level": 8
+            },
+            {
+                "id": 4194,
+                "level": 8
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4901,
+                "level": 1
+            }
+        ]
+    }
+]

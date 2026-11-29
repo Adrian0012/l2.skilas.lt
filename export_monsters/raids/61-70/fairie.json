@@ -1,0 +1,185 @@
+[
+    {
+        "id": 25423,
+        "name": "Fairy Queen Timiniel",
+        "level": 61,
+        "type": "RaidBoss",
+        "race": "Fairie",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 822.13654045578,
+            "pDef": 757.48038,
+            "mAtk": 150.225645962671,
+            "mDef": 369.52,
+            "maxHp": 226767.438196184,
+            "maxMp": 1066.8,
+            "critRate": 4.0
+        },
+        "exp": 1722981,
+        "sp": 291015,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 234,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.011875
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 2398,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010758
+                        },
+                        {
+                            "itemId": 2399,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010758
+                        },
+                        {
+                            "itemId": 2403,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.01717
+                        },
+                        {
+                            "itemId": 2404,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.01717
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 4084,
+                            "min": 16,
+                            "max": 48,
+                            "chance": 0.070402
+                        },
+                        {
+                            "itemId": 4085,
+                            "min": 23,
+                            "max": 67,
+                            "chance": 0.050063
+                        },
+                        {
+                            "itemId": 4086,
+                            "min": 6,
+                            "max": 18,
+                            "chance": 0.253489
+                        },
+                        {
+                            "itemId": 4087,
+                            "min": 11,
+                            "max": 31,
+                            "chance": 0.144851
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 4119,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.567393
+                        },
+                        {
+                            "itemId": 4622,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.173832
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 4623,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.347663
+                        },
+                        {
+                            "itemId": 4624,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.347663
+                        },
+                        {
+                            "itemId": 6572,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.067215
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 8172,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 2,
+                            "max": 3,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4187,
+                "level": 5
+            },
+            {
+                "id": 4190,
+                "level": 5
+            },
+            {
+                "id": 4194,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4953,
+                "level": 1
+            }
+        ]
+    }
+]

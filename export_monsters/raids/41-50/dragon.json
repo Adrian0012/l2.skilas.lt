@@ -1,0 +1,176 @@
+[
+    {
+        "id": 25441,
+        "name": "Evil Spirit Cyrion",
+        "level": 45,
+        "type": "RaidBoss",
+        "race": "Dragon",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 333.674474509607,
+            "pDef": 533.36238,
+            "mAtk": 35.7320100968747,
+            "mDef": 260.2,
+            "maxHp": 121183.101253532,
+            "maxMp": 610.8,
+            "critRate": 4.0
+        },
+        "exp": 1139085,
+        "sp": 129941,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 283,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.019668
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 854,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.063706
+                        },
+                        {
+                            "itemId": 885,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.095884
+                        },
+                        {
+                            "itemId": 917,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.047821
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1914,
+                            "min": 9,
+                            "max": 27,
+                            "chance": 0.293277
+                        },
+                        {
+                            "itemId": 1915,
+                            "min": 28,
+                            "max": 84,
+                            "chance": 0.147839
+                        },
+                        {
+                            "itemId": 1916,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.099963
+                        },
+                        {
+                            "itemId": 2109,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.395151
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 4610,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.304521
+                        },
+                        {
+                            "itemId": 4611,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.304521
+                        },
+                        {
+                            "itemId": 4612,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.304521
+                        },
+                        {
+                            "itemId": 6574,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.078304
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8161,
+                            "min": 4,
+                            "max": 4,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 2,
+                            "max": 2,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4186,
+                "level": 4
+            },
+            {
+                "id": 4187,
+                "level": 4
+            },
+            {
+                "id": 4195,
+                "level": 4
+            },
+            {
+                "id": 4273,
+                "level": 5
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4958,
+                "level": 1
+            }
+        ]
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "id": 29045,
+        "name": "Frintezza",
+        "level": 85,
+        "type": "GrandBoss",
+        "race": "Humanoid",
+        "assetPath": "boss",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 43,
+            "men": 80,
+            "pAtk": 2641.63342970569,
+            "pDef": 4218.55484265502,
+            "mAtk": 971.856593649426,
+            "mDef": 3093.6078479881,
+            "maxHp": 428076.229929773,
+            "maxMp": 23423.9034583234,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 13232,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    }
+]

@@ -1,0 +1,982 @@
+[
+    {
+        "id": 25051,
+        "name": "Rahha",
+        "level": 65,
+        "type": "RaidBoss",
+        "race": "Demon",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 1815.50759772758,
+            "pDef": 815.67099,
+            "mAtk": 606.309452565447,
+            "mDef": 397.92,
+            "maxHp": 344100.501827331,
+            "maxMp": 1188.8,
+            "critRate": 4.0
+        },
+        "exp": 3674504,
+        "sp": 679343,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 235,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.020469
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 5287,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.017978
+                        },
+                        {
+                            "itemId": 5288,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.028802
+                        },
+                        {
+                            "itemId": 5293,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.012296
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 5520,
+                            "min": 9,
+                            "max": 27,
+                            "chance": 0.149098
+                        },
+                        {
+                            "itemId": 5521,
+                            "min": 3,
+                            "max": 7,
+                            "chance": 0.378752
+                        },
+                        {
+                            "itemId": 5524,
+                            "min": 28,
+                            "max": 84,
+                            "chance": 0.073249
+                        },
+                        {
+                            "itemId": 5536,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.265492
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 729,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.089917
+                        },
+                        {
+                            "itemId": 730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.674378
+                        },
+                        {
+                            "itemId": 6569,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.01079
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8160,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4178,
+                "level": 6
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4808,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25322,
+        "name": "Demon's Agent Falston",
+        "level": 66,
+        "type": "RaidBoss",
+        "race": "Demon",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 1885.06250586742,
+            "pDef": 830.18256,
+            "mAtk": 624.886061285576,
+            "mDef": 405.0,
+            "maxHp": 350517.310357172,
+            "maxMp": 1219.8,
+            "critRate": 4.0
+        },
+        "exp": 1838232,
+        "sp": 828036,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6323,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.151447
+                        },
+                        {
+                            "itemId": 6324,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.201159
+                        },
+                        {
+                            "itemId": 6325,
+                            "min": 6,
+                            "max": 18,
+                            "chance": 0.025213
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 729,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.113866
+                        },
+                        {
+                            "itemId": 6341,
+                            "min": 81,
+                            "max": 243,
+                            "chance": 0.224956
+                        },
+                        {
+                            "itemId": 6343,
+                            "min": 140,
+                            "max": 420,
+                            "chance": 0.100614
+                        },
+                        {
+                            "itemId": 6345,
+                            "min": 440,
+                            "max": 1320,
+                            "chance": 0.057279
+                        },
+                        {
+                            "itemId": 6569,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.013664
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.853994
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8160,
+                            "min": 1,
+                            "max": 2,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 4,
+                            "max": 7,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 6
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4912,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25337,
+        "name": "Anakazel",
+        "level": 68,
+        "type": "RaidBoss",
+        "race": "Demon",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 1269.93205526796,
+            "pDef": 859.0845,
+            "mAtk": 659.985595188552,
+            "mDef": 419.1,
+            "maxHp": 363785.271768595,
+            "maxMp": 1282.4,
+            "critRate": 4.0
+        },
+        "exp": 1812663,
+        "sp": 349493,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 270,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.006318
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 5311,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005521
+                        },
+                        {
+                            "itemId": 5316,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005521
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 5522,
+                            "min": 4,
+                            "max": 12,
+                            "chance": 0.121023
+                        },
+                        {
+                            "itemId": 5523,
+                            "min": 2,
+                            "max": 4,
+                            "chance": 0.322728
+                        },
+                        {
+                            "itemId": 5538,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.389897
+                        },
+                        {
+                            "itemId": 6577,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003686
+                        },
+                        {
+                            "itemId": 6578,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.024569
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8160,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.75
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4172,
+                "level": 6
+            },
+            {
+                "id": 4175,
+                "level": 6
+            },
+            {
+                "id": 4177,
+                "level": 6
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4723,
+                "level": 6
+            },
+            {
+                "id": 4919,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25073,
+        "name": "Bloody Priest Rudelto",
+        "level": 69,
+        "type": "RaidBoss",
+        "race": "Demon",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2089.25224537619,
+            "pDef": 873.45189,
+            "mAtk": 693.379601444671,
+            "mDef": 426.1,
+            "maxHp": 368045.729972487,
+            "maxMp": 1314.0,
+            "critRate": 4.0
+        },
+        "exp": 1894878,
+        "sp": 895518,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 289,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.018425
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 5326,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021452
+                        },
+                        {
+                            "itemId": 5329,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021452
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 5487,
+                            "min": 4,
+                            "max": 12,
+                            "chance": 0.466681
+                        },
+                        {
+                            "itemId": 5488,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.248896
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.04299
+                        },
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.429901
+                        },
+                        {
+                            "itemId": 5534,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.284522
+                        },
+                        {
+                            "itemId": 6577,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007166
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8160,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 3,
+                            "max": 6,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.75
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4178,
+                "level": 6
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4816,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25035,
+        "name": "Shilen's Messenger Cabrio",
+        "level": 70,
+        "type": "RaidBoss",
+        "race": "Demon",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2154.88111713047,
+            "pDef": 887.74791,
+            "mAtk": 717.403871261232,
+            "mDef": 433.08,
+            "maxHp": 373386.071242416,
+            "maxMp": 1345.8,
+            "critRate": 1.0
+        },
+        "exp": 1915900,
+        "sp": 918808,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5313,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.119662
+                        },
+                        {
+                            "itemId": 5314,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.119662
+                        },
+                        {
+                            "itemId": 5318,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.119662
+                        },
+                        {
+                            "itemId": 5319,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.119662
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.043681
+                        },
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.43681
+                        },
+                        {
+                            "itemId": 5502,
+                            "min": 116,
+                            "max": 346,
+                            "chance": 0.07699
+                        },
+                        {
+                            "itemId": 5503,
+                            "min": 293,
+                            "max": 877,
+                            "chance": 0.030402
+                        },
+                        {
+                            "itemId": 5514,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.148205
+                        },
+                        {
+                            "itemId": 5515,
+                            "min": 192,
+                            "max": 576,
+                            "chance": 0.046315
+                        },
+                        {
+                            "itemId": 6577,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007281
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8160,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.75
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4180,
+                "level": 7
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4802,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25281,
+        "name": "Anakim's Nemesis Zakaron",
+        "level": 70,
+        "type": "RaidBoss",
+        "race": "Demon",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 4309.76223426093,
+            "pDef": 887.74791,
+            "mAtk": 2869.61548504493,
+            "mDef": 433.08,
+            "maxHp": 746772.142484831,
+            "maxMp": 1345.8,
+            "critRate": 4.0
+        },
+        "exp": 4135551,
+        "sp": 777993,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 236,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.015852
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 5313,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.04053
+                        },
+                        {
+                            "itemId": 5314,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.04053
+                        },
+                        {
+                            "itemId": 5318,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.04053
+                        },
+                        {
+                            "itemId": 5319,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.04053
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 5502,
+                            "min": 116,
+                            "max": 346,
+                            "chance": 0.026076
+                        },
+                        {
+                            "itemId": 5503,
+                            "min": 23,
+                            "max": 67,
+                            "chance": 0.133858
+                        },
+                        {
+                            "itemId": 5514,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.050197
+                        },
+                        {
+                            "itemId": 5515,
+                            "min": 16,
+                            "max": 48,
+                            "chance": 0.188237
+                        },
+                        {
+                            "itemId": 5537,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.244622
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.036987
+                        },
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.369866
+                        },
+                        {
+                            "itemId": 6577,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.006165
+                        },
+                        {
+                            "itemId": 8160,
+                            "min": 3,
+                            "max": 3,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 5,
+                            "max": 8,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4175,
+                "level": 7
+            },
+            {
+                "id": 4177,
+                "level": 7
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4724,
+                "level": 7
+            },
+            {
+                "id": 4734,
+                "level": 7
+            },
+            {
+                "id": 4895,
+                "level": 1
+            }
+        ]
+    }
+]

@@ -1,0 +1,5234 @@
+[
+    {
+        "id": 21160,
+        "name": "Purgatory Liviona",
+        "level": 71,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 710.2185,
+            "pDef": 300.65359,
+            "mAtk": 484.98717,
+            "mDef": 200.178552092236,
+            "maxHp": 2492.727,
+            "maxMp": 1377.8,
+            "critRate": 1.0
+        },
+        "exp": 21872,
+        "sp": 2192,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 3019,
+                "max": 6154,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5304,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.2e-05
+                        },
+                        {
+                            "itemId": 5305,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.5e-05
+                        },
+                        {
+                            "itemId": 5308,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.5e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 729,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.5e-05
+                        },
+                        {
+                            "itemId": 1807,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00104
+                        },
+                        {
+                            "itemId": 1894,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007042
+                        },
+                        {
+                            "itemId": 4039,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005464
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003115
+                        },
+                        {
+                            "itemId": 4044,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.006757
+                        },
+                        {
+                            "itemId": 5485,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003104
+                        },
+                        {
+                            "itemId": 5486,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002184
+                        },
+                        {
+                            "itemId": 5489,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004872
+                        },
+                        {
+                            "itemId": 6037,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.5
+                        },
+                        {
+                            "itemId": 8730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002597
+                        },
+                        {
+                            "itemId": 8740,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001818
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4038,
+                "level": 5
+            },
+            {
+                "id": 4157,
+                "level": 7
+            },
+            {
+                "id": 4160,
+                "level": 7
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 12
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 21298,
+        "name": "Eye of Restrainer",
+        "level": 71,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 710.2185,
+            "pDef": 300.65359,
+            "mAtk": 484.98717,
+            "mDef": 200.178552092236,
+            "maxHp": 2492.727,
+            "maxMp": 1377.8,
+            "critRate": 4.0
+        },
+        "exp": 14046,
+        "sp": 1410,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 1939,
+                "max": 3952,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5290,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.1e-05
+                        },
+                        {
+                            "itemId": 5291,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.1e-05
+                        },
+                        {
+                            "itemId": 5295,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.1e-05
+                        },
+                        {
+                            "itemId": 5296,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.1e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 10,
+                            "max": 30,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1868,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.142857
+                        },
+                        {
+                            "itemId": 1873,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.055556
+                        },
+                        {
+                            "itemId": 1876,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.029412
+                        },
+                        {
+                            "itemId": 1895,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.04
+                        },
+                        {
+                            "itemId": 4042,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002604
+                        },
+                        {
+                            "itemId": 5167,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 9.1e-05
+                        },
+                        {
+                            "itemId": 5380,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000501
+                        },
+                        {
+                            "itemId": 5496,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004169
+                        },
+                        {
+                            "itemId": 5497,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004169
+                        },
+                        {
+                            "itemId": 5508,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004169
+                        },
+                        {
+                            "itemId": 5509,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004169
+                        },
+                        {
+                            "itemId": 8730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000903
+                        },
+                        {
+                            "itemId": 8740,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0002
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4038,
+                "level": 5
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 10
+            },
+            {
+                "id": 4410,
+                "level": 10
+            },
+            {
+                "id": 4411,
+                "level": 10
+            },
+            {
+                "id": 4412,
+                "level": 12
+            },
+            {
+                "id": 4413,
+                "level": 12
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 21086,
+        "name": "Bloody Liviona",
+        "level": 72,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 731.52506,
+            "pDef": 305.35947,
+            "mAtk": 499.53679,
+            "mDef": 203.311781207645,
+            "maxHp": 2540.15331,
+            "maxMp": 1410.0,
+            "critRate": 4.0
+        },
+        "exp": 27830,
+        "sp": 2825,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 3847,
+                "max": 7856,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5287,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.1e-05
+                        },
+                        {
+                            "itemId": 5288,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.3e-05
+                        },
+                        {
+                            "itemId": 5293,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.4e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1895,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.090909
+                        },
+                        {
+                            "itemId": 4040,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003268
+                        },
+                        {
+                            "itemId": 4042,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008197
+                        },
+                        {
+                            "itemId": 4043,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008621
+                        },
+                        {
+                            "itemId": 4166,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005714
+                        },
+                        {
+                            "itemId": 4401,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000942
+                        },
+                        {
+                            "itemId": 5520,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003037
+                        },
+                        {
+                            "itemId": 5521,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002143
+                        },
+                        {
+                            "itemId": 5524,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004641
+                        },
+                        {
+                            "itemId": 8730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003676
+                        },
+                        {
+                            "itemId": 8740,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000362
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4157,
+                "level": 7
+            },
+            {
+                "id": 4160,
+                "level": 7
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 13
+            }
+        ]
+    },
+    {
+        "id": 21300,
+        "name": "Eye of Guide",
+        "level": 72,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 731.52506,
+            "pDef": 305.35947,
+            "mAtk": 499.53679,
+            "mDef": 203.311781207645,
+            "maxHp": 2540.15331,
+            "maxMp": 1410.0,
+            "critRate": 4.0
+        },
+        "exp": 22081,
+        "sp": 2241,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 3664,
+                "max": 7480,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 212,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 7e-06
+                        },
+                        {
+                            "itemId": 2504,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 7e-06
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1895,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.090909
+                        },
+                        {
+                            "itemId": 4040,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007407
+                        },
+                        {
+                            "itemId": 4042,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004762
+                        },
+                        {
+                            "itemId": 4043,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010417
+                        },
+                        {
+                            "itemId": 5162,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0002
+                        },
+                        {
+                            "itemId": 5532,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001889
+                        },
+                        {
+                            "itemId": 5543,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001907
+                        },
+                        {
+                            "itemId": 8341,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000746
+                        },
+                        {
+                            "itemId": 8346,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001243
+                        },
+                        {
+                            "itemId": 8730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002907
+                        },
+                        {
+                            "itemId": 8740,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000529
+                        },
+                        {
+                            "itemId": 8760,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000132
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4158,
+                "level": 7
+            },
+            {
+                "id": 4160,
+                "level": 7
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 11
+            },
+            {
+                "id": 4410,
+                "level": 9
+            },
+            {
+                "id": 4411,
+                "level": 9
+            },
+            {
+                "id": 4412,
+                "level": 13
+            },
+            {
+                "id": 4413,
+                "level": 13
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4613,
+                "level": 7
+            }
+        ]
+    },
+    {
+        "id": 21301,
+        "name": "Gaze of Nightmare",
+        "level": 72,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 731.52506,
+            "pDef": 305.35947,
+            "mAtk": 499.53679,
+            "mDef": 203.311781207645,
+            "maxHp": 2540.15331,
+            "maxMp": 1410.0,
+            "critRate": 4.0
+        },
+        "exp": 26496,
+        "sp": 2692,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 3663,
+                "max": 7480,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 269,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.5e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 30,
+                            "max": 90,
+                            "chance": 0.111111
+                        },
+                        {
+                            "itemId": 1868,
+                            "min": 4,
+                            "max": 12,
+                            "chance": 0.066667
+                        },
+                        {
+                            "itemId": 1873,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.111111
+                        },
+                        {
+                            "itemId": 1889,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.017857
+                        },
+                        {
+                            "itemId": 4044,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007692
+                        },
+                        {
+                            "itemId": 5167,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000138
+                        },
+                        {
+                            "itemId": 5404,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001238
+                        },
+                        {
+                            "itemId": 5539,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004536
+                        },
+                        {
+                            "itemId": 5549,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03125
+                        },
+                        {
+                            "itemId": 8730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003165
+                        },
+                        {
+                            "itemId": 8740,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000688
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4046,
+                "level": 7
+            },
+            {
+                "id": 4047,
+                "level": 7
+            },
+            {
+                "id": 4094,
+                "level": 7
+            },
+            {
+                "id": 4098,
+                "level": 7
+            },
+            {
+                "id": 4105,
+                "level": 7
+            },
+            {
+                "id": 4408,
+                "level": 12
+            },
+            {
+                "id": 4410,
+                "level": 8
+            },
+            {
+                "id": 4411,
+                "level": 8
+            },
+            {
+                "id": 4412,
+                "level": 14
+            },
+            {
+                "id": 4413,
+                "level": 14
+            },
+            {
+                "id": 4650,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 20965,
+        "name": "Chimera Piece",
+        "level": 73,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 752.73928,
+            "pDef": 310.02959,
+            "mAtk": 514.02335,
+            "mDef": 226.8662,
+            "maxHp": 2586.66898,
+            "maxMp": 1442.4,
+            "critRate": 1.0
+        },
+        "exp": 7391,
+        "sp": 730,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 994,
+                "max": 2030,
+                "chance": 0.7
+            },
+            "herbs": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 8600,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8601,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8602,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 8603,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8604,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8605,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8612,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8613,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8614,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8606,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8607,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 8608,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 7,
+                    "items": [
+                        {
+                            "itemId": 8609,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 8,
+                    "items": [
+                        {
+                            "itemId": 8610,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 9,
+                    "items": [
+                        {
+                            "itemId": 8611,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                }
+            ],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6323,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.4e-05
+                        },
+                        {
+                            "itemId": 6324,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.9e-05
+                        },
+                        {
+                            "itemId": 6325,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.8e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1864,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1869,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.090909
+                        },
+                        {
+                            "itemId": 1880,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.009901
+                        },
+                        {
+                            "itemId": 4043,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002358
+                        },
+                        {
+                            "itemId": 4161,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000643
+                        },
+                        {
+                            "itemId": 5550,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001499
+                        },
+                        {
+                            "itemId": 6341,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003364
+                        },
+                        {
+                            "itemId": 6343,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002601
+                        },
+                        {
+                            "itemId": 6345,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004653
+                        },
+                        {
+                            "itemId": 8730,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001071
+                        },
+                        {
+                            "itemId": 8740,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000214
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4073,
+                "level": 7
+            },
+            {
+                "id": 4408,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 21302,
+        "name": "Eye of Watchman",
+        "level": 73,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 752.73928,
+            "pDef": 310.02959,
+            "mAtk": 514.02335,
+            "mDef": 206.421198742611,
+            "maxHp": 2586.66898,
+            "maxMp": 1442.4,
+            "critRate": 4.0
+        },
+        "exp": 21315,
+        "sp": 2193,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 3552,
+                "max": 7231,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 80,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 6e-06
+                        },
+                        {
+                            "itemId": 150,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 6e-06
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1867,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.111111
+                        },
+                        {
+                            "itemId": 1872,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1875,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.014925
+                        },
+                        {
+                            "itemId": 1881,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.032258
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002252
+                        },
+                        {
+                            "itemId": 5162,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000501
+                        },
+                        {
+                            "itemId": 5382,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000918
+                        },
+                        {
+                            "itemId": 5547,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001846
+                        },
+                        {
+                            "itemId": 5548,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001846
+                        },
+                        {
+                            "itemId": 8331,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001206
+                        },
+                        {
+                            "itemId": 8731,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001838
+                        },
+                        {
+                            "itemId": 8741,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000918
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4046,
+                "level": 7
+            },
+            {
+                "id": 4094,
+                "level": 7
+            },
+            {
+                "id": 4098,
+                "level": 7
+            },
+            {
+                "id": 4105,
+                "level": 7
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 11
+            },
+            {
+                "id": 4410,
+                "level": 13
+            },
+            {
+                "id": 4411,
+                "level": 13
+            },
+            {
+                "id": 4412,
+                "level": 9
+            },
+            {
+                "id": 4413,
+                "level": 9
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4650,
+                "level": 1
+            },
+            {
+                "id": 4657,
+                "level": 7
+            }
+        ]
+    },
+    {
+        "id": 21303,
+        "name": "Homunculus",
+        "level": 73,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 752.73928,
+            "pDef": 310.02959,
+            "mAtk": 514.02335,
+            "mDef": 206.421198742611,
+            "maxHp": 2586.66898,
+            "maxMp": 1442.4,
+            "critRate": 4.0
+        },
+        "exp": 21555,
+        "sp": 2217,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 2993,
+                "max": 6095,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 212,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 6e-06
+                        },
+                        {
+                            "itemId": 2504,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 6e-06
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 40,
+                            "max": 120,
+                            "chance": 0.066667
+                        },
+                        {
+                            "itemId": 1867,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.090909
+                        },
+                        {
+                            "itemId": 1872,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.142857
+                        },
+                        {
+                            "itemId": 1875,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.015625
+                        },
+                        {
+                            "itemId": 1881,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.027027
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001768
+                        },
+                        {
+                            "itemId": 5167,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 8.8e-05
+                        },
+                        {
+                            "itemId": 5406,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001946
+                        },
+                        {
+                            "itemId": 5532,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00185
+                        },
+                        {
+                            "itemId": 5543,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001867
+                        },
+                        {
+                            "itemId": 8341,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000901
+                        },
+                        {
+                            "itemId": 8346,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001102
+                        },
+                        {
+                            "itemId": 8731,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001502
+                        },
+                        {
+                            "itemId": 8741,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000796
+                        },
+                        {
+                            "itemId": 8751,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 8.8e-05
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 11
+            },
+            {
+                "id": 4410,
+                "level": 14
+            },
+            {
+                "id": 4411,
+                "level": 14
+            },
+            {
+                "id": 4412,
+                "level": 8
+            },
+            {
+                "id": 4413,
+                "level": 8
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4561,
+                "level": 7
+            },
+            {
+                "id": 4563,
+                "level": 7
+            }
+        ]
+    },
+    {
+        "id": 25297,
+        "name": "Icicle Giant",
+        "level": 73,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 6239.97653157886,
+            "pDef": 465.044385,
+            "mAtk": 5934.25589445268,
+            "mDef": 453.74,
+            "maxHp": 41619.8566765128,
+            "maxMp": 1442.4,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 2684,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.339
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4196,
+                "level": 7
+            },
+            {
+                "id": 4201,
+                "level": 7
+            },
+            {
+                "id": 4273,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4444,
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 25298,
+        "name": "Icicle Giant",
+        "level": 73,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 9360.19880233835,
+            "pDef": 465.044385,
+            "mAtk": 13352.659941391,
+            "mDef": 453.74,
+            "maxHp": 62119.189069422,
+            "maxMp": 1442.4,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 2684,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.339
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4169,
+                "level": 7
+            },
+            {
+                "id": 4273,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4444,
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 20966,
+        "name": "Changed Creation",
+        "level": 74,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 773.81598,
+            "pDef": 314.65987,
+            "mAtk": 528.41601,
+            "mDef": 230.25444,
+            "maxHp": 2632.19636,
+            "maxMp": 1475.0,
+            "critRate": 4.0
+        },
+        "exp": 7747,
+        "sp": 808,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 1077,
+                "max": 2196,
+                "chance": 0.7
+            },
+            "herbs": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 8600,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8601,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8602,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 8603,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8604,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8605,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8612,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8613,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8614,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8606,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8607,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 8608,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 7,
+                    "items": [
+                        {
+                            "itemId": 8609,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 8,
+                    "items": [
+                        {
+                            "itemId": 8610,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 9,
+                    "items": [
+                        {
+                            "itemId": 8611,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                }
+            ],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5297,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 8e-06
+                        },
+                        {
+                            "itemId": 5298,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.3e-05
+                        },
+                        {
+                            "itemId": 5301,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 6e-06
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1894,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002841
+                        },
+                        {
+                            "itemId": 4039,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00365
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000812
+                        },
+                        {
+                            "itemId": 4044,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003247
+                        },
+                        {
+                            "itemId": 4617,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000182
+                        },
+                        {
+                            "itemId": 5478,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001108
+                        },
+                        {
+                            "itemId": 5479,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00078
+                        },
+                        {
+                            "itemId": 5482,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001739
+                        },
+                        {
+                            "itemId": 6037,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.2
+                        },
+                        {
+                            "itemId": 8731,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001218
+                        },
+                        {
+                            "itemId": 8741,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000812
+                        },
+                        {
+                            "itemId": 8751,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000406
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4072,
+                "level": 7
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 21305,
+        "name": "Eye of Pilgrim",
+        "level": 74,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 773.81598,
+            "pDef": 314.65987,
+            "mAtk": 528.41601,
+            "mDef": 209.50409325236,
+            "maxHp": 2632.19636,
+            "maxMp": 1475.0,
+            "critRate": 4.0
+        },
+        "exp": 23324,
+        "sp": 2430,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 3893,
+                "max": 7933,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 212,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 7e-06
+                        },
+                        {
+                            "itemId": 2504,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 7e-06
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1866,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.2
+                        },
+                        {
+                            "itemId": 1871,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.142857
+                        },
+                        {
+                            "itemId": 1877,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.012821
+                        },
+                        {
+                            "itemId": 4040,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007299
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002611
+                        },
+                        {
+                            "itemId": 5282,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000348
+                        },
+                        {
+                            "itemId": 5532,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002006
+                        },
+                        {
+                            "itemId": 5543,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002025
+                        },
+                        {
+                            "itemId": 8341,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000737
+                        },
+                        {
+                            "itemId": 8346,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000829
+                        },
+                        {
+                            "itemId": 8731,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003484
+                        },
+                        {
+                            "itemId": 8741,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001045
+                        },
+                        {
+                            "itemId": 8751,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000174
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4158,
+                "level": 7
+            },
+            {
+                "id": 4160,
+                "level": 7
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 11
+            },
+            {
+                "id": 4410,
+                "level": 10
+            },
+            {
+                "id": 4411,
+                "level": 10
+            },
+            {
+                "id": 4412,
+                "level": 12
+            },
+            {
+                "id": 4413,
+                "level": 12
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4613,
+                "level": 7
+            }
+        ]
+    },
+    {
+        "id": 21312,
+        "name": "Eye of Ruler",
+        "level": 74,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 773.81598,
+            "pDef": 314.65987,
+            "mAtk": 528.41601,
+            "mDef": 209.50409325236,
+            "maxHp": 2632.19636,
+            "maxMp": 1475.0,
+            "critRate": 4.0
+        },
+        "exp": 32256,
+        "sp": 3363,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 4487,
+                "max": 9145,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 288,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1808,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000513
+                        },
+                        {
+                            "itemId": 1866,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.090909
+                        },
+                        {
+                            "itemId": 1871,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.2
+                        },
+                        {
+                            "itemId": 1885,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.041667
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003077
+                        },
+                        {
+                            "itemId": 5220,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.017544
+                        },
+                        {
+                            "itemId": 5535,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005615
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002053
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001538
+                        },
+                        {
+                            "itemId": 8761,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000533
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4047,
+                "level": 7
+            },
+            {
+                "id": 4156,
+                "level": 7
+            },
+            {
+                "id": 4160,
+                "level": 7
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 11
+            },
+            {
+                "id": 4410,
+                "level": 10
+            },
+            {
+                "id": 4411,
+                "level": 10
+            },
+            {
+                "id": 4412,
+                "level": 12
+            },
+            {
+                "id": 4413,
+                "level": 12
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4571,
+                "level": 7
+            },
+            {
+                "id": 4609,
+                "level": 4
+            },
+            {
+                "id": 4650,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 21307,
+        "name": "Elder Homunculus",
+        "level": 75,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 794.70901,
+            "pDef": 319.24623,
+            "mAtk": 542.68324,
+            "mDef": 212.557735094503,
+            "maxHp": 2676.65854,
+            "maxMp": 1507.8,
+            "critRate": 4.0
+        },
+        "exp": 29576,
+        "sp": 3120,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 4124,
+                "max": 8414,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 80,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 9e-06
+                        },
+                        {
+                            "itemId": 150,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 9e-06
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1868,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.125
+                        },
+                        {
+                            "itemId": 1873,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.142857
+                        },
+                        {
+                            "itemId": 1889,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.025641
+                        },
+                        {
+                            "itemId": 4044,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.009901
+                        },
+                        {
+                            "itemId": 5277,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000121
+                        },
+                        {
+                            "itemId": 5547,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002574
+                        },
+                        {
+                            "itemId": 5548,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002574
+                        },
+                        {
+                            "itemId": 5549,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.037037
+                        },
+                        {
+                            "itemId": 8331,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001628
+                        },
+                        {
+                            "itemId": 8731,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00289
+                        },
+                        {
+                            "itemId": 8741,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000362
+                        },
+                        {
+                            "itemId": 8751,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000723
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4038,
+                "level": 5
+            },
+            {
+                "id": 4257,
+                "level": 8
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 12
+            },
+            {
+                "id": 4410,
+                "level": 13
+            },
+            {
+                "id": 4411,
+                "level": 13
+            },
+            {
+                "id": 4412,
+                "level": 9
+            },
+            {
+                "id": 4413,
+                "level": 9
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4561,
+                "level": 8
+            }
+        ]
+    },
+    {
+        "id": 25525,
+        "name": "Flame Spirit",
+        "level": 75,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 4902.4469608376,
+            "pDef": 478.869345,
+            "mAtk": 3475.50410725631,
+            "mDef": 467.22,
+            "maxHp": 63589.9602304145,
+            "maxMp": 1507.8,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 730,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.359667
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4211,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4780,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25526,
+        "name": "Charged Spirit",
+        "level": 75,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 4902.4469608376,
+            "pDef": 478.869345,
+            "mAtk": 3475.50410725631,
+            "mDef": 467.22,
+            "maxHp": 31794.9801152072,
+            "maxMp": 1507.8,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 730,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.359667
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 20967,
+        "name": "Past Creature",
+        "level": 76,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 824.422073095,
+            "pDef": 323.78455,
+            "mAtk": 562.9734023,
+            "mDef": 236.93149,
+            "maxHp": 2758.05923328,
+            "maxMp": 1540.8,
+            "critRate": 4.0
+        },
+        "exp": 8010,
+        "sp": 856,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 1116,
+                "max": 2286,
+                "chance": 0.7
+            },
+            "herbs": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 8600,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8601,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8602,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 8603,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8604,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8605,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8612,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8613,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8614,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8606,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8607,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 8608,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 7,
+                    "items": [
+                        {
+                            "itemId": 8609,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 8,
+                    "items": [
+                        {
+                            "itemId": 8610,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 9,
+                    "items": [
+                        {
+                            "itemId": 8611,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                }
+            ],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6323,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.6e-05
+                        },
+                        {
+                            "itemId": 6324,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.1e-05
+                        },
+                        {
+                            "itemId": 6325,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.2e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1867,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.125
+                        },
+                        {
+                            "itemId": 1872,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.125
+                        },
+                        {
+                            "itemId": 1882,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.020833
+                        },
+                        {
+                            "itemId": 1894,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003175
+                        },
+                        {
+                            "itemId": 4042,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00159
+                        },
+                        {
+                            "itemId": 5001,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000105
+                        },
+                        {
+                            "itemId": 6341,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003787
+                        },
+                        {
+                            "itemId": 6343,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002928
+                        },
+                        {
+                            "itemId": 6345,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005238
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001192
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000132
+                        },
+                        {
+                            "itemId": 8752,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 7.8e-05
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4032,
+                "level": 8
+            },
+            {
+                "id": 4408,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 27253,
+        "name": "Hell Fire",
+        "level": 76,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 815.37145,
+            "pDef": 323.78455,
+            "mAtk": 556.793,
+            "mDef": 236.93149,
+            "maxHp": 2719.97952,
+            "maxMp": 1540.8,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4408,
+                "level": 9
+            },
+            {
+                "id": 4412,
+                "level": 18
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4529,
+                "level": 1
+            },
+            {
+                "id": 4530,
+                "level": 1
+            },
+            {
+                "id": 4531,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 27261,
+        "name": "Bead of Sacred Flame",
+        "level": 76,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 815.37145,
+            "pDef": 323.78455,
+            "mAtk": 556.793,
+            "mDef": 236.93149,
+            "maxHp": 2719.97952,
+            "maxMp": 1540.8,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 27271,
+        "name": "Chimera Golem",
+        "level": 76,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 815.37145,
+            "pDef": 323.78455,
+            "mAtk": 556.793,
+            "mDef": 236.93149,
+            "maxHp": 2719.97952,
+            "maxMp": 1540.8,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4032,
+                "level": 8
+            },
+            {
+                "id": 4073,
+                "level": 8
+            },
+            {
+                "id": 4412,
+                "level": 18
+            },
+            {
+                "id": 4414,
+                "level": 1
+            },
+            {
+                "id": 4572,
+                "level": 8
+            }
+        ]
+    },
+    {
+        "id": 25291,
+        "name": "Family of Daimon",
+        "level": 77,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 6796.86863010366,
+            "pDef": 492.406095,
+            "mAtk": 6509.45395735604,
+            "mDef": 480.42,
+            "maxHp": 43551.8943995324,
+            "maxMp": 1574.0,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 3172,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.381
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4194,
+                "level": 8
+            },
+            {
+                "id": 4205,
+                "level": 8
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 25292,
+        "name": "Family of Daimon",
+        "level": 77,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 5097.77891705067,
+            "pDef": 492.406095,
+            "mAtk": 3661.72805161503,
+            "mDef": 480.42,
+            "maxHp": 65002.8274619887,
+            "maxMp": 1574.0,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 3172,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.381
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4209,
+                "level": 8
+            },
+            {
+                "id": 4212,
+                "level": 8
+            },
+            {
+                "id": 4276,
+                "level": 1
+            },
+            {
+                "id": 4281,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 18257,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 18258,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 18259,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 18260,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 18261,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 18262,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 18263,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 18264,
+        "name": "Treasure Chest",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1051.86125409763,
+            "pDef": 399.609375916493,
+            "mAtk": 768.56482605536,
+            "mDef": 242.075013751218,
+            "maxHp": 3365.21163635201,
+            "maxMp": 1976.076,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 20968,
+        "name": "Nonexistent Man",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 890.50085998804,
+            "pDef": 332.70061,
+            "mAtk": 608.096657928153,
+            "mDef": 243.45587,
+            "maxHp": 2974.35686398316,
+            "maxMp": 1607.4,
+            "critRate": 1.0
+        },
+        "exp": 7791,
+        "sp": 853,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 1094,
+                "max": 2233,
+                "chance": 0.7
+            },
+            "herbs": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 8600,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8601,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8602,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 8603,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02
+                        },
+                        {
+                            "itemId": 8604,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8605,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0016
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8612,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8613,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        },
+                        {
+                            "itemId": 8614,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.0004
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8606,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8607,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 8608,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 7,
+                    "items": [
+                        {
+                            "itemId": 8609,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 8,
+                    "items": [
+                        {
+                            "itemId": 8610,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                },
+                {
+                    "category": 9,
+                    "items": [
+                        {
+                            "itemId": 8611,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.03
+                        }
+                    ]
+                }
+            ],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5290,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        },
+                        {
+                            "itemId": 5291,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        },
+                        {
+                            "itemId": 5295,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        },
+                        {
+                            "itemId": 5296,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 729,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.2e-05
+                        },
+                        {
+                            "itemId": 1868,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.142857
+                        },
+                        {
+                            "itemId": 1873,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.032258
+                        },
+                        {
+                            "itemId": 1889,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004762
+                        },
+                        {
+                            "itemId": 4044,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003436
+                        },
+                        {
+                            "itemId": 5007,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 7.7e-05
+                        },
+                        {
+                            "itemId": 5496,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002354
+                        },
+                        {
+                            "itemId": 5497,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002354
+                        },
+                        {
+                            "itemId": 5508,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002354
+                        },
+                        {
+                            "itemId": 5509,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002354
+                        },
+                        {
+                            "itemId": 5549,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005155
+                        },
+                        {
+                            "itemId": 6036,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002646
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000529
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000132
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4037,
+                "level": 2
+            },
+            {
+                "id": 4065,
+                "level": 8
+            },
+            {
+                "id": 4408,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 21385,
+        "name": "Lavastone Golem",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 938.20801458,
+            "pDef": 354.8183475,
+            "mAtk": 656.66638089,
+            "mDef": 239.180922,
+            "maxHp": 2975.2369188,
+            "maxMp": 1742.976,
+            "critRate": 1.0
+        },
+        "exp": 40805,
+        "sp": 4875,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 5571,
+                "max": 11407,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5311,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2e-05
+                        },
+                        {
+                            "itemId": 5316,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000235
+                        },
+                        {
+                            "itemId": 1344,
+                            "min": 150,
+                            "max": 450,
+                            "chance": 0.035714
+                        },
+                        {
+                            "itemId": 1868,
+                            "min": 4,
+                            "max": 12,
+                            "chance": 0.1
+                        },
+                        {
+                            "itemId": 1873,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.034483
+                        },
+                        {
+                            "itemId": 1876,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.066667
+                        },
+                        {
+                            "itemId": 1895,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.125
+                        },
+                        {
+                            "itemId": 4042,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003937
+                        },
+                        {
+                            "itemId": 5522,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00349
+                        },
+                        {
+                            "itemId": 5523,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00349
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003937
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001311
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 13
+            },
+            {
+                "id": 4410,
+                "level": 12
+            },
+            {
+                "id": 4411,
+                "level": 12
+            },
+            {
+                "id": 4412,
+                "level": 14
+            },
+            {
+                "id": 4413,
+                "level": 10
+            },
+            {
+                "id": 4594,
+                "level": 9
+            },
+            {
+                "id": 4614,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 21386,
+        "name": "Magma Golem",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 938.20801458,
+            "pDef": 354.8183475,
+            "mAtk": 656.66638089,
+            "mDef": 239.180922,
+            "maxHp": 2975.2369188,
+            "maxMp": 1742.976,
+            "critRate": 1.0
+        },
+        "exp": 43604,
+        "sp": 5205,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 5749,
+                "max": 11773,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5326,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.8e-05
+                        },
+                        {
+                            "itemId": 5329,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.8e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.9e-05
+                        },
+                        {
+                            "itemId": 1866,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.1
+                        },
+                        {
+                            "itemId": 1871,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 1877,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.027027
+                        },
+                        {
+                            "itemId": 4040,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005682
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002833
+                        },
+                        {
+                            "itemId": 5487,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004763
+                        },
+                        {
+                            "itemId": 5488,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004763
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005682
+                        },
+                        {
+                            "itemId": 8752,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001416
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 13
+            },
+            {
+                "id": 4410,
+                "level": 12
+            },
+            {
+                "id": 4411,
+                "level": 12
+            },
+            {
+                "id": 4412,
+                "level": 15
+            },
+            {
+                "id": 4413,
+                "level": 10
+            },
+            {
+                "id": 4591,
+                "level": 9
+            },
+            {
+                "id": 4614,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 21394,
+        "name": "Lavasaurus",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 884.2525659,
+            "pDef": 340.4407808,
+            "mAtk": 609.868172336,
+            "mDef": 226.669315301277,
+            "maxHp": 2870.7774087,
+            "maxMp": 1657.41,
+            "critRate": 8.0
+        },
+        "exp": 43811,
+        "sp": 4980,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 5623,
+                "max": 11476,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 270,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.6e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000276
+                        },
+                        {
+                            "itemId": 1344,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.333333
+                        },
+                        {
+                            "itemId": 1894,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.018182
+                        },
+                        {
+                            "itemId": 4039,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021739
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.009091
+                        },
+                        {
+                            "itemId": 4044,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.01087
+                        },
+                        {
+                            "itemId": 5538,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005662
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001495
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001495
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 13
+            },
+            {
+                "id": 4410,
+                "level": 12
+            },
+            {
+                "id": 4411,
+                "level": 12
+            },
+            {
+                "id": 4412,
+                "level": 15
+            },
+            {
+                "id": 4413,
+                "level": 10
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4607,
+                "level": 1
+            },
+            {
+                "id": 4614,
+                "level": 8
+            }
+        ]
+    },
+    {
+        "id": 21395,
+        "name": "Elder Lavasaurus",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 985.66600746,
+            "pDef": 367.3536375,
+            "mAtk": 699.2575207596,
+            "mDef": 253.534464,
+            "maxHp": 3044.88717,
+            "maxMp": 1812.948,
+            "critRate": 8.0
+        },
+        "exp": 55669,
+        "sp": 6804,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 7372,
+                "max": 15047,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 270,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.1e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 4.4e-05
+                        },
+                        {
+                            "itemId": 1894,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.022222
+                        },
+                        {
+                            "itemId": 4039,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.019608
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004167
+                        },
+                        {
+                            "itemId": 4044,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.026316
+                        },
+                        {
+                            "itemId": 5538,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007422
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.011111
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002786
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 14
+            },
+            {
+                "id": 4410,
+                "level": 12
+            },
+            {
+                "id": 4411,
+                "level": 12
+            },
+            {
+                "id": 4412,
+                "level": 15
+            },
+            {
+                "id": 4413,
+                "level": 10
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4607,
+                "level": 1
+            },
+            {
+                "id": 4614,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 22133,
+        "name": "Guardian of the Grail",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1055.0276874,
+            "pDef": 386.504775,
+            "mAtk": 760.9193205984,
+            "mDef": 282.8274207,
+            "maxHp": 3136.2900942,
+            "maxMp": 1919.436,
+            "critRate": 8.0
+        },
+        "exp": 10486,
+        "sp": 1351,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 1989,
+                "max": 4005,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 236,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 8e-06
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00018
+                        },
+                        {
+                            "itemId": 1867,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 1872,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.142857
+                        },
+                        {
+                            "itemId": 1875,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.015151
+                        },
+                        {
+                            "itemId": 1881,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.026315
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001377
+                        },
+                        {
+                            "itemId": 5537,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001838
+                        },
+                        {
+                            "itemId": 7911,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.009174
+                        },
+                        {
+                            "itemId": 8056,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.018867
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4336,
+                "level": 2
+            },
+            {
+                "id": 4410,
+                "level": 13
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4423,
+                "level": 3
+            },
+            {
+                "id": 4438,
+                "level": 4
+            },
+            {
+                "id": 4439,
+                "level": 4
+            },
+            {
+                "id": 4614,
+                "level": 1
+            },
+            {
+                "id": 4671,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 27283,
+        "name": "Grandpapa Askalius",
+        "level": 78,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 938.20801458,
+            "pDef": 354.8183475,
+            "mAtk": 656.66638089,
+            "mDef": 259.6406685,
+            "maxHp": 2975.2369188,
+            "maxMp": 1742.976,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4408,
+                "level": 17
+            },
+            {
+                "id": 4414,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25307,
+        "name": "Family of Nastron",
+        "level": 80,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 3642.58982857972,
+            "pDef": 581.336118,
+            "mAtk": 4799.50285599904,
+            "mDef": 567.1848,
+            "maxHp": 37741.4365366214,
+            "maxMp": 1994.708,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 4504,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.481167
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4741,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25308,
+        "name": "Family of Nastron",
+        "level": 80,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1821.29491428986,
+            "pDef": 581.336118,
+            "mAtk": 1199.87571399976,
+            "mDef": 567.1848,
+            "maxHp": 18870.7182683107,
+            "maxMp": 1994.708,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 4504,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.481167
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 25317,
+        "name": "Family of Ashutar",
+        "level": 80,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 3642.58982857972,
+            "pDef": 581.336118,
+            "mAtk": 4799.50285599904,
+            "mDef": 567.1848,
+            "maxHp": 37741.4365366214,
+            "maxMp": 1994.708,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 4504,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.481167
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4010,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4726,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25318,
+        "name": "Family of Ashutar",
+        "level": 80,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1821.29491428986,
+            "pDef": 581.336118,
+            "mAtk": 1199.87571399976,
+            "mDef": 567.1848,
+            "maxHp": 18870.7182683107,
+            "maxMp": 1994.708,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 4504,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.481167
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4010,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 25320,
+        "name": "Sentinel of Ember",
+        "level": 80,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 7413.2545534839,
+            "pDef": 558.2728788,
+            "mAtk": 7859.00328968377,
+            "mDef": 544.6896,
+            "maxHp": 48632.4656466246,
+            "maxMp": 1884.48,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 4180,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1344,
+                            "min": 60,
+                            "max": 180,
+                            "chance": 0.458833
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4191,
+                "level": 9
+            },
+            {
+                "id": 4199,
+                "level": 9
+            },
+            {
+                "id": 4273,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4444,
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 18328,
+        "name": "Hall Alarm Device",
+        "level": 83,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1034.34087,
+            "pDef": 378.92625,
+            "mAtk": 760.9193205984,
+            "mDef": 277.281785,
+            "maxHp": 100000.0,
+            "maxMp": 1846.8,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4390,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 16
+            },
+            {
+                "id": 4413,
+                "level": 16
+            }
+        ]
+    },
+    {
+        "id": 29032,
+        "name": "Kerinne's Golem",
+        "level": 84,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 4864.32,
+            "pDef": 1310.88,
+            "mAtk": 3386.88,
+            "mDef": 479.616,
+            "maxHp": 2854.42094757852,
+            "maxMp": 1607.808,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29035,
+        "name": "Freki's Golem",
+        "level": 84,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 5024.6,
+            "pDef": 1340.9765,
+            "mAtk": 3539.6658,
+            "mDef": 490.626,
+            "maxHp": 20917.08,
+            "maxMp": 1657.536,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29041,
+        "name": "Inferno Golem",
+        "level": 84,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 10049.2,
+            "pDef": 1340.9765,
+            "mAtk": 14158.6632,
+            "mDef": 490.626,
+            "maxHp": 20917.08,
+            "maxMp": 1657.536,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4179,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 29042,
+        "name": "Inferno Golem",
+        "level": 84,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 5024.6,
+            "pDef": 1340.9765,
+            "mAtk": 3539.6658,
+            "mDef": 490.626,
+            "maxHp": 20917.08,
+            "maxMp": 1657.536,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29029,
+        "name": "Lavasaurus Pustbon",
+        "level": 85,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 2670.3603804899,
+            "pDef": 388.150473598966,
+            "mAtk": 812.454942994962,
+            "mDef": 284.031666989471,
+            "maxHp": 4129.70213428133,
+            "maxMp": 1980.30304497258,
+            "critRate": 8.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4607,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29048,
+        "name": "Evil Spirit",
+        "level": 85,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1637.21079615435,
+            "pDef": 1637.38608949103,
+            "mAtk": 1151.5428303933,
+            "mDef": 1091.59072648368,
+            "maxHp": 82844.5126642967,
+            "maxMp": 2177.28986625269,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 2,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29049,
+        "name": "Evil Spirit",
+        "level": 85,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1637.21079615435,
+            "pDef": 1637.38608949103,
+            "mAtk": 1151.5428303933,
+            "mDef": 1091.59072648368,
+            "maxHp": 82844.5126642967,
+            "maxMp": 2177.28986625269,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 2,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29052,
+        "name": "Follower Dummy",
+        "level": 85,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1216.23928591939,
+            "pDef": 3864.96881246637,
+            "mAtk": 838.839108132747,
+            "mDef": 2826.6352584085,
+            "maxHp": 3960.03406422627,
+            "maxMp": 2056.8288406974,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4390,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29053,
+        "name": "Follower Dummy",
+        "level": 85,
+        "type": "Monster",
+        "race": "MagicCreature",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1456.32495032888,
+            "pDef": 383.421920892449,
+            "mAtk": 994.481156766258,
+            "mDef": 280.571522036227,
+            "maxHp": 5448.83722464782,
+            "maxMp": 2036.46419871029,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4390,
+                "level": 1
+            }
+        ]
+    }
+]

@@ -1,0 +1,805 @@
+[
+    {
+        "id": 20612,
+        "name": "Salamander Rowin",
+        "level": 33,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 113.49065,
+            "pDef": 129.23095,
+            "mAtk": 77.49941,
+            "mDef": 86.043423444366,
+            "maxHp": 702.20463,
+            "maxMp": 372.96,
+            "critRate": 1.0
+        },
+        "exp": 2638,
+        "sp": 150,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 372,
+                "max": 743,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 436,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000308
+                        },
+                        {
+                            "itemId": 469,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000492
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1832,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.074215
+                        },
+                        {
+                            "itemId": 1866,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.044529
+                        },
+                        {
+                            "itemId": 1871,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.066793
+                        },
+                        {
+                            "itemId": 1885,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005567
+                        },
+                        {
+                            "itemId": 2188,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004771
+                        },
+                        {
+                            "itemId": 2274,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000478
+                        },
+                        {
+                            "itemId": 5220,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002672
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4001,
+                "level": 3
+            },
+            {
+                "id": 4009,
+                "level": 5
+            },
+            {
+                "id": 4035,
+                "level": 3
+            },
+            {
+                "id": 4100,
+                "level": 3
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 10
+            },
+            {
+                "id": 4410,
+                "level": 10
+            },
+            {
+                "id": 4411,
+                "level": 10
+            },
+            {
+                "id": 4412,
+                "level": 12
+            },
+            {
+                "id": 4413,
+                "level": 12
+            }
+        ]
+    },
+    {
+        "id": 20619,
+        "name": "Rowin Undine",
+        "level": 33,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 113.49065,
+            "pDef": 129.23095,
+            "mAtk": 77.49941,
+            "mDef": 86.043423444366,
+            "maxHp": 702.20463,
+            "maxMp": 372.96,
+            "critRate": 1.0
+        },
+        "exp": 2504,
+        "sp": 144,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 353,
+                "max": 705,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 157,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.1e-05
+                        },
+                        {
+                            "itemId": 186,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.1e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1867,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.098599
+                        },
+                        {
+                            "itemId": 1872,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.098599
+                        },
+                        {
+                            "itemId": 1875,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00493
+                        },
+                        {
+                            "itemId": 1881,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00986
+                        },
+                        {
+                            "itemId": 2027,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001938
+                        },
+                        {
+                            "itemId": 2154,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007918
+                        },
+                        {
+                            "itemId": 2278,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000528
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4010,
+                "level": 5
+            },
+            {
+                "id": 4151,
+                "level": 3
+            },
+            {
+                "id": 4160,
+                "level": 3
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 10
+            },
+            {
+                "id": 4410,
+                "level": 10
+            },
+            {
+                "id": 4411,
+                "level": 10
+            },
+            {
+                "id": 4412,
+                "level": 12
+            },
+            {
+                "id": 4413,
+                "level": 12
+            }
+        ]
+    },
+    {
+        "id": 25190,
+        "name": "Mumu's Wizard",
+        "level": 33,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 374.810708687992,
+            "pDef": 193.846425,
+            "mAtk": 79.6018953075482,
+            "mDef": 189.14,
+            "maxHp": 6689.08130706126,
+            "maxMp": 372.96,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 300,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6036,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.01072
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4194,
+                "level": 3
+            },
+            {
+                "id": 4202,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 25191,
+        "name": "Mumu's Warrior",
+        "level": 33,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 562.230118784958,
+            "pDef": 193.846425,
+            "mAtk": 179.112100596385,
+            "mDef": 189.14,
+            "maxHp": 9983.70344337502,
+            "maxMp": 372.96,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 300,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1341,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.536
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4722,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 27116,
+        "name": "Lava Salamander",
+        "level": 35,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 129.32896,
+            "pDef": 136.72948,
+            "mAtk": 88.31491,
+            "mDef": 100.0527,
+            "maxHp": 772.73802,
+            "maxMp": 402.6,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 27120,
+        "name": "Luell Of Zephyr Winds",
+        "level": 37,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 146.82587,
+            "pDef": 144.47758,
+            "mAtk": 100.26304,
+            "mDef": 105.72243,
+            "maxHp": 847.31754,
+            "maxMp": 432.72,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4037,
+                "level": 2
+            }
+        ]
+    },
+    {
+        "id": 25083,
+        "name": "Cat Gang",
+        "level": 38,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 545.464279443515,
+            "pDef": 222.664305,
+            "mAtk": 114.822992852265,
+            "mDef": 217.24,
+            "maxHp": 8799.94642214872,
+            "maxMp": 447.96,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 432,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1341,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.698667
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4196,
+                "level": 3
+            },
+            {
+                "id": 4200,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 25084,
+        "name": "Cat Gang",
+        "level": 38,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 818.216874587137,
+            "pDef": 222.664305,
+            "mAtk": 258.363037300478,
+            "mDef": 217.24,
+            "maxHp": 13134.2483912668,
+            "maxMp": 447.96,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 432,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6036,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.013973
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4727,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 27102,
+        "name": "Pako The Cat",
+        "level": 38,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 156.22273,
+            "pDef": 148.44287,
+            "mAtk": 106.67987,
+            "mDef": 108.62405,
+            "maxHp": 886.09975,
+            "maxMp": 447.96,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 27103,
+        "name": "Unicorn Racer",
+        "level": 38,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 156.22273,
+            "pDef": 148.44287,
+            "mAtk": 106.67987,
+            "mDef": 108.62405,
+            "maxHp": 886.09975,
+            "maxMp": 447.96,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 25215,
+        "name": "Sika's Wizard",
+        "level": 39,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 586.570278918394,
+            "pDef": 228.70128,
+            "mAtk": 123.012504027433,
+            "mDef": 223.14,
+            "maxHp": 9312.60864407141,
+            "maxMp": 463.32,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 464,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1341,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.736
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4191,
+                "level": 3
+            },
+            {
+                "id": 4200,
+                "level": 3
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 25216,
+        "name": "Sika's Fighter",
+        "level": 39,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 879.877415312974,
+            "pDef": 228.70128,
+            "mAtk": 276.790243634882,
+            "mDef": 223.14,
+            "maxHp": 13899.4158866737,
+            "maxMp": 463.32,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 464,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6036,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.01472
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4732,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 27105,
+        "name": "Mimi The Cat",
+        "level": 39,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 166.06476,
+            "pDef": 152.46752,
+            "mAtk": 113.4007,
+            "mDef": 111.56912,
+            "maxHp": 925.85879,
+            "maxMp": 463.32,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 27106,
+        "name": "Unicorn Phantasm",
+        "level": 40,
+        "type": "Monster",
+        "race": "Spirit",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 176.36077,
+            "pDef": 156.55035,
+            "mAtk": 120.43155,
+            "mDef": 114.55675,
+            "maxHp": 966.57792,
+            "maxMp": 478.8,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    }
+]

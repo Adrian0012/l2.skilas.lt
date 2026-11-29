@@ -1,0 +1,555 @@
+[
+    {
+        "id": 21191,
+        "name": "Gigant Cleric",
+        "level": 33,
+        "type": "Monster",
+        "race": "Angel",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 113.49065,
+            "pDef": 129.23095,
+            "mAtk": 77.49941,
+            "mDef": 86.043423444366,
+            "maxHp": 702.20463,
+            "maxMp": 372.96,
+            "critRate": 1.0
+        },
+        "exp": 5228,
+        "sp": 300,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6360,
+                            "min": 108,
+                            "max": 211,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6361,
+                            "min": 33,
+                            "max": 63,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6362,
+                            "min": 22,
+                            "max": 41,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 47,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001127
+                        },
+                        {
+                            "itemId": 628,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001611
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 1864,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.17167
+                        },
+                        {
+                            "itemId": 1869,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.17167
+                        },
+                        {
+                            "itemId": 1880,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.017167
+                        },
+                        {
+                            "itemId": 2155,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.027556
+                        },
+                        {
+                            "itemId": 5550,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00229
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4078,
+                "level": 3
+            },
+            {
+                "id": 4285,
+                "level": 5
+            },
+            {
+                "id": 4336,
+                "level": 2
+            },
+            {
+                "id": 4408,
+                "level": 12
+            },
+            {
+                "id": 4410,
+                "level": 13
+            },
+            {
+                "id": 4411,
+                "level": 13
+            },
+            {
+                "id": 4412,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 21192,
+        "name": "Gigant Officer",
+        "level": 36,
+        "type": "Monster",
+        "race": "Angel",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 137.86467,
+            "pDef": 140.57278,
+            "mAtk": 94.1437,
+            "mDef": 93.5949427192352,
+            "maxHp": 809.52639,
+            "maxMp": 417.6,
+            "critRate": 4.0
+        },
+        "exp": 6676,
+        "sp": 404,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6360,
+                            "min": 96,
+                            "max": 192,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6361,
+                            "min": 68,
+                            "max": 136,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6362,
+                            "min": 24,
+                            "max": 44,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 83,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 5.1e-05
+                        },
+                        {
+                            "itemId": 124,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.8e-05
+                        },
+                        {
+                            "itemId": 127,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.8e-05
+                        },
+                        {
+                            "itemId": 130,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.8e-05
+                        },
+                        {
+                            "itemId": 144,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 5.1e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 1865,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1870,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1874,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010417
+                        },
+                        {
+                            "itemId": 2026,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002191
+                        },
+                        {
+                            "itemId": 2191,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021277
+                        },
+                        {
+                            "itemId": 8317,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001481
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4029,
+                "level": 2
+            },
+            {
+                "id": 4285,
+                "level": 3
+            },
+            {
+                "id": 4287,
+                "level": 3
+            },
+            {
+                "id": 4336,
+                "level": 2
+            },
+            {
+                "id": 4408,
+                "level": 12
+            },
+            {
+                "id": 4410,
+                "level": 13
+            },
+            {
+                "id": 4411,
+                "level": 13
+            },
+            {
+                "id": 4412,
+                "level": 12
+            },
+            {
+                "id": 4413,
+                "level": 9
+            }
+        ]
+    },
+    {
+        "id": 21193,
+        "name": "Gigant Raider",
+        "level": 39,
+        "type": "Monster",
+        "race": "Angel",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 166.06476,
+            "pDef": 152.46752,
+            "mAtk": 113.4007,
+            "mDef": 101.514599764346,
+            "maxHp": 925.85879,
+            "maxMp": 463.32,
+            "critRate": 4.0
+        },
+        "exp": 7888,
+        "sp": 500,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6360,
+                            "min": 89,
+                            "max": 178,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6361,
+                            "min": 105,
+                            "max": 206,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6362,
+                            "min": 24,
+                            "max": 45,
+                            "chance": 0.7
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 88,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        },
+                        {
+                            "itemId": 90,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        },
+                        {
+                            "itemId": 158,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        },
+                        {
+                            "itemId": 169,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        },
+                        {
+                            "itemId": 172,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 1.8e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 1866,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1871,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.125
+                        },
+                        {
+                            "itemId": 1877,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010938
+                        },
+                        {
+                            "itemId": 2031,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001267
+                        },
+                        {
+                            "itemId": 2032,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001157
+                        },
+                        {
+                            "itemId": 2035,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001267
+                        },
+                        {
+                            "itemId": 2036,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001267
+                        },
+                        {
+                            "itemId": 2037,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001267
+                        },
+                        {
+                            "itemId": 2147,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.016949
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 7638,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.078207
+                        }
+                    ]
+                },
+                {
+                    "category": 7,
+                    "items": [
+                        {
+                            "itemId": 7639,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.078207
+                        }
+                    ]
+                },
+                {
+                    "category": 8,
+                    "items": [
+                        {
+                            "itemId": 7640,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.078207
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4032,
+                "level": 3
+            },
+            {
+                "id": 4287,
+                "level": 5
+            },
+            {
+                "id": 4336,
+                "level": 2
+            },
+            {
+                "id": 4408,
+                "level": 12
+            },
+            {
+                "id": 4410,
+                "level": 13
+            },
+            {
+                "id": 4411,
+                "level": 13
+            },
+            {
+                "id": 4412,
+                "level": 12
+            },
+            {
+                "id": 4413,
+                "level": 9
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    }
+]

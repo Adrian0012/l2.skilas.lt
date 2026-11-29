@@ -1,0 +1,316 @@
+[
+    {
+        "id": 25306,
+        "name": "Soul of Fire Nastron",
+        "level": 80,
+        "type": "RaidBoss",
+        "race": "Spirit",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 919.753931716379,
+            "pDef": 1185.643995,
+            "mAtk": 309.854019612594,
+            "mDef": 578.3992,
+            "maxHp": 240490.391893436,
+            "maxMp": 2051.19,
+            "critRate": 4.0
+        },
+        "exp": 2981439,
+        "sp": 952059,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6364,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003599
+                        },
+                        {
+                            "itemId": 6372,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003599
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6676,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010901
+                        },
+                        {
+                            "itemId": 6677,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010901
+                        },
+                        {
+                            "itemId": 6681,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010901
+                        },
+                        {
+                            "itemId": 6682,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010901
+                        },
+                        {
+                            "itemId": 6685,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010901
+                        },
+                        {
+                            "itemId": 6686,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010901
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6578,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.050586
+                        },
+                        {
+                            "itemId": 6688,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.126523
+                        },
+                        {
+                            "itemId": 6696,
+                            "min": 4,
+                            "max": 12,
+                            "chance": 0.240999
+                        },
+                        {
+                            "itemId": 6703,
+                            "min": 8,
+                            "max": 24,
+                            "chance": 0.173629
+                        },
+                        {
+                            "itemId": 6704,
+                            "min": 14,
+                            "max": 40,
+                            "chance": 0.102891
+                        },
+                        {
+                            "itemId": 6708,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.069452
+                        },
+                        {
+                            "itemId": 6709,
+                            "min": 28,
+                            "max": 82,
+                            "chance": 0.05051
+                        },
+                        {
+                            "itemId": 6712,
+                            "min": 36,
+                            "max": 108,
+                            "chance": 0.038585
+                        },
+                        {
+                            "itemId": 6713,
+                            "min": 46,
+                            "max": 136,
+                            "chance": 0.030529
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 3936,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.569081
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4188,
+                "level": 1
+            },
+            {
+                "id": 4190,
+                "level": 1
+            },
+            {
+                "id": 4194,
+                "level": 1
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4906,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25316,
+        "name": "Soul of Water Ashutar",
+        "level": 80,
+        "type": "RaidBoss",
+        "race": "Spirit",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 919.753931716379,
+            "pDef": 1185.643995,
+            "mAtk": 309.854019612594,
+            "mDef": 578.3992,
+            "maxHp": 240490.391893436,
+            "maxMp": 2051.19,
+            "critRate": 4.0
+        },
+        "exp": 2981439,
+        "sp": 952059,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6371,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007197
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6680,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.013457
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6695,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.620691
+                        },
+                        {
+                            "itemId": 6707,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.241685
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 3936,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.569081
+                        },
+                        {
+                            "itemId": 6578,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.050586
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4010,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4187,
+                "level": 1
+            },
+            {
+                "id": 4190,
+                "level": 1
+            },
+            {
+                "id": 4196,
+                "level": 1
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4910,
+                "level": 1
+            }
+        ]
+    }
+]

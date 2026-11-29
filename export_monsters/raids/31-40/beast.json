@@ -1,0 +1,260 @@
+[
+    {
+        "id": 25208,
+        "name": "Water Couatle Ateka",
+        "level": 40,
+        "type": "RaidBoss",
+        "race": "Beast",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 236.34363334721,
+            "pDef": 469.65105,
+            "mAtk": 18.6629186045602,
+            "mDef": 229.12,
+            "maxHp": 91937.3861400206,
+            "maxMp": 478.8,
+            "critRate": 4.0
+        },
+        "exp": 1279280,
+        "sp": 187517,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 354,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.199738
+                        },
+                        {
+                            "itemId": 381,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.319201
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 951,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.47547
+                        },
+                        {
+                            "itemId": 952,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.145283
+                        },
+                        {
+                            "itemId": 1959,
+                            "min": 96,
+                            "max": 288,
+                            "chance": 0.070755
+                        },
+                        {
+                            "itemId": 1960,
+                            "min": 105,
+                            "max": 315,
+                            "chance": 0.131595
+                        },
+                        {
+                            "itemId": 6573,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.017434
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8164,
+                            "min": 6,
+                            "max": 9,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 4
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4864,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25490,
+        "name": "Gwindorr",
+        "level": 40,
+        "type": "RaidBoss",
+        "race": "Beast",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 236.34363334721,
+            "pDef": 469.65105,
+            "mAtk": 18.6629186045602,
+            "mDef": 229.12,
+            "maxHp": 91937.3861400206,
+            "maxMp": 478.8,
+            "critRate": 4.0
+        },
+        "exp": 915400,
+        "sp": 105938,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 263,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.032459
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 631,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.124193
+                        },
+                        {
+                            "itemId": 2413,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.087395
+                        },
+                        {
+                            "itemId": 2495,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.124193
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1964,
+                            "min": 40,
+                            "max": 120,
+                            "chance": 0.083422
+                        },
+                        {
+                            "itemId": 2073,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.478774
+                        },
+                        {
+                            "itemId": 2936,
+                            "min": 14,
+                            "max": 42,
+                            "chance": 0.216482
+                        },
+                        {
+                            "itemId": 2945,
+                            "min": 81,
+                            "max": 243,
+                            "chance": 0.041196
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 951,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.875931
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8164,
+                            "min": 4,
+                            "max": 9,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4743,
+                "level": 4
+            },
+            {
+                "id": 4974,
+                "level": 1
+            }
+        ]
+    }
+]

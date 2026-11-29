@@ -1,0 +1,149 @@
+[
+    {
+        "id": 25305,
+        "name": "Ketra's Chief Brakki",
+        "level": 80,
+        "type": "RaidBoss",
+        "race": "Animal",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 3099.18466694754,
+            "pDef": 1185.643995,
+            "mAtk": 1426.64874503057,
+            "mDef": 578.3992,
+            "maxHp": 689061.278161977,
+            "maxMp": 2051.19,
+            "critRate": 4.0
+        },
+        "exp": 2981440,
+        "sp": 952059,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6370,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007197
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6724,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021094
+                        },
+                        {
+                            "itemId": 6725,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.031598
+                        },
+                        {
+                            "itemId": 6726,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.015799
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6698,
+                            "min": 9,
+                            "max": 27,
+                            "chance": 0.425832
+                        },
+                        {
+                            "itemId": 6699,
+                            "min": 40,
+                            "max": 120,
+                            "chance": 0.106317
+                        },
+                        {
+                            "itemId": 6700,
+                            "min": 14,
+                            "max": 42,
+                            "chance": 0.166845
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.030352
+                        },
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.303513
+                        },
+                        {
+                            "itemId": 6577,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005059
+                        },
+                        {
+                            "itemId": 6694,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.644043
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4173,
+                "level": 1
+            },
+            {
+                "id": 4177,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4726,
+                "level": 1
+            },
+            {
+                "id": 4736,
+                "level": 1
+            },
+            {
+                "id": 4905,
+                "level": 1
+            }
+        ]
+    }
+]

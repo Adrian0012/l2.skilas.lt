@@ -1,0 +1,457 @@
+[
+    {
+        "id": 25153,
+        "name": "Claws of Shadar",
+        "level": 34,
+        "type": "Monster",
+        "race": "Fairie",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 606.971204239169,
+            "pDef": 199.4229,
+            "mAtk": 192.649791042096,
+            "mDef": 194.58,
+            "maxHp": 10526.6678685797,
+            "maxMp": 387.72,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 324,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1341,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.565333
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4731,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 21214,
+        "name": "Vault Sentinel",
+        "level": 35,
+        "type": "Monster",
+        "race": "Fairie",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 129.32896,
+            "pDef": 136.72948,
+            "mAtk": 88.31491,
+            "mDef": 91.0360303625432,
+            "maxHp": 772.73802,
+            "maxMp": 402.6,
+            "critRate": 4.0
+        },
+        "exp": 5600,
+        "sp": 332,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 781,
+                "max": 1559,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 223,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 4.1e-05
+                        },
+                        {
+                            "itemId": 238,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 4.1e-05
+                        },
+                        {
+                            "itemId": 239,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 4.1e-05
+                        },
+                        {
+                            "itemId": 241,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 4.1e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1865,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1870,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.166667
+                        },
+                        {
+                            "itemId": 1875,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.012346
+                        },
+                        {
+                            "itemId": 1879,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.029412
+                        },
+                        {
+                            "itemId": 2028,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.002338
+                        },
+                        {
+                            "itemId": 2189,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007246
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4032,
+                "level": 3
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4408,
+                "level": 12
+            }
+        ]
+    },
+    {
+        "id": 21238,
+        "name": "Grave Sentinel",
+        "level": 35,
+        "type": "Monster",
+        "race": "Fairie",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 129.32896,
+            "pDef": 136.72948,
+            "mAtk": 88.31491,
+            "mDef": 91.0360303625432,
+            "maxHp": 772.73802,
+            "maxMp": 402.6,
+            "critRate": 4.0
+        },
+        "exp": 5600,
+        "sp": 332,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 781,
+                "max": 1559,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 260,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000203
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 1341,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.234192
+                        },
+                        {
+                            "itemId": 1874,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.009368
+                        },
+                        {
+                            "itemId": 1878,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.056206
+                        },
+                        {
+                            "itemId": 1884,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.086472
+                        },
+                        {
+                            "itemId": 1889,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.009368
+                        },
+                        {
+                            "itemId": 2190,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010037
+                        },
+                        {
+                            "itemId": 5220,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005621
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4032,
+                "level": 3
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4333,
+                "level": 5
+            },
+            {
+                "id": 4408,
+                "level": 12
+            }
+        ]
+    },
+    {
+        "id": 27121,
+        "name": "Actea Of Verdant Wilds",
+        "level": 37,
+        "type": "Monster",
+        "race": "Fairie",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 146.82587,
+            "pDef": 144.47758,
+            "mAtk": 100.26304,
+            "mDef": 105.72243,
+            "maxHp": 847.31754,
+            "maxMp": 432.72,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 25488,
+        "name": "Spirit of Gildor",
+        "level": 39,
+        "type": "Monster",
+        "race": "Fairie",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 586.570278918394,
+            "pDef": 228.70128,
+            "mAtk": 123.012504027433,
+            "mDef": 223.14,
+            "maxHp": 9312.60864407141,
+            "maxMp": 463.32,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 464,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6036,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.01472
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4010,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4196,
+                "level": 3
+            },
+            {
+                "id": 4200,
+                "level": 3
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            }
+        ]
+    },
+    {
+        "id": 25489,
+        "name": "Guardian of Gildor",
+        "level": 39,
+        "type": "Monster",
+        "race": "Fairie",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 879.877415312974,
+            "pDef": 228.70128,
+            "mAtk": 276.790243634882,
+            "mDef": 223.14,
+            "maxHp": 13899.4158866737,
+            "maxMp": 463.32,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 464,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 1341,
+                            "min": 20,
+                            "max": 60,
+                            "chance": 0.736
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4010,
+                "level": 5
+            },
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4279,
+                "level": 1
+            },
+            {
+                "id": 4414,
+                "level": 3
+            },
+            {
+                "id": 4743,
+                "level": 3
+            }
+        ]
+    }
+]

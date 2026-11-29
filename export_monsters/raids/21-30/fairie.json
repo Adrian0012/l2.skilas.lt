@@ -1,0 +1,143 @@
+[
+    {
+        "id": 25019,
+        "name": "Pan Dryad",
+        "level": 25,
+        "type": "RaidBoss",
+        "race": "Fairie",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 148.444637760902,
+            "pDef": 305.50599,
+            "mAtk": 18.7186896910546,
+            "mDef": 149.04,
+            "maxHp": 86632.6170728744,
+            "maxMp": 259.2,
+            "critRate": 4.0
+        },
+        "exp": 730469,
+        "sp": 69595,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 316,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.044887
+                        },
+                        {
+                            "itemId": 317,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.044887
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 393,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.095188
+                        },
+                        {
+                            "itemId": 394,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.095188
+                        },
+                        {
+                            "itemId": 415,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.15198
+                        },
+                        {
+                            "itemId": 416,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.15198
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1938,
+                            "min": 53,
+                            "max": 157,
+                            "chance": 0.046318
+                        },
+                        {
+                            "itemId": 1939,
+                            "min": 24,
+                            "max": 72,
+                            "chance": 0.132379
+                        },
+                        {
+                            "itemId": 2030,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.423054
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 956,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.586108
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4172,
+                "level": 2
+            },
+            {
+                "id": 4175,
+                "level": 2
+            },
+            {
+                "id": 4177,
+                "level": 2
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4732,
+                "level": 2
+            },
+            {
+                "id": 4796,
+                "level": 1
+            }
+        ]
+    }
+]

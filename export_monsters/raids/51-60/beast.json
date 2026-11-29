@@ -1,0 +1,114 @@
+[
+    {
+        "id": 25463,
+        "name": "Harit Guardian Garangky",
+        "level": 56,
+        "type": "RaidBoss",
+        "race": "Beast",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 643.78480571784,
+            "pDef": 685.20405,
+            "mAtk": 100.162908399054,
+            "mDef": 334.26,
+            "maxHp": 196306.513055728,
+            "maxMp": 918.8,
+            "critRate": 4.0
+        },
+        "exp": 1444796,
+        "sp": 221098,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 2391,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.029113
+                        },
+                        {
+                            "itemId": 2392,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.029113
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 947,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.106574
+                        },
+                        {
+                            "itemId": 4082,
+                            "min": 24,
+                            "max": 72,
+                            "chance": 0.120961
+                        },
+                        {
+                            "itemId": 4083,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.387076
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 948,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.666088
+                        },
+                        {
+                            "itemId": 6571,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007613
+                        },
+                        {
+                            "itemId": 8165,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4178,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4965,
+                "level": 1
+            }
+        ]
+    }
+]

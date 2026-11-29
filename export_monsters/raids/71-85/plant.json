@@ -1,0 +1,118 @@
+[
+    {
+        "id": 25249,
+        "name": "Palatanos of Horrific Power",
+        "level": 75,
+        "type": "RaidBoss",
+        "race": "Plant",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2451.2234804188,
+            "pDef": 957.73869,
+            "mAtk": 868.876026814078,
+            "mDef": 467.22,
+            "maxHp": 397437.25144009,
+            "maxMp": 1507.8,
+            "critRate": 1.0
+        },
+        "exp": 4832156,
+        "sp": 847950,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6674,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.025881
+                        },
+                        {
+                            "itemId": 6675,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.041305
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6701,
+                            "min": 53,
+                            "max": 157,
+                            "chance": 0.093828
+                        },
+                        {
+                            "itemId": 6702,
+                            "min": 24,
+                            "max": 72,
+                            "chance": 0.264209
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 3936,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.719611
+                        },
+                        {
+                            "itemId": 6578,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.063966
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 8
+            },
+            {
+                "id": 4273,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4275,
+                "level": 2
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4881,
+                "level": 1
+            }
+        ]
+    }
+]

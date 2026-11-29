@@ -1,0 +1,54 @@
+[
+    {
+        "id": 27286,
+        "name": "Fallen Knight Adhil",
+        "level": 76,
+        "type": "Monster",
+        "race": "Human",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 815.37145,
+            "pDef": 323.78455,
+            "mAtk": 556.793,
+            "mDef": 236.93149,
+            "maxHp": 2719.97952,
+            "maxMp": 1540.8,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4032,
+                "level": 8
+            },
+            {
+                "id": 4073,
+                "level": 8
+            },
+            {
+                "id": 4412,
+                "level": 18
+            },
+            {
+                "id": 4414,
+                "level": 1
+            },
+            {
+                "id": 4572,
+                "level": 8
+            }
+        ]
+    }
+]

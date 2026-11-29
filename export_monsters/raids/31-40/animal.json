@@ -1,0 +1,137 @@
+[
+    {
+        "id": 25098,
+        "name": "Sejarr's Servitor",
+        "level": 35,
+        "type": "RaidBoss",
+        "race": "Animal",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 327.391297293902,
+            "pDef": 410.18844,
+            "mAtk": 51.7199871013021,
+            "mDef": 200.1,
+            "maxHp": 138899.136909231,
+            "maxMp": 402.6,
+            "critRate": 4.0
+        },
+        "exp": 1018607,
+        "sp": 103175,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 70,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021252
+                        },
+                        {
+                            "itemId": 2499,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021252
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 396,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.118891
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1952,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.340356
+                        },
+                        {
+                            "itemId": 2047,
+                            "min": 4,
+                            "max": 12,
+                            "chance": 0.210182
+                        },
+                        {
+                            "itemId": 2967,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.110581
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 952,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.367314
+                        },
+                        {
+                            "itemId": 4589,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.137743
+                        },
+                        {
+                            "itemId": 4590,
+                            "min": 3,
+                            "max": 7,
+                            "chance": 0.110194
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4173,
+                "level": 3
+            },
+            {
+                "id": 4177,
+                "level": 3
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4732,
+                "level": 3
+            },
+            {
+                "id": 4737,
+                "level": 3
+            },
+            {
+                "id": 4825,
+                "level": 1
+            }
+        ]
+    }
+]

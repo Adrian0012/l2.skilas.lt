@@ -1,0 +1,340 @@
+[
+    {
+        "id": 25523,
+        "name": "Plague Golem",
+        "level": 73,
+        "type": "RaidBoss",
+        "race": "MagicCreature",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 4680.09940116917,
+            "pDef": 930.08877,
+            "mAtk": 3338.16498534774,
+            "mDef": 453.74,
+            "maxHp": 776489.863367776,
+            "maxMp": 1442.4,
+            "critRate": 4.0
+        },
+        "exp": 440000,
+        "sp": 40000,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 8169,
+                            "min": 1,
+                            "max": 2,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8176,
+                            "min": 4,
+                            "max": 8,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4172,
+                "level": 1
+            },
+            {
+                "id": 4173,
+                "level": 1
+            },
+            {
+                "id": 4177,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4730,
+                "level": 1
+            },
+            {
+                "id": 5034,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25524,
+        "name": "Flamestone Giant",
+        "level": 76,
+        "type": "RaidBoss",
+        "race": "MagicCreature",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2501.79548333906,
+            "pDef": 971.35365,
+            "mAtk": 888.048862829437,
+            "mDef": 473.86,
+            "maxHp": 401886.766608773,
+            "maxMp": 1540.8,
+            "critRate": 1.0
+        },
+        "exp": 4888056,
+        "sp": 961047,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6725,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.031598
+                        },
+                        {
+                            "itemId": 6726,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.015799
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6698,
+                            "min": 11,
+                            "max": 27,
+                            "chance": 0.425832
+                        },
+                        {
+                            "itemId": 6699,
+                            "min": 43,
+                            "max": 108,
+                            "chance": 0.106317
+                        },
+                        {
+                            "itemId": 6700,
+                            "min": 25,
+                            "max": 37,
+                            "chance": 0.166845
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6689,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.322913
+                        },
+                        {
+                            "itemId": 6690,
+                            "min": 2,
+                            "max": 4,
+                            "chance": 0.425832
+                        },
+                        {
+                            "itemId": 6697,
+                            "min": 3,
+                            "max": 6,
+                            "chance": 0.115235
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8731,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.512715
+                        },
+                        {
+                            "itemId": 8751,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.152713
+                        },
+                        {
+                            "itemId": 8761,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.086125
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4178,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 5035,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25290,
+        "name": "Daimon the White-Eyed",
+        "level": 78,
+        "type": "RaidBoss",
+        "race": "MagicCreature",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2592.71886885803,
+            "pDef": 998.10183,
+            "mAtk": 929.620860138406,
+            "mDef": 486.92,
+            "maxHp": 410600.548543185,
+            "maxMp": 1607.4,
+            "critRate": 1.0
+        },
+        "exp": 2318004,
+        "sp": 1136977,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6367,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.011847
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6674,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.013476
+                        },
+                        {
+                            "itemId": 6675,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.021507
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 6691,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.260326
+                        },
+                        {
+                            "itemId": 6701,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.341978
+                        },
+                        {
+                            "itemId": 6702,
+                            "min": 24,
+                            "max": 72,
+                            "chance": 0.137568
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 3936,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.468368
+                        },
+                        {
+                            "itemId": 6578,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.083266
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4185,
+                "level": 8
+            },
+            {
+                "id": 4190,
+                "level": 8
+            },
+            {
+                "id": 4192,
+                "level": 8
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4900,
+                "level": 1
+            }
+        ]
+    }
+]

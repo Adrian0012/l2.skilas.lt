@@ -1,0 +1,310 @@
+[
+    {
+        "id": 29030,
+        "name": "Fenril Hound Kerinne",
+        "level": 84,
+        "type": "RaidBoss",
+        "race": "Beast",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2512.3,
+            "pDef": 2681.953,
+            "mAtk": 586.96652138195,
+            "mDef": 490.626,
+            "maxHp": 104586.37,
+            "maxMp": 1657.536,
+            "critRate": 4.0
+        },
+        "exp": 2589552,
+        "sp": 1226568,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6652,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.186739
+                        },
+                        {
+                            "itemId": 6654,
+                            "min": 18,
+                            "max": 54,
+                            "chance": 0.06484
+                        },
+                        {
+                            "itemId": 6655,
+                            "min": 14,
+                            "max": 42,
+                            "chance": 0.041683
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4178,
+                "level": 9
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4978,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29033,
+        "name": "Fenril Hound Freki",
+        "level": 84,
+        "type": "RaidBoss",
+        "race": "Beast",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2593.57,
+            "pDef": 2742.236,
+            "mAtk": 611.11393355078,
+            "mDef": 501.662,
+            "maxHp": 105872.34,
+            "maxMp": 1708.14,
+            "critRate": 4.0
+        },
+        "exp": 2554272,
+        "sp": 1257012,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6652,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.189407
+                        },
+                        {
+                            "itemId": 6654,
+                            "min": 18,
+                            "max": 54,
+                            "chance": 0.065766
+                        },
+                        {
+                            "itemId": 6655,
+                            "min": 14,
+                            "max": 42,
+                            "chance": 0.042279
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 9
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4979,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29036,
+        "name": "Fenril Hound Uruz",
+        "level": 84,
+        "type": "RaidBoss",
+        "race": "Beast",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 5351.94,
+            "pDef": 2802.591,
+            "mAtk": 635.498613944512,
+            "mDef": 512.721,
+            "maxHp": 214199.37,
+            "maxMp": 1759.626,
+            "critRate": 4.0
+        },
+        "exp": 2526048,
+        "sp": 1289662,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6652,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.192247
+                        },
+                        {
+                            "itemId": 6654,
+                            "min": 18,
+                            "max": 54,
+                            "chance": 0.066752
+                        },
+                        {
+                            "itemId": 6655,
+                            "min": 14,
+                            "max": 42,
+                            "chance": 0.042912
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4170,
+                "level": 9
+            },
+            {
+                "id": 4172,
+                "level": 9
+            },
+            {
+                "id": 4175,
+                "level": 9
+            },
+            {
+                "id": 4177,
+                "level": 9
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4980,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29037,
+        "name": "Fenril Hound Kinaz",
+        "level": 84,
+        "type": "RaidBoss",
+        "race": "Beast",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2759.5,
+            "pDef": 2863.0,
+            "mAtk": 660.073042542101,
+            "mDef": 523.7,
+            "maxHp": 108266.5,
+            "maxMp": 1812.0,
+            "critRate": 4.0
+        },
+        "exp": 2504880,
+        "sp": 1322688,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6652,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.194987
+                        },
+                        {
+                            "itemId": 6654,
+                            "min": 18,
+                            "max": 54,
+                            "chance": 0.067704
+                        },
+                        {
+                            "itemId": 6655,
+                            "min": 14,
+                            "max": 42,
+                            "chance": 0.043524
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4184,
+                "level": 9
+            },
+            {
+                "id": 4188,
+                "level": 9
+            },
+            {
+                "id": 4195,
+                "level": 9
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4981,
+                "level": 1
+            }
+        ]
+    }
+]

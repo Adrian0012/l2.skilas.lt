@@ -1,0 +1,236 @@
+[
+    {
+        "id": 25189,
+        "name": "Cronos's Servitor Mumu",
+        "level": 34,
+        "type": "RaidBoss",
+        "race": "Spirit",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 151.742801059792,
+            "pDef": 398.8458,
+            "mAtk": 12.040611940131,
+            "mDef": 194.58,
+            "maxHp": 65791.6741786232,
+            "maxMp": 387.72,
+            "critRate": 4.0
+        },
+        "exp": 1001975,
+        "sp": 100648,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 280,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.042149
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 438,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.117898
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1953,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.33751
+                        },
+                        {
+                            "itemId": 2054,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.538062
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 952,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.273183
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 3
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4862,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25082,
+        "name": "Leader of Cat Gang",
+        "level": 39,
+        "type": "RaidBoss",
+        "race": "Spirit",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 219.969353828243,
+            "pDef": 457.40256,
+            "mAtk": 17.2993902271801,
+            "mDef": 223.14,
+            "maxHp": 86871.3492917109,
+            "maxMp": 463.32,
+            "critRate": 4.0
+        },
+        "exp": 1078255,
+        "sp": 134578,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 71,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.020136
+                        },
+                        {
+                            "itemId": 72,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.020136
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 439,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.081108
+                        },
+                        {
+                            "itemId": 471,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.129703
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1954,
+                            "min": 24,
+                            "max": 72,
+                            "chance": 0.170231
+                        },
+                        {
+                            "itemId": 1962,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.327889
+                        },
+                        {
+                            "itemId": 2059,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.114168
+                        },
+                        {
+                            "itemId": 2060,
+                            "min": 4,
+                            "max": 12,
+                            "chance": 0.228826
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 4589,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.332064
+                        },
+                        {
+                            "itemId": 4590,
+                            "min": 2,
+                            "max": 4,
+                            "chance": 0.221377
+                        },
+                        {
+                            "itemId": 6574,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.113851
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 3
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4819,
+                "level": 1
+            }
+        ]
+    }
+]

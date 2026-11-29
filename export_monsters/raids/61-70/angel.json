@@ -1,0 +1,151 @@
+[
+    {
+        "id": 25325,
+        "name": "Flame of Splendor Barakiel",
+        "level": 70,
+        "type": "RaidBoss",
+        "race": "Angel",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2154.88111713047,
+            "pDef": 887.74791,
+            "mAtk": 717.403871261232,
+            "mDef": 433.08,
+            "maxHp": 373386.071242416,
+            "maxMp": 1345.8,
+            "critRate": 4.0
+        },
+        "exp": 4135551,
+        "sp": 777993,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5312,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.090065
+                        },
+                        {
+                            "itemId": 5315,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.128525
+                        },
+                        {
+                            "itemId": 5317,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.090065
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 5495,
+                            "min": 40,
+                            "max": 120,
+                            "chance": 0.225659
+                        },
+                        {
+                            "itemId": 5527,
+                            "min": 81,
+                            "max": 243,
+                            "chance": 0.087741
+                        },
+                        {
+                            "itemId": 5528,
+                            "min": 140,
+                            "max": 420,
+                            "chance": 0.050765
+                        },
+                        {
+                            "itemId": 6570,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.154111
+                        },
+                        {
+                            "itemId": 6578,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.061645
+                        },
+                        {
+                            "itemId": 8172,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.25
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8176,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8619,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.75
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4188,
+                "level": 7
+            },
+            {
+                "id": 4190,
+                "level": 7
+            },
+            {
+                "id": 4192,
+                "level": 7
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4913,
+                "level": 1
+            }
+        ]
+    }
+]

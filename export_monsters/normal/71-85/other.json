@@ -1,0 +1,38 @@
+[
+    {
+        "id": 18344,
+        "name": "Ancient Egg",
+        "level": 78,
+        "type": "Monster",
+        "race": "Other",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 998.77667,
+            "pDef": 365.6202,
+            "mAtk": 709.589203596,
+            "mDef": 267.545,
+            "maxHp": 10.0,
+            "maxMp": 1881.8,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": [
+            {
+                "id": 4408,
+                "level": 8
+            }
+        ]
+    }
+]

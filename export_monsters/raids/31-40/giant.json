@@ -1,0 +1,308 @@
+[
+    {
+        "id": 25394,
+        "name": "Premo Prime",
+        "level": 38,
+        "type": "RaidBoss",
+        "race": "Giant",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 409.108437293568,
+            "pDef": 445.32861,
+            "mAtk": 64.5907593251196,
+            "mDef": 217.24,
+            "maxHp": 164178.104890834,
+            "maxMp": 447.96,
+            "critRate": 1.0
+        },
+        "exp": 892440,
+        "sp": 99116,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 96,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010519
+                        },
+                        {
+                            "itemId": 298,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010519
+                        },
+                        {
+                            "itemId": 302,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.010519
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 354,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.047697
+                        },
+                        {
+                            "itemId": 381,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.076225
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1959,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.135168
+                        },
+                        {
+                            "itemId": 1960,
+                            "min": 15,
+                            "max": 45,
+                            "chance": 0.219971
+                        },
+                        {
+                            "itemId": 2075,
+                            "min": 2,
+                            "max": 4,
+                            "chance": 0.314863
+                        },
+                        {
+                            "itemId": 2076,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.236147
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 2062,
+                            "min": 5,
+                            "max": 15,
+                            "chance": 0.094459
+                        },
+                        {
+                            "itemId": 6573,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.031224
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4176,
+                "level": 3
+            },
+            {
+                "id": 4177,
+                "level": 3
+            },
+            {
+                "id": 4273,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4444,
+                "level": 2
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4728,
+                "level": 3
+            },
+            {
+                "id": 4738,
+                "level": 3
+            },
+            {
+                "id": 4942,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 25214,
+        "name": "Fafurion's Page Sika",
+        "level": 40,
+        "type": "RaidBoss",
+        "race": "Giant",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 236.34363334721,
+            "pDef": 469.65105,
+            "mAtk": 18.6629186045602,
+            "mDef": 229.12,
+            "maxHp": 91937.3861400206,
+            "maxMp": 478.8,
+            "critRate": 4.0
+        },
+        "exp": 1091654,
+        "sp": 139773,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 96,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.013681
+                        },
+                        {
+                            "itemId": 298,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.013681
+                        },
+                        {
+                            "itemId": 302,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.013681
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 439,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.082658
+                        },
+                        {
+                            "itemId": 471,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.132183
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 1954,
+                            "min": 24,
+                            "max": 72,
+                            "chance": 0.173486
+                        },
+                        {
+                            "itemId": 1962,
+                            "min": 8,
+                            "max": 22,
+                            "chance": 0.334159
+                        },
+                        {
+                            "itemId": 2075,
+                            "min": 9,
+                            "max": 27,
+                            "chance": 0.06825
+                        },
+                        {
+                            "itemId": 2076,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.307125
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 2062,
+                            "min": 5,
+                            "max": 15,
+                            "chance": 0.12285
+                        },
+                        {
+                            "itemId": 6574,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.348082
+                        },
+                        {
+                            "itemId": 8161,
+                            "min": 5,
+                            "max": 6,
+                            "chance": 0.25
+                        },
+                        {
+                            "itemId": 8167,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4197,
+                "level": 4
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4866,
+                "level": 1
+            }
+        ]
+    }
+]

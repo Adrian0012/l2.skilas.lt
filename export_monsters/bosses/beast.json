@@ -1,0 +1,120 @@
+[
+    {
+        "id": 29065,
+        "name": "Sailren",
+        "level": 80,
+        "type": "GrandBoss",
+        "race": "Beast",
+        "assetPath": "boss",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 3316.12759363386,
+            "pDef": 1185.643995,
+            "mAtk": 1426.64874503057,
+            "mDef": 578.3992,
+            "maxHp": 689061.278161977,
+            "maxMp": 2051.19,
+            "critRate": 1.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 6680,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007303
+                        },
+                        {
+                            "itemId": 6707,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.524645
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 6367,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004497
+                        },
+                        {
+                            "itemId": 6691,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.395312
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.018273
+                        },
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.182734
+                        },
+                        {
+                            "itemId": 6577,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.003046
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4172,
+                "level": 2
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 5118,
+                "level": 1
+            },
+            {
+                "id": 5122,
+                "level": 1
+            },
+            {
+                "id": 5143,
+                "level": 1
+            },
+            {
+                "id": 5180,
+                "level": 1
+            }
+        ]
+    }
+]

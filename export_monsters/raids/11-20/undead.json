@@ -1,0 +1,130 @@
+[
+    {
+        "id": 25375,
+        "name": "Zombie Lord Farakelsus",
+        "level": 20,
+        "type": "RaidBoss",
+        "race": "Undead",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 48.8251644288713,
+            "pDef": 260.61147,
+            "mAtk": 2.38238750889189,
+            "mDef": 127.14,
+            "maxHp": 36847.1860753942,
+            "maxMp": 192.0,
+            "critRate": 4.0
+        },
+        "exp": 436632,
+        "sp": 37265,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 156,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.072246
+                        },
+                        {
+                            "itemId": 167,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.072246
+                        },
+                        {
+                            "itemId": 178,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.072246
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 347,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.353874
+                        },
+                        {
+                            "itemId": 376,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.283031
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 955,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.383038
+                        },
+                        {
+                            "itemId": 6575,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.02128
+                        },
+                        {
+                            "itemId": 6576,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.19152
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4178,
+                "level": 2
+            },
+            {
+                "id": 4273,
+                "level": 3
+            },
+            {
+                "id": 4274,
+                "level": 1
+            },
+            {
+                "id": 4275,
+                "level": 2
+            },
+            {
+                "id": 4278,
+                "level": 1
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4899,
+                "level": 1
+            }
+        ]
+    }
+]

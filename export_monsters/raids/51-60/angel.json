@@ -1,0 +1,155 @@
+[
+    {
+        "id": 25280,
+        "name": "Pagan Watcher Cerberon",
+        "level": 55,
+        "type": "RaidBoss",
+        "race": "Angel",
+        "assetPath": "raid",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 2285.51806823986,
+            "pDef": 670.9086,
+            "mAtk": 1298.16213238743,
+            "mDef": 327.3,
+            "maxHp": 524759.695853166,
+            "maxMp": 889.8,
+            "critRate": 4.0
+        },
+        "exp": 3202235,
+        "sp": 477279,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 300,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.035802
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 856,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.113955
+                        },
+                        {
+                            "itemId": 887,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.170932
+                        },
+                        {
+                            "itemId": 918,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.085466
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 4049,
+                            "min": 81,
+                            "max": 243,
+                            "chance": 0.111795
+                        },
+                        {
+                            "itemId": 4050,
+                            "min": 40,
+                            "max": 120,
+                            "chance": 0.267412
+                        },
+                        {
+                            "itemId": 4051,
+                            "min": 140,
+                            "max": 420,
+                            "chance": 0.047824
+                        },
+                        {
+                            "itemId": 4113,
+                            "min": 12,
+                            "max": 36,
+                            "chance": 0.33314
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 947,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.268554
+                        },
+                        {
+                            "itemId": 948,
+                            "min": 3,
+                            "max": 9,
+                            "chance": 0.279744
+                        },
+                        {
+                            "itemId": 6571,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.019183
+                        },
+                        {
+                            "itemId": 8171,
+                            "min": 6,
+                            "max": 6,
+                            "chance": 0.25
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 4175,
+                "level": 5
+            },
+            {
+                "id": 4177,
+                "level": 5
+            },
+            {
+                "id": 4494,
+                "level": 1
+            },
+            {
+                "id": 4719,
+                "level": 5
+            },
+            {
+                "id": 4734,
+                "level": 5
+            },
+            {
+                "id": 4894,
+                "level": 1
+            }
+        ]
+    }
+]

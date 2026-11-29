@@ -1,0 +1,737 @@
+[
+    {
+        "id": 21393,
+        "name": "Magma Drake",
+        "level": 78,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1033.1240034,
+            "pDef": 380.23713,
+            "mAtk": 740.577283506,
+            "mDef": 268.304676,
+            "maxHp": 3107.6436594,
+            "maxMp": 1883.736,
+            "critRate": 4.0
+        },
+        "exp": 54150,
+        "sp": 6780,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 7443,
+                "max": 15195,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 305,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 2.1e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 959,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000111
+                        },
+                        {
+                            "itemId": 1866,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.142857
+                        },
+                        {
+                            "itemId": 1871,
+                            "min": 1,
+                            "max": 3,
+                            "chance": 0.333333
+                        },
+                        {
+                            "itemId": 1877,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.025641
+                        },
+                        {
+                            "itemId": 4040,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.012658
+                        },
+                        {
+                            "itemId": 4041,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.005208
+                        },
+                        {
+                            "itemId": 5541,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.007494
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.004854
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.001106
+                        },
+                        {
+                            "itemId": 8752,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000111
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 3
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 14
+            },
+            {
+                "id": 4410,
+                "level": 12
+            },
+            {
+                "id": 4411,
+                "level": 12
+            },
+            {
+                "id": 4412,
+                "level": 14
+            },
+            {
+                "id": 4413,
+                "level": 10
+            },
+            {
+                "id": 4590,
+                "level": 9
+            },
+            {
+                "id": 4605,
+                "level": 9
+            },
+            {
+                "id": 4614,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 21657,
+        "name": "Magma Drake",
+        "level": 78,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 40,
+            "con": 43,
+            "dex": 30,
+            "int": 21,
+            "wit": 20,
+            "men": 20,
+            "pAtk": 1033.1240034,
+            "pDef": 380.23713,
+            "mAtk": 740.577283506,
+            "mDef": 268.304676,
+            "maxHp": 3107.6436594,
+            "maxMp": 1883.736,
+            "critRate": 4.0
+        },
+        "exp": 51686,
+        "sp": 6468,
+        "drops": {
+            "adena": {
+                "itemId": 57,
+                "min": 7076,
+                "max": 14446,
+                "chance": 0.7
+            },
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 5320,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.4e-05
+                        },
+                        {
+                            "itemId": 5323,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 3.4e-05
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 960,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000297
+                        },
+                        {
+                            "itemId": 1344,
+                            "min": 100,
+                            "max": 300,
+                            "chance": 0.588249
+                        },
+                        {
+                            "itemId": 1865,
+                            "min": 9,
+                            "max": 27,
+                            "chance": 0.028571
+                        },
+                        {
+                            "itemId": 1870,
+                            "min": 2,
+                            "max": 6,
+                            "chance": 0.125
+                        },
+                        {
+                            "itemId": 1875,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.035714
+                        },
+                        {
+                            "itemId": 1879,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.090909
+                        },
+                        {
+                            "itemId": 4040,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.009709
+                        },
+                        {
+                            "itemId": 5480,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00583
+                        },
+                        {
+                            "itemId": 5481,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.00583
+                        },
+                        {
+                            "itemId": 8732,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.008
+                        },
+                        {
+                            "itemId": 8742,
+                            "min": 1,
+                            "max": 1,
+                            "chance": 0.000886
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4009,
+                "level": 3
+            },
+            {
+                "id": 4280,
+                "level": 1
+            },
+            {
+                "id": 4408,
+                "level": 14
+            },
+            {
+                "id": 4410,
+                "level": 14
+            },
+            {
+                "id": 4411,
+                "level": 14
+            },
+            {
+                "id": 4412,
+                "level": 13
+            },
+            {
+                "id": 4413,
+                "level": 8
+            }
+        ]
+    },
+    {
+        "id": 29071,
+        "name": "Dragon Bomber",
+        "level": 78,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 855.81387,
+            "pDef": 332.70061,
+            "mAtk": 584.40994,
+            "mDef": 243.45587,
+            "maxHp": 1000.0,
+            "maxMp": 1607.4,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 29072,
+        "name": "Dragon Bomber",
+        "level": 78,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 855.81387,
+            "pDef": 332.70061,
+            "mAtk": 584.40994,
+            "mDef": 243.45587,
+            "maxHp": 1000.0,
+            "maxMp": 1607.4,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 29073,
+        "name": "Dragon Bomber",
+        "level": 78,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 855.81387,
+            "pDef": 332.70061,
+            "mAtk": 584.40994,
+            "mDef": 243.45587,
+            "maxHp": 1000.0,
+            "maxMp": 1607.4,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 29074,
+        "name": "Dragon Bomber",
+        "level": 78,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 855.81387,
+            "pDef": 332.70061,
+            "mAtk": 584.40994,
+            "mDef": 243.45587,
+            "maxHp": 1000.0,
+            "maxMp": 1607.4,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 29075,
+        "name": "Dragon Bomber",
+        "level": 78,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 855.81387,
+            "pDef": 332.70061,
+            "mAtk": 584.40994,
+            "mDef": 243.45587,
+            "maxHp": 1000.0,
+            "maxMp": 1607.4,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 29069,
+        "name": "Behemoth Dragon",
+        "level": 85,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 3584.56902102981,
+            "pDef": 1071.29474264312,
+            "mAtk": 1386.66000087809,
+            "mDef": 522.626863116263,
+            "maxHp": 401551.696720203,
+            "maxMp": 1809.0,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": [
+                {
+                    "category": 1,
+                    "items": [
+                        {
+                            "itemId": 8600,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 2,
+                    "items": [
+                        {
+                            "itemId": 8601,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 3,
+                    "items": [
+                        {
+                            "itemId": 8602,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 4,
+                    "items": [
+                        {
+                            "itemId": 8603,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 5,
+                    "items": [
+                        {
+                            "itemId": 8604,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 6,
+                    "items": [
+                        {
+                            "itemId": 8605,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 7,
+                    "items": [
+                        {
+                            "itemId": 8606,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 8,
+                    "items": [
+                        {
+                            "itemId": 8607,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 9,
+                    "items": [
+                        {
+                            "itemId": 8608,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 10,
+                    "items": [
+                        {
+                            "itemId": 8609,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 11,
+                    "items": [
+                        {
+                            "itemId": 8610,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 12,
+                    "items": [
+                        {
+                            "itemId": 8611,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 13,
+                    "items": [
+                        {
+                            "itemId": 8612,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 14,
+                    "items": [
+                        {
+                            "itemId": 8613,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                },
+                {
+                    "category": 15,
+                    "items": [
+                        {
+                            "itemId": 8614,
+                            "min": 4,
+                            "max": 16,
+                            "chance": 0.3
+                        }
+                    ]
+                }
+            ]
+        },
+        "skills": [
+            {
+                "id": 4045,
+                "level": 1
+            },
+            {
+                "id": 5095,
+                "level": 1
+            },
+            {
+                "id": 5096,
+                "level": 1
+            }
+        ]
+    },
+    {
+        "id": 29070,
+        "name": "Dragon Bomber",
+        "level": 85,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 1094.11758465172,
+            "pDef": 357.098247547707,
+            "mAtk": 4902.24,
+            "mDef": 261.308998696584,
+            "maxHp": 1353.6766,
+            "maxMp": 1809.0,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    },
+    {
+        "id": 29076,
+        "name": "Dragon Bomber",
+        "level": 85,
+        "type": "Monster",
+        "race": "Dragon",
+        "assetPath": "normal",
+        "baseStats": {
+            "str": 60,
+            "con": 57,
+            "dex": 73,
+            "int": 76,
+            "wit": 70,
+            "men": 80,
+            "pAtk": 1094.11758465172,
+            "pDef": 357.098247547707,
+            "mAtk": 4902.24,
+            "mDef": 261.308998696584,
+            "maxHp": 1353.6766,
+            "maxMp": 1809.0,
+            "critRate": 4.0
+        },
+        "exp": 0,
+        "sp": 0,
+        "drops": {
+            "adena": null,
+            "herbs": [],
+            "groups": []
+        },
+        "skills": []
+    }
+]
