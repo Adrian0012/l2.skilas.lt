@@ -19,7 +19,11 @@
             "mDef": 170.63714,
             "maxHp": 1776.58018,
             "maxMp": 948.0,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 253,
+            "hpRegen": 6.5,
+            "mpRegen": 2.4,
+            "runSpd": 120
         },
         "exp": 4087,
         "sp": 340,
@@ -287,7 +291,8 @@
                 "id": 4460,
                 "level": 2
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 20649,
@@ -309,7 +314,11 @@
             "mDef": 158.459289236126,
             "maxHp": 1828.68266,
             "maxMp": 977.4,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 253,
+            "hpRegen": 6.5,
+            "mpRegen": 2.4,
+            "runSpd": 140
         },
         "exp": 8150,
         "sp": 688,
@@ -461,7 +470,8 @@
                 "id": 4413,
                 "level": 10
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 22090,
@@ -483,7 +493,11 @@
             "mDef": 174.1539,
             "maxHp": 1828.68266,
             "maxMp": 977.4,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 253,
+            "hpRegen": 6.5,
+            "mpRegen": 2.4,
+            "runSpd": 120
         },
         "exp": 5053,
         "sp": 427,
@@ -773,7 +787,8 @@
                 "id": 4460,
                 "level": 2
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 21005,
@@ -795,7 +810,11 @@
             "mDef": 161.669585254993,
             "maxHp": 1880.92519,
             "maxMp": 1007.0,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 6.5,
+            "mpRegen": 2.4,
+            "runSpd": 174
         },
         "exp": 5732,
         "sp": 490,
@@ -1079,6 +1098,7 @@
                 "id": 4413,
                 "level": 10
             }
-        ]
+        ],
+        "aiType": "default"
     }
 ]

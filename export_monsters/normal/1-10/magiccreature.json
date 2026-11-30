@@ -19,7 +19,11 @@
             "mDef": 41.16396260604,
             "maxHp": 163.28607,
             "maxMp": 108.4,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 253,
+            "hpRegen": 2.0,
+            "mpRegen": 0.9,
+            "runSpd": 134
         },
         "exp": 294,
         "sp": 10,
@@ -115,7 +119,8 @@
                 "id": 4281,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 20331,
@@ -137,7 +142,11 @@
             "mDef": 41.16396260604,
             "maxHp": 163.28607,
             "maxMp": 108.4,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 2.0,
+            "mpRegen": 0.9,
+            "runSpd": 134
         },
         "exp": 296,
         "sp": 10,
@@ -237,7 +246,8 @@
                 "id": 4413,
                 "level": 12
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 20426,
@@ -259,7 +269,11 @@
             "mDef": 41.16396260604,
             "maxHp": 163.28607,
             "maxMp": 108.4,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 2.0,
+            "mpRegen": 0.9,
+            "runSpd": 134
         },
         "exp": 356,
         "sp": 12,
@@ -495,7 +509,8 @@
                 "id": 4413,
                 "level": 12
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 20427,
@@ -517,7 +532,11 @@
             "mDef": 41.16396260604,
             "maxHp": 163.28607,
             "maxMp": 108.4,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 2.0,
+            "mpRegen": 0.9,
+            "runSpd": 134
         },
         "exp": 296,
         "sp": 10,
@@ -599,6 +618,7 @@
                 "id": 4413,
                 "level": 12
             }
-        ]
+        ],
+        "aiType": "default"
     }
 ]

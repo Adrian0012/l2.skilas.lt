@@ -19,7 +19,11 @@
             "mDef": 109.782377202178,
             "maxHp": 1050.81652,
             "maxMp": 531.0,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 5.5,
+            "mpRegen": 2.1,
+            "runSpd": 174
         },
         "exp": 2590,
         "sp": 173,
@@ -251,7 +255,8 @@
                 "id": 4413,
                 "level": 12
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 20605,
@@ -273,7 +278,11 @@
             "mDef": 118.372898457316,
             "maxHp": 1183.80594,
             "maxMp": 610.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 5.5,
+            "mpRegen": 2.1,
+            "runSpd": 174
         },
         "exp": 3004,
         "sp": 209,
@@ -521,6 +530,7 @@
                 "id": 4078,
                 "level": 4
             }
-        ]
+        ],
+        "aiType": "default"
     }
 ]

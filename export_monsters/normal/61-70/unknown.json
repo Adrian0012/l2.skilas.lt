@@ -19,7 +19,11 @@
             "mDef": 217.16,
             "maxHp": 2295.0,
             "maxMp": 1388.0,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 247,
+            "hpRegen": 5.93,
+            "mpRegen": 2.78,
+            "runSpd": 190
         },
         "exp": 2938,
         "sp": 280,
@@ -281,7 +285,8 @@
                 "id": 4414,
                 "level": 3
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 21281,
@@ -303,7 +308,11 @@
             "mDef": 222.65,
             "maxHp": 2346.0,
             "maxMp": 1423.0,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 247,
+            "hpRegen": 5.93,
+            "mpRegen": 2.78,
+            "runSpd": 185
         },
         "exp": 3026,
         "sp": 292,
@@ -543,7 +552,8 @@
                 "id": 4408,
                 "level": 9
             }
-        ]
+        ],
+        "aiType": "mage"
     },
     {
         "id": 21285,
@@ -565,7 +575,11 @@
             "mDef": 227.53,
             "maxHp": 2395.0,
             "maxMp": 1458.0,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 178,
+            "hpRegen": 5.93,
+            "mpRegen": 2.78,
+            "runSpd": 170
         },
         "exp": 3178,
         "sp": 311,
@@ -811,7 +825,8 @@
                 "id": 4408,
                 "level": 9
             }
-        ]
+        ],
+        "aiType": "mage"
     },
     {
         "id": 21289,
@@ -833,7 +848,11 @@
             "mDef": 206.28,
             "maxHp": 2444.0,
             "maxMp": 1493.0,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 178,
+            "hpRegen": 5.93,
+            "mpRegen": 2.78,
+            "runSpd": 170
         },
         "exp": 3207,
         "sp": 318,
@@ -1103,6 +1122,7 @@
                 "id": 4408,
                 "level": 9
             }
-        ]
+        ],
+        "aiType": "mage"
     }
 ]

@@ -19,7 +19,11 @@
             "mDef": 210.6,
             "maxHp": 2492.0,
             "maxMp": 1529.0,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 178,
+            "hpRegen": 6.72,
+            "mpRegen": 3.09,
+            "runSpd": 155
         },
         "exp": 3365,
         "sp": 338,
@@ -271,6 +275,7 @@
                 "id": 4408,
                 "level": 9
             }
-        ]
+        ],
+        "aiType": "mage"
     }
 ]

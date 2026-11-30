@@ -19,7 +19,11 @@
             "mDef": 229.12,
             "maxHp": 91937.3861400206,
             "maxMp": 478.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 34.0387779378852,
+            "mpRegen": 1.8,
+            "runSpd": 190
         },
         "exp": 854153,
         "sp": 78199,
@@ -169,6 +173,7 @@
                 "id": 4950,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     }
 ]

@@ -19,7 +19,11 @@
             "mDef": 313.46,
             "maxHp": 175997.603312156,
             "maxMp": 832.4,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 253,
+            "hpRegen": 60.1633937196702,
+            "mpRegen": 2.4,
+            "runSpd": 190
         },
         "exp": 1406722,
         "sp": 209570,
@@ -163,7 +167,8 @@
                 "id": 4971,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25137,
@@ -185,7 +190,11 @@
             "mDef": 327.3,
             "maxHp": 189660.129360453,
             "maxMp": 889.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 64.1713408913048,
+            "mpRegen": 2.4,
+            "runSpd": 170
         },
         "exp": 2001376,
         "sp": 387789,
@@ -335,7 +344,8 @@
                 "id": 4842,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25176,
@@ -357,7 +367,11 @@
             "mDef": 327.3,
             "maxHp": 189660.129360453,
             "maxMp": 889.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 64.1713408913048,
+            "mpRegen": 2.4,
+            "runSpd": 190
         },
         "exp": 1707842,
         "sp": 285150,
@@ -514,7 +528,8 @@
                 "id": 4857,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25032,
@@ -536,7 +551,11 @@
             "mDef": 348.3,
             "maxHp": 290050.43916039,
             "maxMp": 977.4,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 96.6048021593169,
+            "mpRegen": 2.4,
+            "runSpd": 170
         },
         "exp": 1820975,
         "sp": 806823,
@@ -651,7 +670,8 @@
                 "id": 4801,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25336,
@@ -673,7 +693,11 @@
             "mDef": 348.3,
             "maxHp": 296249.601689099,
             "maxMp": 977.4,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 137.414906534199,
+            "mpRegen": 2.4,
+            "runSpd": 190
         },
         "exp": 1470377,
         "sp": 229005,
@@ -846,7 +870,8 @@
                 "id": 4918,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25182,
@@ -868,7 +893,11 @@
             "mDef": 355.36,
             "maxHp": 215207.60963262,
             "maxMp": 1007.0,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 71.371053660127,
+            "mpRegen": 2.4,
+            "runSpd": 200
         },
         "exp": 2460640,
         "sp": 581209,
@@ -1007,7 +1036,8 @@
                 "id": 4859,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25106,
@@ -1029,7 +1059,11 @@
             "mDef": 362.44,
             "maxHp": 221100.02497493,
             "maxMp": 1036.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 72.9643823396131,
+            "mpRegen": 2.4,
+            "runSpd": 170
         },
         "exp": 2414839,
         "sp": 561233,
@@ -1180,6 +1214,7 @@
                 "id": 4829,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     }
 ]

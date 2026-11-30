@@ -19,7 +19,11 @@
             "mDef": 52.3891528929827,
             "maxHp": 282.57403,
             "maxMp": 166.08,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 2.5,
+            "mpRegen": 1.2,
+            "runSpd": 130
         },
         "exp": 599,
         "sp": 25,
@@ -227,7 +231,8 @@
                 "id": 4413,
                 "level": 10
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 27035,
@@ -249,7 +254,11 @@
             "mDef": 61.52345,
             "maxHp": 321.63954,
             "maxMp": 183.28,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 253,
+            "hpRegen": 2.5,
+            "mpRegen": 1.2,
+            "runSpd": 130
         },
         "exp": 0,
         "sp": 0,
@@ -258,6 +267,7 @@
             "herbs": [],
             "groups": []
         },
-        "skills": []
+        "skills": [],
+        "aiType": "default"
     }
 ]

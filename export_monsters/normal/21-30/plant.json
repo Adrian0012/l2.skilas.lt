@@ -19,7 +19,11 @@
             "mDef": 59.7436374813816,
             "maxHp": 364.30351,
             "maxMp": 205.2,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 3.5,
+            "mpRegen": 1.5,
+            "runSpd": 80
         },
         "exp": 764,
         "sp": 35,
@@ -249,7 +253,8 @@
                 "id": 4279,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 20155,
@@ -271,7 +276,11 @@
             "mDef": 63.6846860642986,
             "maxHp": 410.70422,
             "maxMp": 231.96,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 3.5,
+            "mpRegen": 1.5,
+            "runSpd": 120
         },
         "exp": 895,
         "sp": 43,
@@ -523,7 +532,8 @@
                 "id": 4413,
                 "level": 10
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 20156,
@@ -545,7 +555,11 @@
             "mDef": 67.8031159084826,
             "maxHp": 460.96247,
             "maxMp": 259.2,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 3.5,
+            "mpRegen": 1.5,
+            "runSpd": 120
         },
         "exp": 1012,
         "sp": 51,
@@ -797,7 +811,8 @@
                 "id": 4413,
                 "level": 10
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 27118,
@@ -819,7 +834,11 @@
             "mDef": 86.68702,
             "maxHp": 604.08419,
             "maxMp": 329.4,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 3.5,
+            "mpRegen": 1.5,
+            "runSpd": 55
         },
         "exp": 0,
         "sp": 0,
@@ -841,6 +860,7 @@
                 "id": 4278,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     }
 ]

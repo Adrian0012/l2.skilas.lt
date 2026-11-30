@@ -19,7 +19,11 @@
             "mDef": 299.8,
             "maxHp": 324092.589187485,
             "maxMp": 775.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 139.95474844594,
+            "mpRegen": 2.4,
+            "runSpd": 170
         },
         "exp": 1381165,
         "sp": 185853,
@@ -153,7 +157,8 @@
                 "id": 4807,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25460,
@@ -175,7 +180,11 @@
             "mDef": 299.8,
             "maxHp": 162046.294593743,
             "maxMp": 775.8,
-            "critRate": 1.0
+            "critRate": 1.0,
+            "atkSpd": 253,
+            "hpRegen": 55.9818993783759,
+            "mpRegen": 2.4,
+            "runSpd": 190
         },
         "exp": 1381165,
         "sp": 185853,
@@ -339,7 +348,8 @@
                 "id": 4964,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25475,
@@ -361,7 +371,11 @@
             "mDef": 327.3,
             "maxHp": 189660.129360453,
             "maxMp": 889.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 64.1713408913048,
+            "mpRegen": 2.4,
+            "runSpd": 190
         },
         "exp": 1393657,
         "sp": 221098,
@@ -547,7 +561,8 @@
                 "id": 4969,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     },
     {
         "id": 25407,
@@ -569,7 +584,11 @@
             "mDef": 362.44,
             "maxHp": 221100.02497493,
             "maxMp": 1036.8,
-            "critRate": 4.0
+            "critRate": 4.0,
+            "atkSpd": 253,
+            "hpRegen": 72.9643823396131,
+            "mpRegen": 2.4,
+            "runSpd": 190
         },
         "exp": 1496444,
         "sp": 237315,
@@ -738,6 +757,7 @@
                 "id": 4947,
                 "level": 1
             }
-        ]
+        ],
+        "aiType": "default"
     }
 ]
