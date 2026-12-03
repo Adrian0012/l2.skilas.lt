@@ -1,0 +1,362 @@
+[
+    {
+        "type": "Consumable",
+        "id": 17,
+        "name": "Wooden Arrow",
+        "description": "",
+        "assetPath": "",
+        "price": 2,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "nograde",
+        "consumableType": "arrow",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1341,
+        "name": "Bone Arrow",
+        "description": "",
+        "assetPath": "",
+        "price": 3,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "dgrade",
+        "consumableType": "arrow",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1342,
+        "name": "Fine Steel Arrow",
+        "description": "",
+        "assetPath": "",
+        "price": 5,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "cgrade",
+        "consumableType": "arrow",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1343,
+        "name": "Silver Arrow",
+        "description": "",
+        "assetPath": "",
+        "price": 7,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "bgrade",
+        "consumableType": "arrow",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1344,
+        "name": "Mithril Arrow",
+        "description": "",
+        "assetPath": "",
+        "price": 8,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "agrade",
+        "consumableType": "arrow",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1345,
+        "name": "Shining Arrow",
+        "description": "",
+        "assetPath": "",
+        "price": 10,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "sgrade",
+        "consumableType": "arrow",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1463,
+        "name": "Soulshot: D-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 10,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "dgrade",
+        "consumableType": "soulshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1464,
+        "name": "Soulshot: C-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 15,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "cgrade",
+        "consumableType": "soulshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1465,
+        "name": "Soulshot: B-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 50,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "bgrade",
+        "consumableType": "soulshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1466,
+        "name": "Soulshot: A-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 80,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "agrade",
+        "consumableType": "soulshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1467,
+        "name": "Soulshot: S-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "sgrade",
+        "consumableType": "soulshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 1835,
+        "name": "Soulshot: No Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 7,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "nograde",
+        "consumableType": "soulshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 2509,
+        "name": "Spiritshot: No Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 15,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "nograde",
+        "consumableType": "spiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 2510,
+        "name": "Spiritshot: D-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 18,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "dgrade",
+        "consumableType": "spiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 2511,
+        "name": "Spiritshot: C-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 35,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "cgrade",
+        "consumableType": "spiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 2512,
+        "name": "Spiritshot: B-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "bgrade",
+        "consumableType": "spiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 2513,
+        "name": "Spiritshot: A-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 120,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "agrade",
+        "consumableType": "spiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 2514,
+        "name": "Spiritshot: S-grade",
+        "description": "",
+        "assetPath": "",
+        "price": 150,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "sgrade",
+        "consumableType": "spiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 3947,
+        "name": "Blessed Spiritshot: No Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 35,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "nograde",
+        "consumableType": "blessedSpiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 3948,
+        "name": "Blessed Spiritshot: D-Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 45,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "dgrade",
+        "consumableType": "blessedSpiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 3949,
+        "name": "Blessed Spiritshot: C-Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 90,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "cgrade",
+        "consumableType": "blessedSpiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 3950,
+        "name": "Blessed Spiritshot: B-Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 245,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "bgrade",
+        "consumableType": "blessedSpiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 3951,
+        "name": "Blessed Spiritshot: A-Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 290,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "agrade",
+        "consumableType": "blessedSpiritshot",
+        "isStackable": true
+    },
+    {
+        "type": "Consumable",
+        "id": 3952,
+        "name": "Blessed Spiritshot: S Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 350,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "grade": "sgrade",
+        "consumableType": "blessedSpiritshot",
+        "isStackable": true
+    }
+]
