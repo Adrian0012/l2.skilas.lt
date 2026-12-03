@@ -1,0 +1,1263 @@
+[
+    {
+        "id": 10,
+        "name": "Summon Storm Cubic",
+        "levels": 8,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 1,
+        "activationTime": 10,
+        "activationChance": 12,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            5,
+            6,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+        ],
+        "power": [
+            282,
+            434,
+            677,
+            919,
+            1141,
+            1394,
+            1673,
+            1975
+        ],
+        "mpCost": [
+            35,
+            42,
+            48,
+            54,
+            58,
+            62,
+            65,
+            69
+        ],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#itemConsumeCount": [
+                5,
+                6,
+                8,
+                9,
+                11,
+                12,
+                13,
+                14
+            ],
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74
+            ],
+            "#mpConsume": [
+                28,
+                33,
+                38,
+                43,
+                46,
+                49,
+                52,
+                55
+            ],
+            "#mpInitialConsume": [
+                7,
+                9,
+                10,
+                11,
+                12,
+                13,
+                13,
+                14
+            ],
+            "#power": [
+                282,
+                434,
+                677,
+                919,
+                1141,
+                1394,
+                1673,
+                1975
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 22,
+        "name": "Summon Vampiric Cubic",
+        "levels": 7,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 2,
+        "activationTime": 15,
+        "activationChance": 8,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13
+        ],
+        "power": [
+            351,
+            531,
+            773,
+            1026,
+            1264,
+            1530,
+            1822
+        ],
+        "mpCost": [
+            38,
+            44,
+            50,
+            55,
+            60,
+            64,
+            67
+        ],
+        "magicLevel": [
+            43,
+            49,
+            55,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#itemConsumeCount": [
+                6,
+                7,
+                8,
+                9,
+                11,
+                12,
+                13
+            ],
+            "#magicLvl": [
+                43,
+                49,
+                55,
+                60,
+                64,
+                68,
+                72
+            ],
+            "#mpConsume": [
+                30,
+                35,
+                40,
+                44,
+                48,
+                51,
+                53
+            ],
+            "#mpInitialConsume": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "#power": [
+                351,
+                531,
+                773,
+                1026,
+                1264,
+                1530,
+                1822
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 33,
+        "name": "Summon Phantom Cubic",
+        "levels": 8,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 5,
+        "activationTime": 8,
+        "activationChance": 30,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            6,
+            7
+        ],
+        "power": [
+            282,
+            434,
+            644,
+            919,
+            1141,
+            1394,
+            1673,
+            1975
+        ],
+        "mpCost": [
+            35,
+            42,
+            48,
+            54,
+            58,
+            62,
+            65,
+            69
+        ],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#itemConsumeCount": [
+                2,
+                3,
+                4,
+                4,
+                5,
+                6,
+                6,
+                7
+            ],
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74
+            ],
+            "#mpConsume": [
+                28,
+                33,
+                38,
+                43,
+                46,
+                49,
+                52,
+                55
+            ],
+            "#mpInitialConsume": [
+                7,
+                9,
+                10,
+                11,
+                12,
+                13,
+                13,
+                14
+            ],
+            "#power": [
+                282,
+                434,
+                644,
+                919,
+                1141,
+                1394,
+                1673,
+                1975
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 67,
+        "name": "Summon Life Cubic",
+        "levels": 7,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 3,
+        "activationTime": 13,
+        "activationChance": 0,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13
+        ],
+        "power": [],
+        "mpCost": [
+            38,
+            44,
+            50,
+            55,
+            60,
+            64,
+            67
+        ],
+        "magicLevel": [
+            42,
+            49,
+            55,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#mpInitialConsume": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "#mpConsume": [
+                30,
+                35,
+                40,
+                44,
+                48,
+                51,
+                53
+            ],
+            "#itemConsumeCount": [
+                6,
+                7,
+                8,
+                9,
+                11,
+                12,
+                13
+            ],
+            "#magicLvl": [
+                42,
+                49,
+                55,
+                60,
+                64,
+                68,
+                72
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 278,
+        "name": "Summon Viper Cubic",
+        "levels": 6,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 4,
+        "activationTime": 20,
+        "activationChance": 20,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            3,
+            4,
+            5,
+            6,
+            6,
+            6
+        ],
+        "power": [
+            531,
+            773,
+            1026,
+            1264,
+            1530,
+            1822
+        ],
+        "mpCost": [
+            44,
+            50,
+            55,
+            60,
+            64,
+            67
+        ],
+        "magicLevel": [
+            49,
+            55,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#itemConsumeCount": [
+                3,
+                4,
+                5,
+                6,
+                6,
+                6
+            ],
+            "#magicLvl": [
+                49,
+                55,
+                60,
+                64,
+                68,
+                72
+            ],
+            "#mpConsume": [
+                35,
+                40,
+                44,
+                48,
+                51,
+                53
+            ],
+            "#mpConsume_Init": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "#power": [
+                531,
+                773,
+                1026,
+                1264,
+                1530,
+                1822
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 449,
+        "name": "Summon Attractive Cubic",
+        "levels": 4,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 9,
+        "activationTime": 8,
+        "activationChance": 50,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            10,
+            11,
+            12,
+            13
+        ],
+        "power": [
+            1026,
+            1264,
+            1530,
+            1822
+        ],
+        "mpCost": [
+            58,
+            62,
+            65,
+            69
+        ],
+        "magicLevel": [
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#mpConsume": [
+                58,
+                62,
+                65,
+                69
+            ],
+            "#itemConsumeCount": [
+                10,
+                11,
+                12,
+                13
+            ],
+            "#magicLvl": [
+                62,
+                66,
+                70,
+                74
+            ],
+            "#power": [
+                1026,
+                1264,
+                1530,
+                1822
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 1279,
+        "name": "Summon Binding Cubic",
+        "levels": 9,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 6,
+        "activationTime": 30,
+        "activationChance": 12,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            9,
+            11,
+            12,
+            13
+        ],
+        "power": [
+            282,
+            377,
+            497,
+            644,
+            820,
+            1026,
+            1264,
+            1530,
+            1822
+        ],
+        "mpCost": [
+            35,
+            39,
+            44,
+            48,
+            52,
+            55,
+            60,
+            64,
+            67
+        ],
+        "magicLevel": [
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#itemConsumeCount": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                9,
+                11,
+                12,
+                13
+            ],
+            "#magicLvl": [
+                40,
+                44,
+                48,
+                52,
+                56,
+                60,
+                64,
+                68,
+                72
+            ],
+            "#mpConsume": [
+                28,
+                31,
+                35,
+                38,
+                41,
+                44,
+                48,
+                51,
+                53
+            ],
+            "#mpInitialConsume": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                11,
+                12,
+                13,
+                14
+            ],
+            "#power": [
+                282,
+                377,
+                497,
+                644,
+                820,
+                1026,
+                1264,
+                1530,
+                1822
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 1280,
+        "name": "Summon Aqua Cubic",
+        "levels": 9,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 7,
+        "activationTime": 30,
+        "activationChance": 30,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            6,
+            6,
+            7
+        ],
+        "power": [
+            282,
+            377,
+            497,
+            644,
+            820,
+            1141,
+            1394,
+            1673,
+            1975
+        ],
+        "mpCost": [
+            35,
+            39,
+            44,
+            48,
+            52,
+            57,
+            61,
+            65,
+            69
+        ],
+        "magicLevel": [
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                44,
+                48,
+                52,
+                56,
+                60,
+                64,
+                68,
+                72
+            ],
+            "#mpInitialConsume": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                11,
+                12,
+                13,
+                14
+            ],
+            "#mpConsume": [
+                28,
+                31,
+                35,
+                38,
+                41,
+                46,
+                49,
+                52,
+                55
+            ],
+            "#power": [
+                282,
+                377,
+                497,
+                644,
+                820,
+                1141,
+                1394,
+                1673,
+                1975
+            ],
+            "#itemConsumeCount": [
+                2,
+                3,
+                3,
+                4,
+                4,
+                5,
+                6,
+                6,
+                7
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 1281,
+        "name": "Summon Spark Cubic",
+        "levels": 9,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "self",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 8,
+        "activationTime": 30,
+        "activationChance": 12,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            9,
+            11,
+            12,
+            13
+        ],
+        "power": [
+            282,
+            377,
+            497,
+            644,
+            820,
+            1026,
+            1264,
+            1530,
+            1822
+        ],
+        "mpCost": [
+            35,
+            39,
+            44,
+            48,
+            52,
+            55,
+            60,
+            64,
+            67
+        ],
+        "magicLevel": [
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#itemConsumeCount": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                9,
+                11,
+                12,
+                13
+            ],
+            "#magicLvl": [
+                40,
+                44,
+                48,
+                52,
+                56,
+                60,
+                64,
+                68,
+                72
+            ],
+            "#mpConsume": [
+                28,
+                31,
+                35,
+                38,
+                41,
+                44,
+                48,
+                51,
+                53
+            ],
+            "#mpInitialConsume": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                11,
+                12,
+                13,
+                14
+            ],
+            "#power": [
+                282,
+                377,
+                497,
+                644,
+                820,
+                1026,
+                1264,
+                1530,
+                1822
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 1328,
+        "name": "Mass Summon Storm Cubic",
+        "levels": 8,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "party",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 1,
+        "activationTime": 10,
+        "activationChance": 12,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            20,
+            24,
+            32,
+            36,
+            44,
+            48,
+            56,
+            52
+        ],
+        "power": [
+            282,
+            434,
+            677,
+            919,
+            1141,
+            1394,
+            1673,
+            1975
+        ],
+        "mpCost": [
+            139,
+            163,
+            188,
+            213,
+            229,
+            244,
+            259,
+            272
+        ],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74
+            ],
+            "#mpInitialConsume": [
+                28,
+                33,
+                38,
+                43,
+                46,
+                49,
+                52,
+                55
+            ],
+            "#mpConsume": [
+                111,
+                130,
+                150,
+                170,
+                183,
+                195,
+                207,
+                217
+            ],
+            "#itemConsumeCount": [
+                20,
+                24,
+                32,
+                36,
+                44,
+                48,
+                56,
+                52
+            ],
+            "#power": [
+                282,
+                434,
+                677,
+                919,
+                1141,
+                1394,
+                1673,
+                1975
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 1329,
+        "name": "Mass Summon Aqua Cubic",
+        "levels": 9,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "party",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 7,
+        "activationTime": 30,
+        "activationChance": 30,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            8,
+            12,
+            12,
+            16,
+            16,
+            20,
+            24,
+            24,
+            28
+        ],
+        "power": [
+            282,
+            377,
+            497,
+            644,
+            820,
+            1141,
+            1394,
+            1673,
+            1975
+        ],
+        "mpCost": [
+            139,
+            154,
+            172,
+            188,
+            204,
+            229,
+            244,
+            259,
+            272
+        ],
+        "magicLevel": [
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                44,
+                48,
+                52,
+                56,
+                60,
+                64,
+                68,
+                72
+            ],
+            "#mpInitialConsume": [
+                28,
+                31,
+                35,
+                38,
+                41,
+                46,
+                49,
+                52,
+                55
+            ],
+            "#mpConsume": [
+                111,
+                123,
+                137,
+                150,
+                163,
+                183,
+                195,
+                207,
+                217
+            ],
+            "#itemConsumeCount": [
+                8,
+                12,
+                12,
+                16,
+                16,
+                20,
+                24,
+                24,
+                28
+            ],
+            "#power": [
+                282,
+                377,
+                497,
+                644,
+                820,
+                1141,
+                1394,
+                1673,
+                1975
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 1330,
+        "name": "Mass Summon Phantom Cubic",
+        "levels": 8,
+        "skillType": "summon",
+        "operateType": "active",
+        "target": "party",
+        "isMagic": true,
+        "isCubic": true,
+        "cubicId": 5,
+        "activationTime": 8,
+        "activationChance": 30,
+        "summonTotalLifeTime": 900000,
+        "itemConsumeId": 1458,
+        "itemConsumeCount": [
+            8,
+            12,
+            16,
+            16,
+            20,
+            24,
+            24,
+            28
+        ],
+        "power": [
+            282,
+            434,
+            644,
+            919,
+            1141,
+            1394,
+            1673,
+            1975
+        ],
+        "mpCost": [
+            139,
+            163,
+            188,
+            213,
+            229,
+            244,
+            259,
+            272
+        ],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 20000.0,
+        "hitTime": 6000.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74
+            ],
+            "#mpInitialConsume": [
+                28,
+                33,
+                38,
+                43,
+                46,
+                49,
+                52,
+                55
+            ],
+            "#mpConsume": [
+                111,
+                130,
+                150,
+                170,
+                183,
+                195,
+                207,
+                217
+            ],
+            "#itemConsumeCount": [
+                8,
+                12,
+                16,
+                16,
+                20,
+                24,
+                24,
+                28
+            ],
+            "#power": [
+                282,
+                434,
+                644,
+                919,
+                1141,
+                1394,
+                1673,
+                1975
+            ]
+        },
+        "effects": []
+    }
+]

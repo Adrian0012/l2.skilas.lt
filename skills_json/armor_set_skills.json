@@ -1,0 +1,2122 @@
+[
+    {
+        "id": 3500,
+        "name": "Wooden Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.02,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 41,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3501,
+        "name": "Devotion Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.15,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3502,
+        "name": "Mithril Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "sub",
+                "stat": "poisonVuln",
+                "val": 20,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3503,
+        "name": "Reinforced Leather Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 80,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3504,
+        "name": "Knowledge Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mAtk",
+                "val": 1.1,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 0.95,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3505,
+        "name": "Manticore Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 92,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3506,
+        "name": "Brigandine Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.05,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 153,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3507,
+        "name": "Elven Mithril Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "runSpd",
+                "val": 7,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "WIT",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "INT",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3508,
+        "name": "Mithril Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 4,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3509,
+        "name": "Chain Mail Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "daggerWpnVuln",
+                "val": 0.9476,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3510,
+        "name": "Karmian Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.0524,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.15,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3511,
+        "name": "Plated Leather Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "STR",
+                "val": 4,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3512,
+        "name": "Composite Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxLoad",
+                "val": 5795,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3513,
+        "name": "Demon's Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "sub",
+                "stat": "maxHp",
+                "val": 270,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "INT",
+                "val": 4,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "WIT",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3514,
+        "name": "Theca Leather Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.0524,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3515,
+        "name": "Drake Leather Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mDef",
+                "val": 1.0524,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3516,
+        "name": "Full Plate Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 270,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3517,
+        "name": "Divine Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.0524,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 171,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "INT",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "WIT",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3518,
+        "name": "Zubei's Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.0524,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 294,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3519,
+        "name": "Avadon Breastplate Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 294,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3520,
+        "name": "Zubei's Leather Shirt Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 4,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3521,
+        "name": "Avadon Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mDef",
+                "val": 1.0525,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxLoad",
+                "val": 5795,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3522,
+        "name": "Tunic of Zubei Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mAtk",
+                "val": 1.1,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 0.95,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3523,
+        "name": "Avadon Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.0547,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.15,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3524,
+        "name": "Blue Wolf Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "runSpd",
+                "val": 7,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "regHp",
+                "val": 1.0524,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "STR",
+                "val": 3,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "DEX",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3525,
+        "name": "Doom Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 320,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "breath",
+                "val": 200,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "STR",
+                "val": 3,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "CON",
+                "val": 3,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3526,
+        "name": "Blue Wolf Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.0524,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.15,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "INT",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "MEN",
+                "val": 3,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "WIT",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3527,
+        "name": "Doom Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "breath",
+                "val": 200,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "pAtk",
+                "val": 1.027,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 1.025,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "STR",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "DEX",
+                "val": 3,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "poisonVuln",
+                "val": 20,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3528,
+        "name": "Blue Wolf Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 206,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 1.0524,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "INT",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "MEN",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "WIT",
+                "val": 3,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3529,
+        "name": "Doom Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "runSpd",
+                "val": 7,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "breath",
+                "val": 200,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 1.0524,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "INT",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "MEN",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "WIT",
+                "val": 3,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3530,
+        "name": "Dark Crystal Breastplate Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "gainHp",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "paralyzeVuln",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "STR",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "CON",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3531,
+        "name": "Tallum Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pAtkSpd",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxLoad",
+                "val": 5759,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "poisonVuln",
+                "val": 80,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "bleedVuln",
+                "val": 80,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "STR",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3532,
+        "name": "Dark Crystal Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pAtkSpd",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "pAtk",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "paralyzeVuln",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "STR",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3533,
+        "name": "Tallum Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 222,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "poisonVuln",
+                "val": 80,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "bleedVuln",
+                "val": 80,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "MEN",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "WIT",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3534,
+        "name": "Tallum Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.15,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "mDef",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "poisonVuln",
+                "val": 80,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "bleedVuln",
+                "val": 80,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "INT",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "WIT",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3535,
+        "name": "Dark Crystal Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.15,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "runSpd",
+                "val": 7,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "cancel",
+                "val": 18,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "paralyzeVuln",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "WIT",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "MEN",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3536,
+        "name": "Nightmare Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pAtk",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "sleepVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "rootVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "CON",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "DEX",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3537,
+        "name": "Majestic Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pAtk",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "accCombat",
+                "val": 3,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "stunVuln",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "STR",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3538,
+        "name": "Nightmarish Leather Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mDef",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "sleepVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "rootVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "absorbDam",
+                "val": 3,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "DEX",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3539,
+        "name": "Majestic Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pAtk",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 240,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "maxLoad",
+                "val": 5759,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "stunVuln",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "DEX",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3540,
+        "name": "Nightmare Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "mAtk",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "sleepVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "rootVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "INT",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "WIT",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3541,
+        "name": "Majestic Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 240,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.15,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "regMp",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "sub",
+                "stat": "stunVuln",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "MEN",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "INT",
+                "val": 1,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3543,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 126,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3544,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 20,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3545,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 198,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3546,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mDef",
+                "val": 1.0526,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3547,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "rShld",
+                "val": 1.0525,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3548,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "rShld",
+                "val": 1.24,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3549,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "rShld",
+                "val": 1.24,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3550,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "rShld",
+                "val": 1.18,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3551,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "reflectDam",
+                "val": 5,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3553,
+        "name": "Imperial Crusader Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.08,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 445,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "sleepVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "rootVuln",
+                "val": 70,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "DEX",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "STR",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3554,
+        "name": "Equipped with Shield",
+        "category": "shieldSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "sub",
+                "stat": "poisonVuln",
+                "val": 80,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "bleedVuln",
+                "val": 80,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3555,
+        "name": "Draconic Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pAtkSpd",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "pAtk",
+                "val": 1.04,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxMp",
+                "val": 289,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "maxLoad",
+                "val": 5759,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "DEX",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "STR",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "CON",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3556,
+        "name": "Major Arcana Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "mAtk",
+                "val": 1.17,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "runSpd",
+                "val": 7,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "cancel",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "maxLoad",
+                "val": 5759,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "WIT",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "INT",
+                "val": 1,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "MEN",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "sub",
+                "stat": "stunVuln",
+                "val": 50,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3605,
+        "name": "Clan Oath Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.05,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "maxHp",
+                "val": 85,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3606,
+        "name": "Clan Oath Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.05,
+                "order": "0x30"
+            },
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 3,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3607,
+        "name": "Clan Oath Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "mul",
+                "stat": "pDef",
+                "val": 1.05,
+                "order": "0x30"
+            },
+            {
+                "op": "mul",
+                "stat": "mAtkSpd",
+                "val": 1.05,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3608,
+        "name": "Apella Heavy Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxCp",
+                "val": 232,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "regCp",
+                "val": 1.4,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3609,
+        "name": "Apella Light Armor Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxCp",
+                "val": 195,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "regCp",
+                "val": 1.4,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3610,
+        "name": "Apella Robe Set",
+        "category": "mainSet",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "maxCp",
+                "val": 177,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "regCp",
+                "val": 1.4,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3611,
+        "name": "Enchant Heavy Armor (Grade D)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 25,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "regMp",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3612,
+        "name": "Enchant Light Armor (Grade D)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "mDef",
+                "val": 12,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3613,
+        "name": "Enchant Robe (Grade D)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 16,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "maxLoad",
+                "val": 1.3,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3614,
+        "name": "Enchant Heavy Armor (Grade C)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 38,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "regMp",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3615,
+        "name": "Enchant Light Armor (Grade C)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "mDef",
+                "val": 20,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3616,
+        "name": "Enchant Robe (Grade C)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 24,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "maxLoad",
+                "val": 1.3,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3617,
+        "name": "Enchant Heavy Armor (Grade B)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 44,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "regMp",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3618,
+        "name": "Enchant Light Armor (Grade B)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "mDef",
+                "val": 24,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3619,
+        "name": "Enchant Robe (Grade B)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 28,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "maxLoad",
+                "val": 1.3,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3620,
+        "name": "Enchant Heavy Armor (Grade A)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 50,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "regMp",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3621,
+        "name": "Enchant Light Armor (Grade A)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "mDef",
+                "val": 28,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3622,
+        "name": "Enchant Robe (Grade A)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 32,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "maxLoad",
+                "val": 1.3,
+                "order": "0x30"
+            }
+        ]
+    },
+    {
+        "id": 3623,
+        "name": "Enchant Heavy Armor (Grade S)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 56,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "regMp",
+                "val": 2,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3624,
+        "name": "Enchant Light Armor (Grade S)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "rEvas",
+                "val": 2,
+                "order": "0x40"
+            },
+            {
+                "op": "add",
+                "stat": "mDef",
+                "val": 32,
+                "order": "0x40"
+            }
+        ]
+    },
+    {
+        "id": 3625,
+        "name": "Enchant Robe (Grade S)",
+        "category": "enchant6Set",
+        "levels": 1,
+        "skillType": "buff",
+        "operateType": "passive",
+        "target": "self",
+        "modifiers": [
+            {
+                "op": "add",
+                "stat": "pDef",
+                "val": 36,
+                "order": "0x40"
+            },
+            {
+                "op": "mul",
+                "stat": "maxLoad",
+                "val": 1.3,
+                "order": "0x30"
+            }
+        ]
+    }
+]

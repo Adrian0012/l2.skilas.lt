@@ -1,0 +1,832 @@
+[
+    {
+        "id": 4049,
+        "name": "Cubic Drain",
+        "levels": 8,
+        "skillType": "mdam",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": false,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            436,
+            645,
+            936,
+            1242,
+            1520,
+            1792,
+            2086,
+            2399
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74
+            ],
+            "#power": [
+                436,
+                645,
+                936,
+                1242,
+                1520,
+                1792,
+                2086,
+                2399
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 4050,
+        "name": "Cubic DD",
+        "levels": 7,
+        "skillType": "drain",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            543,
+            760,
+            1084,
+            1377,
+            1635,
+            1955,
+            2262
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            43,
+            49,
+            55,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                43,
+                49,
+                55,
+                60,
+                64,
+                68,
+                72
+            ],
+            "#power": [
+                543,
+                760,
+                1084,
+                1377,
+                1635,
+                1955,
+                2262
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 4051,
+        "name": "Cubic Heal",
+        "levels": 8,
+        "skillType": "heal",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            201,
+            241,
+            281,
+            314,
+            339,
+            361,
+            382,
+            390
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            43,
+            49,
+            55,
+            60,
+            64,
+            68,
+            72,
+            74
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#aggroPoints": [
+                408,
+                467,
+                523,
+                566,
+                597,
+                624,
+                646,
+                653
+            ],
+            "#magicLvl": [
+                43,
+                49,
+                55,
+                60,
+                64,
+                68,
+                72,
+                74
+            ],
+            "#power": [
+                201,
+                241,
+                281,
+                314,
+                339,
+                361,
+                382,
+                390
+            ]
+        },
+        "effects": []
+    },
+    {
+        "id": 4052,
+        "name": "Poison",
+        "levels": 6,
+        "skillType": "poison",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            70,
+            70,
+            70,
+            70,
+            70,
+            70
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            49,
+            55,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#abnormalLvl": [
+                5,
+                6,
+                7,
+                7,
+                7,
+                8
+            ],
+            "#dot": [
+                93,
+                114,
+                132,
+                132,
+                132,
+                144
+            ],
+            "#magicLvl": [
+                49,
+                55,
+                60,
+                64,
+                68,
+                72
+            ]
+        },
+        "effects": [
+            {
+                "name": "DamOverTime",
+                "count": 10,
+                "time": 3,
+                "val": "#dot",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 4053,
+        "name": "Decrease P.Atk",
+        "levels": 16,
+        "skillType": "debuff",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74,
+            76,
+            78,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74,
+                76,
+                78,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85
+            ]
+        },
+        "effects": [
+            {
+                "name": "Debuff",
+                "count": 1,
+                "time": 120,
+                "val": "0",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 4054,
+        "name": "Decrease P. Def",
+        "levels": 8,
+        "skillType": "debuff",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74
+            ]
+        },
+        "effects": [
+            {
+                "name": "Debuff",
+                "count": 1,
+                "time": 120,
+                "val": "0",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 4055,
+        "name": "Decrease Atk.Speed",
+        "levels": 8,
+        "skillType": "debuff",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            40,
+            46,
+            52,
+            58,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                46,
+                52,
+                58,
+                62,
+                66,
+                70,
+                74
+            ]
+        },
+        "effects": [
+            {
+                "name": "Debuff",
+                "count": 1,
+                "time": 120,
+                "val": "0",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 4164,
+        "name": "Paralysis",
+        "levels": 9,
+        "skillType": "paralyze",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                44,
+                48,
+                52,
+                56,
+                60,
+                64,
+                68,
+                72
+            ]
+        },
+        "effects": [
+            {
+                "name": "Paralyze",
+                "count": 1,
+                "time": 120,
+                "val": "0",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 4165,
+        "name": "Icy Air",
+        "levels": 9,
+        "skillType": "dot",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            40,
+            44,
+            48,
+            52,
+            56,
+            62,
+            66,
+            70,
+            74
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#dot": [
+                77,
+                77,
+                77,
+                94,
+                94,
+                108,
+                108,
+                118,
+                118
+            ],
+            "#magicLvl": [
+                40,
+                44,
+                48,
+                52,
+                56,
+                62,
+                66,
+                70,
+                74
+            ],
+            "#stackOrder": [
+                5,
+                5,
+                5,
+                6,
+                6,
+                7,
+                7,
+                8,
+                8
+            ]
+        },
+        "effects": [
+            {
+                "name": "DamOverTime",
+                "count": 15,
+                "time": 0,
+                "val": "#dot",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 4166,
+        "name": "Shock",
+        "levels": 9,
+        "skillType": "stun",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                40,
+                44,
+                48,
+                52,
+                56,
+                60,
+                64,
+                68,
+                72
+            ]
+        },
+        "effects": [
+            {
+                "name": "Stun",
+                "count": 1,
+                "time": 9,
+                "val": "0",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 5115,
+        "name": "Cubic Hate",
+        "levels": 12,
+        "skillType": "aggdamage",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": false,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            62,
+            66,
+            70,
+            74,
+            76,
+            78,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                62,
+                66,
+                70,
+                74,
+                76,
+                78,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85
+            ]
+        },
+        "effects": [
+            {
+                "name": "TargetMe",
+                "count": 1,
+                "time": 0,
+                "val": "0",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    },
+    {
+        "id": 5116,
+        "name": "Hold",
+        "levels": 12,
+        "skillType": "root",
+        "operateType": "active",
+        "target": "one",
+        "isMagic": true,
+        "isCubic": false,
+        "cubicId": null,
+        "activationTime": null,
+        "activationChance": null,
+        "summonTotalLifeTime": null,
+        "itemConsumeId": null,
+        "itemConsumeCount": [],
+        "power": [
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70,
+            70
+        ],
+        "mpCost": [],
+        "magicLevel": [
+            62,
+            66,
+            70,
+            74,
+            76,
+            78,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85
+        ],
+        "reuseDelay": 0.0,
+        "hitTime": 0.0,
+        "tables": {
+            "#magicLvl": [
+                62,
+                66,
+                70,
+                74,
+                76,
+                78,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85
+            ]
+        },
+        "effects": [
+            {
+                "name": "Root",
+                "count": 1,
+                "time": 30,
+                "val": "0",
+                "effectPower": null,
+                "effectType": null
+            }
+        ]
+    }
+]
