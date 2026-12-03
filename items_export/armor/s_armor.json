@@ -1,0 +1,710 @@
+[
+    {
+        "type": "Armor",
+        "id": 375,
+        "name": "Dragon Scale Mail",
+        "description": "",
+        "assetPath": "",
+        "price": 10500000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 198,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 389,
+        "name": "Dragon Scale Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 5980000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 122,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 411,
+        "name": "Dragon Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 10500000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 237,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 460,
+        "name": "The Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 10500000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 158,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 504,
+        "name": "Dragon Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 3590000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 77,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 634,
+        "name": "Dragon Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 2510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 269,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2420,
+        "name": "Dragon Headgear",
+        "description": "",
+        "assetPath": "",
+        "price": 3590000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 77,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2421,
+        "name": "The Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 3590000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 77,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2443,
+        "name": "Dragon Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 2390000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 51,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2444,
+        "name": "The Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 2390000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 51,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2473,
+        "name": "The Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 2390000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 51,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2476,
+        "name": "Dragon Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 2610000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 52,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2477,
+        "name": "Dragon Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 2390000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 51,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6373,
+        "name": "Imperial Crusader Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 14300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 205,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "sgrade",
+        "setGroupId": 43
+    },
+    {
+        "type": "Armor",
+        "id": 6374,
+        "name": "Imperial Crusader Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 8960000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 128,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "sgrade",
+        "setGroupId": 43
+    },
+    {
+        "type": "Armor",
+        "id": 6375,
+        "name": "Imperial Crusader Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade",
+        "setGroupId": 43
+    },
+    {
+        "type": "Armor",
+        "id": 6376,
+        "name": "Imperial Crusader Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade",
+        "setGroupId": 43
+    },
+    {
+        "type": "Shield",
+        "id": 6377,
+        "name": "Imperial Crusader Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 3760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 290,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "sgrade",
+        "setGroupId": 43
+    },
+    {
+        "type": "Armor",
+        "id": 6378,
+        "name": "Imperial Crusader Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 5370000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade",
+        "setGroupId": 43
+    },
+    {
+        "type": "Armor",
+        "id": 6379,
+        "name": "Draconic Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 17400000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 249,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "sgrade",
+        "setGroupId": 44
+    },
+    {
+        "type": "Armor",
+        "id": 6380,
+        "name": "Draconic Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade",
+        "setGroupId": 44
+    },
+    {
+        "type": "Armor",
+        "id": 6381,
+        "name": "Draconic Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade",
+        "setGroupId": 44
+    },
+    {
+        "type": "Armor",
+        "id": 6382,
+        "name": "Draconic Leather Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 5370000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade",
+        "setGroupId": 44
+    },
+    {
+        "type": "Armor",
+        "id": 6383,
+        "name": "Major Arcana Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 17400000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 166,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "sgrade",
+        "setGroupId": 45
+    },
+    {
+        "type": "Armor",
+        "id": 6384,
+        "name": "Major Arcana Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade",
+        "setGroupId": 45
+    },
+    {
+        "type": "Armor",
+        "id": 6385,
+        "name": "Major Arcana Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade",
+        "setGroupId": 45
+    },
+    {
+        "type": "Armor",
+        "id": 6386,
+        "name": "Major Arcana Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 5370000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade",
+        "setGroupId": 45
+    },
+    {
+        "type": "Armor",
+        "id": 6674,
+        "name": "Sealed Imperial Crusader Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 14300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 193,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6675,
+        "name": "Sealed Imperial Crusader Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 8960000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 121,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6676,
+        "name": "Sealed Imperial Crusader Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6677,
+        "name": "Sealed Imperial Crusader Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 6678,
+        "name": "Sealed Imperial Crusader Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 3760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 276,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6679,
+        "name": "Sealed Imperial Crusader Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 5370000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6680,
+        "name": "Sealed Draconic Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 17400000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 236,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6681,
+        "name": "Sealed Draconic Leather Glove",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6682,
+        "name": "Sealed Draconic Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6683,
+        "name": "Sealed Draconic Leather Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 5370000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6684,
+        "name": "Sealed Major Arcana Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 17400000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 157,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6685,
+        "name": "Sealed Major Arcana Glove",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6686,
+        "name": "Sealed Major Arcana Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 3580000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "sgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 6687,
+        "name": "Sealed Major Arcana Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 5370000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "sgrade"
+    }
+]

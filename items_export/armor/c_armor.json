@@ -1,0 +1,1622 @@
+[
+    {
+        "type": "Armor",
+        "id": 60,
+        "name": "Composite Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1440000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 224,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "cgrade",
+        "setGroupId": 10
+    },
+    {
+        "type": "Armor",
+        "id": 62,
+        "name": "Mithril Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade",
+        "setGroupId": 12
+    },
+    {
+        "type": "Armor",
+        "id": 64,
+        "name": "Composite Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 245000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 103,
+        "name": "Tower Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 258000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 190,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 107,
+        "name": "Composite Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 258000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 190,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade",
+        "setGroupId": 10
+    },
+    {
+        "type": "Armor",
+        "id": 354,
+        "name": "Chain Mail Shirt",
+        "description": "",
+        "assetPath": "",
+        "price": 505000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 120,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "cgrade",
+        "setGroupId": 9
+    },
+    {
+        "type": "Armor",
+        "id": 355,
+        "name": "Dwarven Chain Mail Shirt",
+        "description": "",
+        "assetPath": "",
+        "price": 644000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 129,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 356,
+        "name": "Full Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 2090000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 239,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "cgrade",
+        "setGroupId": 11
+    },
+    {
+        "type": "Armor",
+        "id": 381,
+        "name": "Chain Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 316000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 75,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "cgrade",
+        "setGroupId": 9
+    },
+    {
+        "type": "Armor",
+        "id": 382,
+        "name": "Dwarven Chain Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 403000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 80,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 397,
+        "name": "Mithril Shirt",
+        "description": "",
+        "assetPath": "",
+        "price": 379000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 90,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "cgrade",
+        "setGroupId": 12
+    },
+    {
+        "type": "Armor",
+        "id": 398,
+        "name": "Plated Leather",
+        "description": "",
+        "assetPath": "",
+        "price": 446000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 94,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "cgrade",
+        "setGroupId": 13
+    },
+    {
+        "type": "Armor",
+        "id": 399,
+        "name": "Rind Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 483000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 97,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 400,
+        "name": "Theca Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 825000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 106,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "cgrade",
+        "setGroupId": 14
+    },
+    {
+        "type": "Armor",
+        "id": 401,
+        "name": "Drake Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1570000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 179,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "cgrade",
+        "setGroupId": 15
+    },
+    {
+        "type": "Armor",
+        "id": 418,
+        "name": "Plated Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 279000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 59,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "cgrade",
+        "setGroupId": 13
+    },
+    {
+        "type": "Armor",
+        "id": 419,
+        "name": "Rind Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 302000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 60,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 420,
+        "name": "Theca Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 516000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "cgrade",
+        "setGroupId": 14
+    },
+    {
+        "type": "Armor",
+        "id": 439,
+        "name": "Karmian Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 379000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 60,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "cgrade",
+        "setGroupId": 16
+    },
+    {
+        "type": "Armor",
+        "id": 440,
+        "name": "Robe of Seal",
+        "description": "",
+        "assetPath": "",
+        "price": 707000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 105,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 441,
+        "name": "Demon's Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 736000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "cgrade",
+        "setGroupId": 17
+    },
+    {
+        "type": "Armor",
+        "id": 442,
+        "name": "Divine Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 74,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "cgrade",
+        "setGroupId": 18
+    },
+    {
+        "type": "Armor",
+        "id": 471,
+        "name": "Karmian Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 237000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 37,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "cgrade",
+        "setGroupId": 16
+    },
+    {
+        "type": "Armor",
+        "id": 472,
+        "name": "Demon's Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 460000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 43,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "cgrade",
+        "setGroupId": 17
+    },
+    {
+        "type": "Armor",
+        "id": 473,
+        "name": "Divine Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 671000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "cgrade",
+        "setGroupId": 18
+    },
+    {
+        "type": "Armor",
+        "id": 497,
+        "name": "Chain Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 147000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 498,
+        "name": "Steel Plate Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 206000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 499,
+        "name": "Mithril Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 500,
+        "name": "Great Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 242000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 51,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 517,
+        "name": "Composite Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 368000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 54,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade",
+        "setGroupId": 10
+    },
+    {
+        "type": "Armor",
+        "id": 529,
+        "name": "Cap of Mana",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 531,
+        "name": "Paradia Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 533,
+        "name": "Hood of Solar Eclipse",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 535,
+        "name": "Hood of Summoning",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 537,
+        "name": "Elemental Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 539,
+        "name": "Hood of Grace",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 541,
+        "name": "Phoenix Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 543,
+        "name": "Hood of Aid",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 545,
+        "name": "Flame Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 549,
+        "name": "Helm of Avadon",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 551,
+        "name": "Helmet of Pledge",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 603,
+        "name": "Divine Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 608,
+        "name": "Mithril Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 245000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 609,
+        "name": "Gauntlets of Ghost",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 631,
+        "name": "Eldarake",
+        "description": "",
+        "assetPath": "",
+        "price": 133000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 166,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 632,
+        "name": "Knight's Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 169000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 178,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 1120,
+        "name": "Pa'agrian Hand",
+        "description": "",
+        "assetPath": "",
+        "price": 161000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 34,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 1126,
+        "name": "Crimson Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 161000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 34,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 1127,
+        "name": "Forgotten Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 245000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 1128,
+        "name": "Adamantite Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 1149,
+        "name": "Shining Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 368000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 54,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2387,
+        "name": "Tempered Mithril Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 237000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 56,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "cgrade",
+        "setGroupId": 12
+    },
+    {
+        "type": "Armor",
+        "id": 2413,
+        "name": "Chain Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 189000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 47,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade",
+        "setGroupId": 9
+    },
+    {
+        "type": "Armor",
+        "id": 2414,
+        "name": "Full Plate Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 536000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade",
+        "setGroupId": 11
+    },
+    {
+        "type": "Armor",
+        "id": 2429,
+        "name": "Chain Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2430,
+        "name": "Karmian Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2431,
+        "name": "Plated Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade",
+        "setGroupId": 13
+    },
+    {
+        "type": "Armor",
+        "id": 2432,
+        "name": "Dwarven Chain Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2433,
+        "name": "Boots of Seal",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2434,
+        "name": "Rind Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 161000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 34,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2435,
+        "name": "Demon's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 245000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2436,
+        "name": "Theca Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 275000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 37,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade",
+        "setGroupId": 14
+    },
+    {
+        "type": "Armor",
+        "id": 2437,
+        "name": "Drake Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade",
+        "setGroupId": 15
+    },
+    {
+        "type": "Armor",
+        "id": 2438,
+        "name": "Full Plate Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2452,
+        "name": "Reinforced Mithril Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2453,
+        "name": "Chain Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2454,
+        "name": "Karmian Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 126000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 32,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade",
+        "setGroupId": 16
+    },
+    {
+        "type": "Armor",
+        "id": 2455,
+        "name": "Plated Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 149000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 33,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2456,
+        "name": "Dwarven Chain Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 161000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 34,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2457,
+        "name": "Gloves of Seal",
+        "description": "",
+        "assetPath": "",
+        "price": 161000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 34,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2458,
+        "name": "Rind Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 161000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 34,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2459,
+        "name": "Demon's Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 245000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade",
+        "setGroupId": 17
+    },
+    {
+        "type": "Armor",
+        "id": 2460,
+        "name": "Theca Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 275000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 37,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2461,
+        "name": "Drake Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2462,
+        "name": "Full Plate Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2463,
+        "name": "Divine Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade",
+        "setGroupId": 18
+    },
+    {
+        "type": "Armor",
+        "id": 2468,
+        "name": "Blessed Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 358000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 39,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 2495,
+        "name": "Chain Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 133000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 166,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade",
+        "setGroupId": 9
+    },
+    {
+        "type": "Shield",
+        "id": 2496,
+        "name": "Dwarven Chain Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 156000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 174,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 2497,
+        "name": "Full Plate Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 375000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 203,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade",
+        "setGroupId": 11
+    },
+    {
+        "type": "Armor",
+        "id": 9054,
+        "name": "Shadow Item: Composite Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 224,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9055,
+        "name": "Shadow Item: Composite Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 9056,
+        "name": "Shadow Item: Composite Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 190,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9057,
+        "name": "Shadow Item: Composite Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 54,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9058,
+        "name": "Shadow Item: Theca Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 106,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9059,
+        "name": "Shadow Item: Theca Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9060,
+        "name": "Shadow Item: Theca Leather Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 37,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9061,
+        "name": "Shadow Item: Theca Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 37,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9062,
+        "name": "Shadow Item: Demon's Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9063,
+        "name": "Shadow Item: Demon's Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 43,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9064,
+        "name": "Shadow Item: Demon's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9065,
+        "name": "Shadow Item: Demon's Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9066,
+        "name": "Shadow Item: Shining Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 54,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9128,
+        "name": "Shadow Item: Mithril Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 36,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "cgrade"
+    }
+]

@@ -1,0 +1,7722 @@
+[
+    {
+        "type": "Recipe",
+        "id": 1807,
+        "name": "Recipe: Soulshot: A-Grade",
+        "description": "",
+        "assetPath": "",
+        "price": 150000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 1466,
+            "count": 300
+        },
+        "ingredients": [
+            {
+                "id": 1785,
+                "count": 36
+            },
+            {
+                "id": 1461,
+                "count": 1
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 3035,
+        "name": "Recipe: Spiritshot A",
+        "description": "",
+        "assetPath": "",
+        "price": 150000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 2513,
+            "count": 200
+        },
+        "ingredients": [
+            {
+                "id": 3031,
+                "count": 22
+            },
+            {
+                "id": 1461,
+                "count": 1
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 3956,
+        "name": "Recipe: Blessed Spiritshot A",
+        "description": "",
+        "assetPath": "",
+        "price": 150000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 3951,
+            "count": 200
+        },
+        "ingredients": [
+            {
+                "id": 3031,
+                "count": 70
+            },
+            {
+                "id": 1461,
+                "count": 2
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5230,
+        "name": "Recipe: Mithril Arrow (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 80000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 1344,
+            "count": 500
+        },
+        "ingredients": [
+            {
+                "id": 1878,
+                "count": 4
+            },
+            {
+                "id": 1876,
+                "count": 1
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5332,
+        "name": "Recipe: Sealed Dark Crystal Leather Armor(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 69400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5297,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5332,
+                "count": 1
+            },
+            {
+                "id": 5478,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 100
+            },
+            {
+                "id": 1895,
+                "count": 60
+            },
+            {
+                "id": 4043,
+                "count": 20
+            },
+            {
+                "id": 1460,
+                "count": 37
+            },
+            {
+                "id": 2132,
+                "count": 73
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5333,
+        "name": "Recipe: Sealed Dark Crystal Leather Armor(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5297,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5333,
+                "count": 1
+            },
+            {
+                "id": 5478,
+                "count": 13
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 180
+            },
+            {
+                "id": 1895,
+                "count": 108
+            },
+            {
+                "id": 4043,
+                "count": 36
+            },
+            {
+                "id": 1460,
+                "count": 70
+            },
+            {
+                "id": 2132,
+                "count": 67
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5334,
+        "name": "Recipe: Sealed Tallum Leather Armor(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 101600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5301,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5334,
+                "count": 1
+            },
+            {
+                "id": 5479,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 132
+            },
+            {
+                "id": 1895,
+                "count": 66
+            },
+            {
+                "id": 1889,
+                "count": 33
+            },
+            {
+                "id": 4043,
+                "count": 33
+            },
+            {
+                "id": 1460,
+                "count": 56
+            },
+            {
+                "id": 2132,
+                "count": 112
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5335,
+        "name": "Recipe: Sealed Tallum Leather Armor(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5301,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5335,
+                "count": 1
+            },
+            {
+                "id": 5479,
+                "count": 13
+            },
+            {
+                "id": 5553,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 260
+            },
+            {
+                "id": 1895,
+                "count": 130
+            },
+            {
+                "id": 1889,
+                "count": 65
+            },
+            {
+                "id": 4043,
+                "count": 65
+            },
+            {
+                "id": 1460,
+                "count": 99
+            },
+            {
+                "id": 2132,
+                "count": 103
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5336,
+        "name": "Recipe: Sealed Leather Armor of Nightmare(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 154600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5320,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5336,
+                "count": 1
+            },
+            {
+                "id": 5480,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 220
+            },
+            {
+                "id": 1895,
+                "count": 110
+            },
+            {
+                "id": 1889,
+                "count": 55
+            },
+            {
+                "id": 4043,
+                "count": 55
+            },
+            {
+                "id": 1461,
+                "count": 44
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5337,
+        "name": "Recipe: Sealed Leather Armor of Nightmare(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5320,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5337,
+                "count": 1
+            },
+            {
+                "id": 5480,
+                "count": 14
+            },
+            {
+                "id": 5553,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 400
+            },
+            {
+                "id": 1895,
+                "count": 200
+            },
+            {
+                "id": 1889,
+                "count": 100
+            },
+            {
+                "id": 4043,
+                "count": 100
+            },
+            {
+                "id": 1461,
+                "count": 87
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5338,
+        "name": "Recipe: Sealed Majestic Leather Armor(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 154600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5323,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5338,
+                "count": 1
+            },
+            {
+                "id": 5481,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 220
+            },
+            {
+                "id": 1895,
+                "count": 110
+            },
+            {
+                "id": 1889,
+                "count": 55
+            },
+            {
+                "id": 4043,
+                "count": 55
+            },
+            {
+                "id": 1461,
+                "count": 44
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5339,
+        "name": "Recipe: Sealed Majestic Leather Armor(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5323,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5339,
+                "count": 1
+            },
+            {
+                "id": 5481,
+                "count": 14
+            },
+            {
+                "id": 5553,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 400
+            },
+            {
+                "id": 1895,
+                "count": 200
+            },
+            {
+                "id": 1889,
+                "count": 100
+            },
+            {
+                "id": 4043,
+                "count": 100
+            },
+            {
+                "id": 1461,
+                "count": 87
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5340,
+        "name": "Recipe: Sealed Dark Crystal Leggings(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 43400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5298,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5340,
+                "count": 1
+            },
+            {
+                "id": 5482,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 60
+            },
+            {
+                "id": 1895,
+                "count": 36
+            },
+            {
+                "id": 4043,
+                "count": 12
+            },
+            {
+                "id": 1460,
+                "count": 22
+            },
+            {
+                "id": 2132,
+                "count": 43
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5341,
+        "name": "Recipe: Sealed Dark Crystal Leggings(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5298,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5341,
+                "count": 1
+            },
+            {
+                "id": 5482,
+                "count": 13
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 100
+            },
+            {
+                "id": 1895,
+                "count": 60
+            },
+            {
+                "id": 4043,
+                "count": 20
+            },
+            {
+                "id": 1460,
+                "count": 44
+            },
+            {
+                "id": 2132,
+                "count": 39
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5346,
+        "name": "Recipe: Sealed Tallum Tunic(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 69400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5304,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5346,
+                "count": 1
+            },
+            {
+                "id": 5485,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 100
+            },
+            {
+                "id": 1895,
+                "count": 60
+            },
+            {
+                "id": 4043,
+                "count": 20
+            },
+            {
+                "id": 1460,
+                "count": 37
+            },
+            {
+                "id": 2132,
+                "count": 73
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5347,
+        "name": "Recipe: Sealed Tallum Tunic(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5304,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5347,
+                "count": 1
+            },
+            {
+                "id": 5485,
+                "count": 13
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 180
+            },
+            {
+                "id": 1895,
+                "count": 108
+            },
+            {
+                "id": 4043,
+                "count": 36
+            },
+            {
+                "id": 1460,
+                "count": 70
+            },
+            {
+                "id": 2132,
+                "count": 67
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5348,
+        "name": "Recipe: Sealed Dark Crystal Robe(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 101600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5308,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5348,
+                "count": 1
+            },
+            {
+                "id": 5486,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 140
+            },
+            {
+                "id": 1895,
+                "count": 70
+            },
+            {
+                "id": 1889,
+                "count": 35
+            },
+            {
+                "id": 4043,
+                "count": 35
+            },
+            {
+                "id": 1460,
+                "count": 49
+            },
+            {
+                "id": 2132,
+                "count": 112
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5349,
+        "name": "Recipe: Sealed Dark Crystal Robe(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5308,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5349,
+                "count": 1
+            },
+            {
+                "id": 5486,
+                "count": 13
+            },
+            {
+                "id": 5553,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 210
+            },
+            {
+                "id": 1895,
+                "count": 126
+            },
+            {
+                "id": 1889,
+                "count": 42
+            },
+            {
+                "id": 4043,
+                "count": 42
+            },
+            {
+                "id": 1460,
+                "count": 173
+            },
+            {
+                "id": 2132,
+                "count": 103
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5350,
+        "name": "Recipe: Sealed Nightmare Robe(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 154600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5326,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5350,
+                "count": 1
+            },
+            {
+                "id": 5487,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 204
+            },
+            {
+                "id": 1895,
+                "count": 102
+            },
+            {
+                "id": 1889,
+                "count": 51
+            },
+            {
+                "id": 4043,
+                "count": 51
+            },
+            {
+                "id": 1461,
+                "count": 53
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5351,
+        "name": "Recipe: Sealed Nightmare Robe(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5326,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5351,
+                "count": 1
+            },
+            {
+                "id": 5487,
+                "count": 14
+            },
+            {
+                "id": 5553,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 400
+            },
+            {
+                "id": 1895,
+                "count": 200
+            },
+            {
+                "id": 1889,
+                "count": 100
+            },
+            {
+                "id": 4043,
+                "count": 100
+            },
+            {
+                "id": 1461,
+                "count": 87
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5352,
+        "name": "Recipe: Sealed Majestic Robe(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 154600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5329,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5352,
+                "count": 1
+            },
+            {
+                "id": 5488,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 204
+            },
+            {
+                "id": 1895,
+                "count": 102
+            },
+            {
+                "id": 1889,
+                "count": 51
+            },
+            {
+                "id": 4043,
+                "count": 51
+            },
+            {
+                "id": 1461,
+                "count": 53
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5353,
+        "name": "Recipe: Sealed Majestic Robe(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5329,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5353,
+                "count": 1
+            },
+            {
+                "id": 5488,
+                "count": 14
+            },
+            {
+                "id": 5553,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 400
+            },
+            {
+                "id": 1895,
+                "count": 200
+            },
+            {
+                "id": 1889,
+                "count": 100
+            },
+            {
+                "id": 4043,
+                "count": 100
+            },
+            {
+                "id": 1461,
+                "count": 87
+            },
+            {
+                "id": 2133,
+                "count": 17
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5354,
+        "name": "Recipe: Sealed Tallum Stockings(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 43400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5305,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5354,
+                "count": 1
+            },
+            {
+                "id": 5489,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 60
+            },
+            {
+                "id": 1895,
+                "count": 36
+            },
+            {
+                "id": 4043,
+                "count": 12
+            },
+            {
+                "id": 1460,
+                "count": 22
+            },
+            {
+                "id": 2132,
+                "count": 43
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5355,
+        "name": "Recipe: Sealed Tallum Stockings(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5305,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5355,
+                "count": 1
+            },
+            {
+                "id": 5489,
+                "count": 13
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 40
+            },
+            {
+                "id": 1895,
+                "count": 24
+            },
+            {
+                "id": 4043,
+                "count": 8
+            },
+            {
+                "id": 1460,
+                "count": 21
+            },
+            {
+                "id": 2132,
+                "count": 39
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5364,
+        "name": "Recipe: Sealed Dark Crystal Shield(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 24400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5292,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5364,
+                "count": 1
+            },
+            {
+                "id": 5494,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1890,
+                "count": 12
+            },
+            {
+                "id": 1888,
+                "count": 4
+            },
+            {
+                "id": 1894,
+                "count": 4
+            },
+            {
+                "id": 4043,
+                "count": 4
+            },
+            {
+                "id": 1460,
+                "count": 9
+            },
+            {
+                "id": 2132,
+                "count": 22
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5365,
+        "name": "Recipe: Sealed Dark Crystal Shield(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5292,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5365,
+                "count": 1
+            },
+            {
+                "id": 5494,
+                "count": 13
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1890,
+                "count": 18
+            },
+            {
+                "id": 1888,
+                "count": 6
+            },
+            {
+                "id": 1894,
+                "count": 6
+            },
+            {
+                "id": 4043,
+                "count": 6
+            },
+            {
+                "id": 1460,
+                "count": 20
+            },
+            {
+                "id": 2132,
+                "count": 20
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5366,
+        "name": "Recipe: Sealed Shield of Nightmare(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 37000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5315,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5366,
+                "count": 1
+            },
+            {
+                "id": 5495,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1890,
+                "count": 21
+            },
+            {
+                "id": 1888,
+                "count": 7
+            },
+            {
+                "id": 1894,
+                "count": 7
+            },
+            {
+                "id": 4043,
+                "count": 7
+            },
+            {
+                "id": 1461,
+                "count": 12
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5367,
+        "name": "Recipe: Sealed Shield of Nightmare(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5315,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5367,
+                "count": 1
+            },
+            {
+                "id": 5495,
+                "count": 14
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1890,
+                "count": 33
+            },
+            {
+                "id": 1888,
+                "count": 11
+            },
+            {
+                "id": 1894,
+                "count": 11
+            },
+            {
+                "id": 4043,
+                "count": 11
+            },
+            {
+                "id": 1461,
+                "count": 26
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5368,
+        "name": "Recipe: Sealed Dark Crystal Boots(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 23200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5291,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5368,
+                "count": 1
+            },
+            {
+                "id": 5496,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 25
+            },
+            {
+                "id": 1885,
+                "count": 15
+            },
+            {
+                "id": 4043,
+                "count": 5
+            },
+            {
+                "id": 1460,
+                "count": 10
+            },
+            {
+                "id": 2132,
+                "count": 21
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5369,
+        "name": "Recipe: Sealed Dark Crystal Boots(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5291,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5369,
+                "count": 1
+            },
+            {
+                "id": 5496,
+                "count": 13
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 20
+            },
+            {
+                "id": 1885,
+                "count": 12
+            },
+            {
+                "id": 4043,
+                "count": 4
+            },
+            {
+                "id": 1460,
+                "count": 18
+            },
+            {
+                "id": 2132,
+                "count": 19
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5370,
+        "name": "Recipe: Sealed Tallum Boots(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 23200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5296,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5370,
+                "count": 1
+            },
+            {
+                "id": 5497,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 25
+            },
+            {
+                "id": 1885,
+                "count": 15
+            },
+            {
+                "id": 4043,
+                "count": 5
+            },
+            {
+                "id": 1460,
+                "count": 10
+            },
+            {
+                "id": 2132,
+                "count": 21
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5371,
+        "name": "Recipe: Sealed Tallum Boots(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5296,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5371,
+                "count": 1
+            },
+            {
+                "id": 5497,
+                "count": 13
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 20
+            },
+            {
+                "id": 1885,
+                "count": 12
+            },
+            {
+                "id": 4043,
+                "count": 4
+            },
+            {
+                "id": 1460,
+                "count": 18
+            },
+            {
+                "id": 2132,
+                "count": 19
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5380,
+        "name": "Recipe: Sealed Boots of Nightmare(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 35200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5314,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5380,
+                "count": 1
+            },
+            {
+                "id": 5502,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 40
+            },
+            {
+                "id": 1885,
+                "count": 24
+            },
+            {
+                "id": 4043,
+                "count": 8
+            },
+            {
+                "id": 1461,
+                "count": 11
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5381,
+        "name": "Recipe: Sealed Boots of Nightmare(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5314,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5381,
+                "count": 1
+            },
+            {
+                "id": 5502,
+                "count": 14
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 50
+            },
+            {
+                "id": 1885,
+                "count": 130
+            },
+            {
+                "id": 4043,
+                "count": 10
+            },
+            {
+                "id": 1461,
+                "count": 20
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5382,
+        "name": "Recipe: Sealed Majestic Boots(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 35200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5319,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5382,
+                "count": 1
+            },
+            {
+                "id": 5503,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 40
+            },
+            {
+                "id": 1885,
+                "count": 24
+            },
+            {
+                "id": 4043,
+                "count": 8
+            },
+            {
+                "id": 1461,
+                "count": 11
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5383,
+        "name": "Recipe: Sealed Majestic Boots(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5319,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5383,
+                "count": 1
+            },
+            {
+                "id": 5503,
+                "count": 14
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 50
+            },
+            {
+                "id": 1885,
+                "count": 130
+            },
+            {
+                "id": 4043,
+                "count": 10
+            },
+            {
+                "id": 1461,
+                "count": 20
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5392,
+        "name": "Recipe: Sealed Dark Crystal Gloves(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 23200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5290,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5392,
+                "count": 1
+            },
+            {
+                "id": 5508,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 25
+            },
+            {
+                "id": 1885,
+                "count": 15
+            },
+            {
+                "id": 4043,
+                "count": 5
+            },
+            {
+                "id": 1460,
+                "count": 10
+            },
+            {
+                "id": 2132,
+                "count": 21
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5393,
+        "name": "Recipe: Sealed Dark Crystal Gloves(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5290,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5393,
+                "count": 1
+            },
+            {
+                "id": 5508,
+                "count": 13
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 20
+            },
+            {
+                "id": 1885,
+                "count": 12
+            },
+            {
+                "id": 4043,
+                "count": 4
+            },
+            {
+                "id": 1460,
+                "count": 18
+            },
+            {
+                "id": 2132,
+                "count": 19
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5394,
+        "name": "Recipe: Sealed Tallum Gloves(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 23200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5295,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5394,
+                "count": 1
+            },
+            {
+                "id": 5509,
+                "count": 13
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 25
+            },
+            {
+                "id": 1885,
+                "count": 15
+            },
+            {
+                "id": 4043,
+                "count": 5
+            },
+            {
+                "id": 1460,
+                "count": 10
+            },
+            {
+                "id": 2132,
+                "count": 21
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5395,
+        "name": "Recipe: Sealed Tallum Gloves(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5295,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5395,
+                "count": 1
+            },
+            {
+                "id": 5509,
+                "count": 13
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 20
+            },
+            {
+                "id": 1885,
+                "count": 12
+            },
+            {
+                "id": 4043,
+                "count": 4
+            },
+            {
+                "id": 1460,
+                "count": 18
+            },
+            {
+                "id": 2132,
+                "count": 19
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5404,
+        "name": "Recipe: Sealed Gauntlets of Nightmare(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 35200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5313,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5404,
+                "count": 1
+            },
+            {
+                "id": 5514,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 40
+            },
+            {
+                "id": 1885,
+                "count": 24
+            },
+            {
+                "id": 4043,
+                "count": 8
+            },
+            {
+                "id": 1461,
+                "count": 11
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5405,
+        "name": "Recipe: Sealed Gauntlets of Nightmare(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5313,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5405,
+                "count": 1
+            },
+            {
+                "id": 5514,
+                "count": 14
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 50
+            },
+            {
+                "id": 1885,
+                "count": 130
+            },
+            {
+                "id": 4043,
+                "count": 10
+            },
+            {
+                "id": 1461,
+                "count": 20
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5406,
+        "name": "Recipe: Sealed Majestic Gauntlets(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 35200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5318,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5406,
+                "count": 1
+            },
+            {
+                "id": 5515,
+                "count": 14
+            },
+            {
+                "id": 4046,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 40
+            },
+            {
+                "id": 1885,
+                "count": 24
+            },
+            {
+                "id": 4043,
+                "count": 8
+            },
+            {
+                "id": 1461,
+                "count": 11
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5407,
+        "name": "Recipe: Sealed Majestic Gauntlets(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5318,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5407,
+                "count": 1
+            },
+            {
+                "id": 5515,
+                "count": 14
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 50
+            },
+            {
+                "id": 1885,
+                "count": 130
+            },
+            {
+                "id": 4043,
+                "count": 10
+            },
+            {
+                "id": 1461,
+                "count": 20
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5416,
+        "name": "Recipe: Sealed Dark Crystal Breastplate(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 92600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5287,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5416,
+                "count": 1
+            },
+            {
+                "id": 5520,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 42
+            },
+            {
+                "id": 4043,
+                "count": 28
+            },
+            {
+                "id": 1460,
+                "count": 40
+            },
+            {
+                "id": 2132,
+                "count": 101
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5417,
+        "name": "Recipe: Sealed Dark Crystal Breastplate(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5287,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5417,
+                "count": 1
+            },
+            {
+                "id": 5520,
+                "count": 13
+            },
+            {
+                "id": 5553,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 36
+            },
+            {
+                "id": 4043,
+                "count": 24
+            },
+            {
+                "id": 1460,
+                "count": 80
+            },
+            {
+                "id": 2132,
+                "count": 93
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5418,
+        "name": "Recipe: Sealed Tallum Plate Armor(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 135400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5293,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5418,
+                "count": 1
+            },
+            {
+                "id": 5521,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 54
+            },
+            {
+                "id": 1887,
+                "count": 18
+            },
+            {
+                "id": 4043,
+                "count": 36
+            },
+            {
+                "id": 1460,
+                "count": 63
+            },
+            {
+                "id": 2132,
+                "count": 156
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5419,
+        "name": "Recipe: Sealed Tallum Plate Armor(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5293,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5419,
+                "count": 1
+            },
+            {
+                "id": 5521,
+                "count": 13
+            },
+            {
+                "id": 5553,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 54
+            },
+            {
+                "id": 1887,
+                "count": 18
+            },
+            {
+                "id": 4043,
+                "count": 36
+            },
+            {
+                "id": 1460,
+                "count": 118
+            },
+            {
+                "id": 2132,
+                "count": 142
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5420,
+        "name": "Recipe: Sealed Armor of Nightmare(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 206000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5311,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5420,
+                "count": 1
+            },
+            {
+                "id": 5522,
+                "count": 14
+            },
+            {
+                "id": 4048,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 99
+            },
+            {
+                "id": 1887,
+                "count": 33
+            },
+            {
+                "id": 4043,
+                "count": 66
+            },
+            {
+                "id": 1461,
+                "count": 61
+            },
+            {
+                "id": 2133,
+                "count": 23
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5421,
+        "name": "Recipe: Sealed Armor of Nightmare(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5311,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5421,
+                "count": 1
+            },
+            {
+                "id": 5522,
+                "count": 14
+            },
+            {
+                "id": 5553,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 141
+            },
+            {
+                "id": 1887,
+                "count": 47
+            },
+            {
+                "id": 4043,
+                "count": 94
+            },
+            {
+                "id": 1461,
+                "count": 104
+            },
+            {
+                "id": 2133,
+                "count": 23
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5422,
+        "name": "Recipe: Sealed Majestic Plate Armor(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 206000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5316,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5422,
+                "count": 1
+            },
+            {
+                "id": 5523,
+                "count": 14
+            },
+            {
+                "id": 4048,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 99
+            },
+            {
+                "id": 1887,
+                "count": 33
+            },
+            {
+                "id": 4043,
+                "count": 66
+            },
+            {
+                "id": 1461,
+                "count": 61
+            },
+            {
+                "id": 2133,
+                "count": 23
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5423,
+        "name": "Recipe: Sealed Majestic Plate Armor(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5316,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5423,
+                "count": 1
+            },
+            {
+                "id": 5523,
+                "count": 14
+            },
+            {
+                "id": 5553,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 141
+            },
+            {
+                "id": 1887,
+                "count": 47
+            },
+            {
+                "id": 4043,
+                "count": 94
+            },
+            {
+                "id": 1461,
+                "count": 104
+            },
+            {
+                "id": 2133,
+                "count": 23
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5424,
+        "name": "Recipe: Sealed Dark Crystal Gaiters(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 57800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5288,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5424,
+                "count": 1
+            },
+            {
+                "id": 5524,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 24
+            },
+            {
+                "id": 4043,
+                "count": 16
+            },
+            {
+                "id": 1460,
+                "count": 27
+            },
+            {
+                "id": 2132,
+                "count": 59
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5425,
+        "name": "Recipe: Sealed Dark Crystal Gaiters(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5288,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5425,
+                "count": 1
+            },
+            {
+                "id": 5524,
+                "count": 13
+            },
+            {
+                "id": 5553,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 18
+            },
+            {
+                "id": 4043,
+                "count": 12
+            },
+            {
+                "id": 1460,
+                "count": 49
+            },
+            {
+                "id": 2132,
+                "count": 54
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5426,
+        "name": "Recipe: Sealed Dark Crystal Helmet(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 34800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5289,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5426,
+                "count": 1
+            },
+            {
+                "id": 5525,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 40
+            },
+            {
+                "id": 4043,
+                "count": 4
+            },
+            {
+                "id": 1460,
+                "count": 19
+            },
+            {
+                "id": 2132,
+                "count": 33
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5427,
+        "name": "Recipe: Sealed Dark Crystal Helmet(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5289,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5427,
+                "count": 1
+            },
+            {
+                "id": 5525,
+                "count": 13
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 90
+            },
+            {
+                "id": 4043,
+                "count": 9
+            },
+            {
+                "id": 1460,
+                "count": 32
+            },
+            {
+                "id": 2132,
+                "count": 30
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5428,
+        "name": "Recipe: Sealed Tallum Helmet(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 34800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5294,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5428,
+                "count": 1
+            },
+            {
+                "id": 5526,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 40
+            },
+            {
+                "id": 4043,
+                "count": 4
+            },
+            {
+                "id": 1460,
+                "count": 19
+            },
+            {
+                "id": 2132,
+                "count": 33
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5429,
+        "name": "Recipe: Sealed Tallum Helmet(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5294,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5429,
+                "count": 1
+            },
+            {
+                "id": 5526,
+                "count": 13
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 90
+            },
+            {
+                "id": 4043,
+                "count": 9
+            },
+            {
+                "id": 1460,
+                "count": 32
+            },
+            {
+                "id": 2132,
+                "count": 30
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5430,
+        "name": "Recipe: Sealed Helm of Nightmare(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 52800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5312,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5430,
+                "count": 1
+            },
+            {
+                "id": 5527,
+                "count": 14
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 80
+            },
+            {
+                "id": 4043,
+                "count": 8
+            },
+            {
+                "id": 1461,
+                "count": 15
+            },
+            {
+                "id": 2133,
+                "count": 5
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5431,
+        "name": "Recipe: Sealed Helm of Nightmare(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5312,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5431,
+                "count": 1
+            },
+            {
+                "id": 5527,
+                "count": 14
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 160
+            },
+            {
+                "id": 4043,
+                "count": 16
+            },
+            {
+                "id": 1461,
+                "count": 27
+            },
+            {
+                "id": 2133,
+                "count": 5
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5432,
+        "name": "Recipe: Sealed Majestic Circlet(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 52800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5317,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5432,
+                "count": 1
+            },
+            {
+                "id": 5528,
+                "count": 14
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 80
+            },
+            {
+                "id": 4043,
+                "count": 8
+            },
+            {
+                "id": 1461,
+                "count": 15
+            },
+            {
+                "id": 2133,
+                "count": 5
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5433,
+        "name": "Recipe: Sealed Majestic Circlet(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 5317,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5433,
+                "count": 1
+            },
+            {
+                "id": 5528,
+                "count": 14
+            },
+            {
+                "id": 5551,
+                "count": 1
+            },
+            {
+                "id": 1894,
+                "count": 160
+            },
+            {
+                "id": 4043,
+                "count": 16
+            },
+            {
+                "id": 1461,
+                "count": 27
+            },
+            {
+                "id": 2133,
+                "count": 5
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5434,
+        "name": "Recipe: Dragon Slayer(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 81,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5434,
+                "count": 1
+            },
+            {
+                "id": 5529,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 156
+            },
+            {
+                "id": 1888,
+                "count": 78
+            },
+            {
+                "id": 5550,
+                "count": 78
+            },
+            {
+                "id": 4042,
+                "count": 78
+            },
+            {
+                "id": 1461,
+                "count": 195
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5435,
+        "name": "Recipe: Dragon Slayer(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 81,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5435,
+                "count": 1
+            },
+            {
+                "id": 5529,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 334
+            },
+            {
+                "id": 1888,
+                "count": 167
+            },
+            {
+                "id": 5550,
+                "count": 167
+            },
+            {
+                "id": 4042,
+                "count": 167
+            },
+            {
+                "id": 1461,
+                "count": 369
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5438,
+        "name": "Recipe: Meteor Shower(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 2504,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5438,
+                "count": 1
+            },
+            {
+                "id": 5532,
+                "count": 13
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 60
+            },
+            {
+                "id": 1888,
+                "count": 60
+            },
+            {
+                "id": 1885,
+                "count": 30
+            },
+            {
+                "id": 4042,
+                "count": 30
+            },
+            {
+                "id": 5550,
+                "count": 120
+            },
+            {
+                "id": 1460,
+                "count": 215
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5439,
+        "name": "Recipe: Meteor Shower(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 2504,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5439,
+                "count": 1
+            },
+            {
+                "id": 5532,
+                "count": 13
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 122
+            },
+            {
+                "id": 1888,
+                "count": 122
+            },
+            {
+                "id": 1885,
+                "count": 61
+            },
+            {
+                "id": 4042,
+                "count": 61
+            },
+            {
+                "id": 5550,
+                "count": 244
+            },
+            {
+                "id": 1460,
+                "count": 415
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5440,
+        "name": "Recipe: Elysian(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 164,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5440,
+                "count": 1
+            },
+            {
+                "id": 5533,
+                "count": 14
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 98
+            },
+            {
+                "id": 1888,
+                "count": 98
+            },
+            {
+                "id": 1885,
+                "count": 49
+            },
+            {
+                "id": 4042,
+                "count": 49
+            },
+            {
+                "id": 5550,
+                "count": 196
+            },
+            {
+                "id": 1461,
+                "count": 194
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5441,
+        "name": "Recipe: Elysian(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 164,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5441,
+                "count": 1
+            },
+            {
+                "id": 5533,
+                "count": 14
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 194
+            },
+            {
+                "id": 1888,
+                "count": 194
+            },
+            {
+                "id": 1885,
+                "count": 97
+            },
+            {
+                "id": 4042,
+                "count": 97
+            },
+            {
+                "id": 5550,
+                "count": 388
+            },
+            {
+                "id": 1461,
+                "count": 370
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5442,
+        "name": "Recipe: Soul Bow(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 289,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5442,
+                "count": 1
+            },
+            {
+                "id": 5534,
+                "count": 14
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 245
+            },
+            {
+                "id": 1889,
+                "count": 49
+            },
+            {
+                "id": 1885,
+                "count": 49
+            },
+            {
+                "id": 4042,
+                "count": 49
+            },
+            {
+                "id": 5550,
+                "count": 98
+            },
+            {
+                "id": 1461,
+                "count": 197
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5443,
+        "name": "Recipe: Soul Bow(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 289,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5443,
+                "count": 1
+            },
+            {
+                "id": 5534,
+                "count": 14
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 490
+            },
+            {
+                "id": 1889,
+                "count": 98
+            },
+            {
+                "id": 1885,
+                "count": 98
+            },
+            {
+                "id": 4042,
+                "count": 98
+            },
+            {
+                "id": 5550,
+                "count": 196
+            },
+            {
+                "id": 1461,
+                "count": 369
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5444,
+        "name": "Recipe: Carnage Bow(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 288,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5444,
+                "count": 1
+            },
+            {
+                "id": 5535,
+                "count": 13
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 150
+            },
+            {
+                "id": 1889,
+                "count": 30
+            },
+            {
+                "id": 1885,
+                "count": 30
+            },
+            {
+                "id": 4042,
+                "count": 30
+            },
+            {
+                "id": 5550,
+                "count": 60
+            },
+            {
+                "id": 1460,
+                "count": 219
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5445,
+        "name": "Recipe: Carnage Bow(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 288,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5445,
+                "count": 1
+            },
+            {
+                "id": 5535,
+                "count": 13
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 305
+            },
+            {
+                "id": 1889,
+                "count": 61
+            },
+            {
+                "id": 1885,
+                "count": 61
+            },
+            {
+                "id": 4042,
+                "count": 61
+            },
+            {
+                "id": 5550,
+                "count": 122
+            },
+            {
+                "id": 1460,
+                "count": 421
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5446,
+        "name": "Recipe: Bloody Orchid(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 235,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5446,
+                "count": 1
+            },
+            {
+                "id": 5536,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 82
+            },
+            {
+                "id": 1888,
+                "count": 82
+            },
+            {
+                "id": 5550,
+                "count": 41
+            },
+            {
+                "id": 4042,
+                "count": 41
+            },
+            {
+                "id": 1460,
+                "count": 193
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5447,
+        "name": "Recipe: Bloody Orchid(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 235,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5447,
+                "count": 1
+            },
+            {
+                "id": 5536,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 196
+            },
+            {
+                "id": 1888,
+                "count": 196
+            },
+            {
+                "id": 5550,
+                "count": 98
+            },
+            {
+                "id": 4042,
+                "count": 98
+            },
+            {
+                "id": 1460,
+                "count": 344
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5448,
+        "name": "Recipe: Soul Separator(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 236,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5448,
+                "count": 1
+            },
+            {
+                "id": 5537,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 156
+            },
+            {
+                "id": 1888,
+                "count": 156
+            },
+            {
+                "id": 5550,
+                "count": 78
+            },
+            {
+                "id": 4042,
+                "count": 78
+            },
+            {
+                "id": 1461,
+                "count": 161
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5449,
+        "name": "Recipe: Soul Separator(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 236,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5449,
+                "count": 1
+            },
+            {
+                "id": 5537,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 334
+            },
+            {
+                "id": 1888,
+                "count": 334
+            },
+            {
+                "id": 5550,
+                "count": 167
+            },
+            {
+                "id": 4042,
+                "count": 167
+            },
+            {
+                "id": 1461,
+                "count": 295
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5450,
+        "name": "Recipe: Dragon Grinder(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 270,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5450,
+                "count": 1
+            },
+            {
+                "id": 5538,
+                "count": 14
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 98
+            },
+            {
+                "id": 1888,
+                "count": 98
+            },
+            {
+                "id": 1885,
+                "count": 49
+            },
+            {
+                "id": 4042,
+                "count": 49
+            },
+            {
+                "id": 5550,
+                "count": 196
+            },
+            {
+                "id": 1461,
+                "count": 194
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5451,
+        "name": "Recipe: Dragon Grinder(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 270,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5451,
+                "count": 1
+            },
+            {
+                "id": 5538,
+                "count": 14
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 194
+            },
+            {
+                "id": 1888,
+                "count": 194
+            },
+            {
+                "id": 1885,
+                "count": 97
+            },
+            {
+                "id": 4042,
+                "count": 97
+            },
+            {
+                "id": 5550,
+                "count": 388
+            },
+            {
+                "id": 1461,
+                "count": 370
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5452,
+        "name": "Recipe: Blood Tornado(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 269,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5452,
+                "count": 1
+            },
+            {
+                "id": 5539,
+                "count": 13
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 60
+            },
+            {
+                "id": 1888,
+                "count": 60
+            },
+            {
+                "id": 1885,
+                "count": 30
+            },
+            {
+                "id": 4042,
+                "count": 30
+            },
+            {
+                "id": 5550,
+                "count": 120
+            },
+            {
+                "id": 1460,
+                "count": 215
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5453,
+        "name": "Recipe: Blood Tornado(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 269,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5453,
+                "count": 1
+            },
+            {
+                "id": 5539,
+                "count": 13
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 122
+            },
+            {
+                "id": 1888,
+                "count": 122
+            },
+            {
+                "id": 1885,
+                "count": 61
+            },
+            {
+                "id": 4042,
+                "count": 61
+            },
+            {
+                "id": 5550,
+                "count": 244
+            },
+            {
+                "id": 1460,
+                "count": 415
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5456,
+        "name": "Recipe: Tallum Glaive(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 305,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5456,
+                "count": 1
+            },
+            {
+                "id": 5541,
+                "count": 14
+            },
+            {
+                "id": 4045,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 148
+            },
+            {
+                "id": 1888,
+                "count": 74
+            },
+            {
+                "id": 1885,
+                "count": 37
+            },
+            {
+                "id": 4042,
+                "count": 37
+            },
+            {
+                "id": 5550,
+                "count": 148
+            },
+            {
+                "id": 1461,
+                "count": 193
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5457,
+        "name": "Recipe: Tallum Glaive(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 305,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5457,
+                "count": 1
+            },
+            {
+                "id": 5541,
+                "count": 14
+            },
+            {
+                "id": 5554,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 292
+            },
+            {
+                "id": 1888,
+                "count": 146
+            },
+            {
+                "id": 1885,
+                "count": 73
+            },
+            {
+                "id": 4042,
+                "count": 73
+            },
+            {
+                "id": 5550,
+                "count": 292
+            },
+            {
+                "id": 1461,
+                "count": 366
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5458,
+        "name": "Recipe: Halberd(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 98,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5458,
+                "count": 1
+            },
+            {
+                "id": 5542,
+                "count": 13
+            },
+            {
+                "id": 4045,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 84
+            },
+            {
+                "id": 1888,
+                "count": 42
+            },
+            {
+                "id": 1885,
+                "count": 21
+            },
+            {
+                "id": 4042,
+                "count": 21
+            },
+            {
+                "id": 5550,
+                "count": 84
+            },
+            {
+                "id": 1460,
+                "count": 222
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5459,
+        "name": "Recipe: Halberd(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 98,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5459,
+                "count": 1
+            },
+            {
+                "id": 5542,
+                "count": 13
+            },
+            {
+                "id": 5554,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 172
+            },
+            {
+                "id": 1888,
+                "count": 86
+            },
+            {
+                "id": 1885,
+                "count": 43
+            },
+            {
+                "id": 4042,
+                "count": 43
+            },
+            {
+                "id": 5550,
+                "count": 172
+            },
+            {
+                "id": 1460,
+                "count": 419
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5460,
+        "name": "Recipe: Dasparion's Staff(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 212,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5460,
+                "count": 1
+            },
+            {
+                "id": 5543,
+                "count": 13
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1893,
+                "count": 47
+            },
+            {
+                "id": 1881,
+                "count": 94
+            },
+            {
+                "id": 1889,
+                "count": 47
+            },
+            {
+                "id": 4042,
+                "count": 47
+            },
+            {
+                "id": 5550,
+                "count": 94
+            },
+            {
+                "id": 1460,
+                "count": 216
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5461,
+        "name": "Recipe: Dasparion's Staff(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 212,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5461,
+                "count": 1
+            },
+            {
+                "id": 5543,
+                "count": 13
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1893,
+                "count": 96
+            },
+            {
+                "id": 1881,
+                "count": 192
+            },
+            {
+                "id": 1889,
+                "count": 96
+            },
+            {
+                "id": 4042,
+                "count": 96
+            },
+            {
+                "id": 5550,
+                "count": 192
+            },
+            {
+                "id": 1460,
+                "count": 412
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5462,
+        "name": "Recipe: Branch of The Mother Tree(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 213,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5462,
+                "count": 1
+            },
+            {
+                "id": 5544,
+                "count": 14
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1893,
+                "count": 77
+            },
+            {
+                "id": 1881,
+                "count": 154
+            },
+            {
+                "id": 1889,
+                "count": 77
+            },
+            {
+                "id": 4042,
+                "count": 77
+            },
+            {
+                "id": 5550,
+                "count": 154
+            },
+            {
+                "id": 1461,
+                "count": 193
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5463,
+        "name": "Recipe: Branch of The Mother Tree(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 213,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5463,
+                "count": 1
+            },
+            {
+                "id": 5544,
+                "count": 14
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1893,
+                "count": 153
+            },
+            {
+                "id": 1881,
+                "count": 306
+            },
+            {
+                "id": 1889,
+                "count": 153
+            },
+            {
+                "id": 4042,
+                "count": 153
+            },
+            {
+                "id": 5550,
+                "count": 306
+            },
+            {
+                "id": 1461,
+                "count": 366
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5464,
+        "name": "Recipe: Dark Legion's Edge(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 2500,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5464,
+                "count": 1
+            },
+            {
+                "id": 5545,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 156
+            },
+            {
+                "id": 1888,
+                "count": 156
+            },
+            {
+                "id": 5550,
+                "count": 78
+            },
+            {
+                "id": 4042,
+                "count": 78
+            },
+            {
+                "id": 1461,
+                "count": 161
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5465,
+        "name": "Recipe: Dark Legion's Edge(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 2500,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5465,
+                "count": 1
+            },
+            {
+                "id": 5545,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 334
+            },
+            {
+                "id": 1888,
+                "count": 334
+            },
+            {
+                "id": 5550,
+                "count": 167
+            },
+            {
+                "id": 4042,
+                "count": 167
+            },
+            {
+                "id": 1461,
+                "count": 295
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5466,
+        "name": "Recipe: Sword of Miracles(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 151,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5466,
+                "count": 1
+            },
+            {
+                "id": 5546,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 160
+            },
+            {
+                "id": 1888,
+                "count": 160
+            },
+            {
+                "id": 5550,
+                "count": 80
+            },
+            {
+                "id": 4042,
+                "count": 80
+            },
+            {
+                "id": 1461,
+                "count": 152
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5467,
+        "name": "Recipe: Sword of Miracles(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 151,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5467,
+                "count": 1
+            },
+            {
+                "id": 5546,
+                "count": 14
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 320
+            },
+            {
+                "id": 1888,
+                "count": 320
+            },
+            {
+                "id": 5550,
+                "count": 160
+            },
+            {
+                "id": 4042,
+                "count": 160
+            },
+            {
+                "id": 1461,
+                "count": 372
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5468,
+        "name": "Recipe: Elemental Sword(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 150,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5468,
+                "count": 1
+            },
+            {
+                "id": 5547,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 82
+            },
+            {
+                "id": 1888,
+                "count": 82
+            },
+            {
+                "id": 5550,
+                "count": 41
+            },
+            {
+                "id": 4042,
+                "count": 41
+            },
+            {
+                "id": 1460,
+                "count": 193
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5469,
+        "name": "Recipe: Elemental Sword(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 150,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5469,
+                "count": 1
+            },
+            {
+                "id": 5547,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 196
+            },
+            {
+                "id": 1888,
+                "count": 196
+            },
+            {
+                "id": 5550,
+                "count": 98
+            },
+            {
+                "id": 4042,
+                "count": 98
+            },
+            {
+                "id": 1460,
+                "count": 344
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5470,
+        "name": "Recipe: Tallum Blade(60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 80,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5470,
+                "count": 1
+            },
+            {
+                "id": 5548,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 82
+            },
+            {
+                "id": 1888,
+                "count": 82
+            },
+            {
+                "id": 5550,
+                "count": 41
+            },
+            {
+                "id": 4042,
+                "count": 41
+            },
+            {
+                "id": 1460,
+                "count": 192
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 5471,
+        "name": "Recipe: Tallum Blade(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 80,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 5471,
+                "count": 1
+            },
+            {
+                "id": 5548,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 196
+            },
+            {
+                "id": 1888,
+                "count": 196
+            },
+            {
+                "id": 5550,
+                "count": 98
+            },
+            {
+                "id": 4042,
+                "count": 98
+            },
+            {
+                "id": 1460,
+                "count": 344
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6329,
+        "name": "Recipe: Sealed Phoenix Necklace(70%)",
+        "description": "",
+        "assetPath": "",
+        "price": 34800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6323,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6329,
+                "count": 1
+            },
+            {
+                "id": 6343,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 55
+            },
+            {
+                "id": 1887,
+                "count": 33
+            },
+            {
+                "id": 4044,
+                "count": 11
+            },
+            {
+                "id": 1460,
+                "count": 23
+            },
+            {
+                "id": 2132,
+                "count": 12
+            }
+        ],
+        "successRate": 70,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6330,
+        "name": "Recipe: Sealed Phoenix Necklace(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 69600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6323,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6330,
+                "count": 1
+            },
+            {
+                "id": 6343,
+                "count": 13
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 60
+            },
+            {
+                "id": 1887,
+                "count": 36
+            },
+            {
+                "id": 4044,
+                "count": 12
+            },
+            {
+                "id": 1460,
+                "count": 37
+            },
+            {
+                "id": 2132,
+                "count": 12
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6331,
+        "name": "Recipe: Sealed Phoenix Earring(70%)",
+        "description": "",
+        "assetPath": "",
+        "price": 26200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6324,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6331,
+                "count": 1
+            },
+            {
+                "id": 6341,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 35
+            },
+            {
+                "id": 1887,
+                "count": 21
+            },
+            {
+                "id": 4044,
+                "count": 7
+            },
+            {
+                "id": 1460,
+                "count": 18
+            },
+            {
+                "id": 2132,
+                "count": 29
+            }
+        ],
+        "successRate": 70,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6332,
+        "name": "Recipe: Sealed Phoenix Earring(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 52400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6324,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6332,
+                "count": 1
+            },
+            {
+                "id": 6341,
+                "count": 13
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 35
+            },
+            {
+                "id": 1887,
+                "count": 21
+            },
+            {
+                "id": 4044,
+                "count": 7
+            },
+            {
+                "id": 1460,
+                "count": 27
+            },
+            {
+                "id": 2132,
+                "count": 29
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6333,
+        "name": "Recipe: Sealed Phoenix Ring(70%)",
+        "description": "",
+        "assetPath": "",
+        "price": 17420,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6325,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6333,
+                "count": 1
+            },
+            {
+                "id": 6345,
+                "count": 13
+            },
+            {
+                "id": 1892,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 30
+            },
+            {
+                "id": 1887,
+                "count": 18
+            },
+            {
+                "id": 4044,
+                "count": 6
+            },
+            {
+                "id": 1460,
+                "count": 11
+            },
+            {
+                "id": 2132,
+                "count": 18
+            }
+        ],
+        "successRate": 70,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6334,
+        "name": "Recipe: Sealed Phoenix Ring(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 34840,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6325,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6334,
+                "count": 1
+            },
+            {
+                "id": 6345,
+                "count": 13
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 40
+            },
+            {
+                "id": 1887,
+                "count": 24
+            },
+            {
+                "id": 4044,
+                "count": 8
+            },
+            {
+                "id": 1460,
+                "count": 17
+            },
+            {
+                "id": 2132,
+                "count": 18
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6335,
+        "name": "Recipe: Sealed Majestic Necklace(70%)",
+        "description": "",
+        "assetPath": "",
+        "price": 52000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6326,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6335,
+                "count": 1
+            },
+            {
+                "id": 6344,
+                "count": 14
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 100
+            },
+            {
+                "id": 1887,
+                "count": 60
+            },
+            {
+                "id": 4044,
+                "count": 20
+            },
+            {
+                "id": 1461,
+                "count": 17
+            },
+            {
+                "id": 2133,
+                "count": 6
+            }
+        ],
+        "successRate": 70,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6336,
+        "name": "Recipe: Sealed Majestic Necklace(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 104000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6326,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6336,
+                "count": 1
+            },
+            {
+                "id": 6344,
+                "count": 14
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 120
+            },
+            {
+                "id": 1887,
+                "count": 72
+            },
+            {
+                "id": 4044,
+                "count": 24
+            },
+            {
+                "id": 1461,
+                "count": 34
+            },
+            {
+                "id": 2133,
+                "count": 6
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6337,
+        "name": "Recipe: Sealed Majestic Earring(70%)",
+        "description": "",
+        "assetPath": "",
+        "price": 39000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6327,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6337,
+                "count": 1
+            },
+            {
+                "id": 6342,
+                "count": 14
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 65
+            },
+            {
+                "id": 1887,
+                "count": 39
+            },
+            {
+                "id": 4044,
+                "count": 13
+            },
+            {
+                "id": 1461,
+                "count": 15
+            },
+            {
+                "id": 2133,
+                "count": 5
+            }
+        ],
+        "successRate": 70,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6338,
+        "name": "Recipe: Sealed Majestic Earring(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 78000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6327,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6338,
+                "count": 1
+            },
+            {
+                "id": 6342,
+                "count": 14
+            },
+            {
+                "id": 5552,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 80
+            },
+            {
+                "id": 1887,
+                "count": 48
+            },
+            {
+                "id": 4044,
+                "count": 16
+            },
+            {
+                "id": 1461,
+                "count": 24
+            },
+            {
+                "id": 2133,
+                "count": 5
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6339,
+        "name": "Recipe: Sealed Majestic Ring(70%)",
+        "description": "",
+        "assetPath": "",
+        "price": 26000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6328,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6339,
+                "count": 1
+            },
+            {
+                "id": 6346,
+                "count": 14
+            },
+            {
+                "id": 1892,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 45
+            },
+            {
+                "id": 1887,
+                "count": 27
+            },
+            {
+                "id": 4044,
+                "count": 9
+            },
+            {
+                "id": 1461,
+                "count": 12
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 70,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 6340,
+        "name": "Recipe: Sealed Majestic Ring(100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 52000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 6328,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 6340,
+                "count": 1
+            },
+            {
+                "id": 6346,
+                "count": 14
+            },
+            {
+                "id": 4048,
+                "count": 1
+            },
+            {
+                "id": 1895,
+                "count": 70
+            },
+            {
+                "id": 1887,
+                "count": 42
+            },
+            {
+                "id": 4044,
+                "count": 14
+            },
+            {
+                "id": 1461,
+                "count": 15
+            },
+            {
+                "id": 2133,
+                "count": 3
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8299,
+        "name": "Recipe: Infernal Master (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7884,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8299,
+                "count": 1
+            },
+            {
+                "id": 8331,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 196
+            },
+            {
+                "id": 5550,
+                "count": 98
+            },
+            {
+                "id": 1888,
+                "count": 98
+            },
+            {
+                "id": 4042,
+                "count": 98
+            },
+            {
+                "id": 1460,
+                "count": 417
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8300,
+        "name": "Recipe: Infernal Master (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7884,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8300,
+                "count": 1
+            },
+            {
+                "id": 8331,
+                "count": 13
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 80
+            },
+            {
+                "id": 5550,
+                "count": 40
+            },
+            {
+                "id": 1888,
+                "count": 40
+            },
+            {
+                "id": 4042,
+                "count": 40
+            },
+            {
+                "id": 1460,
+                "count": 230
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8313,
+        "name": "Recipe: Spiritual Eye (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7894,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8313,
+                "count": 1
+            },
+            {
+                "id": 8341,
+                "count": 13
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 122
+            },
+            {
+                "id": 1888,
+                "count": 122
+            },
+            {
+                "id": 1885,
+                "count": 61
+            },
+            {
+                "id": 4042,
+                "count": 61
+            },
+            {
+                "id": 5550,
+                "count": 244
+            },
+            {
+                "id": 1460,
+                "count": 415
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8314,
+        "name": "Recipe: Spiritual Eye (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7894,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8314,
+                "count": 1
+            },
+            {
+                "id": 8341,
+                "count": 13
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 60
+            },
+            {
+                "id": 1888,
+                "count": 60
+            },
+            {
+                "id": 1885,
+                "count": 30
+            },
+            {
+                "id": 4042,
+                "count": 30
+            },
+            {
+                "id": 5550,
+                "count": 120
+            },
+            {
+                "id": 1460,
+                "count": 215
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8315,
+        "name": "Recipe: Flaming Dragon Skull (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7895,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8315,
+                "count": 1
+            },
+            {
+                "id": 8342,
+                "count": 14
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 194
+            },
+            {
+                "id": 1888,
+                "count": 194
+            },
+            {
+                "id": 1885,
+                "count": 97
+            },
+            {
+                "id": 4042,
+                "count": 97
+            },
+            {
+                "id": 5550,
+                "count": 388
+            },
+            {
+                "id": 1461,
+                "count": 370
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8316,
+        "name": "Recipe: Flaming Dragon Skull (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7895,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8316,
+                "count": 1
+            },
+            {
+                "id": 8342,
+                "count": 14
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 98
+            },
+            {
+                "id": 1888,
+                "count": 98
+            },
+            {
+                "id": 1885,
+                "count": 49
+            },
+            {
+                "id": 4042,
+                "count": 49
+            },
+            {
+                "id": 5550,
+                "count": 196
+            },
+            {
+                "id": 1461,
+                "count": 194
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8320,
+        "name": "Recipe: Destroyer Hammer (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7899,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8320,
+                "count": 1
+            },
+            {
+                "id": 8346,
+                "count": 13
+            },
+            {
+                "id": 5554,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 172
+            },
+            {
+                "id": 1888,
+                "count": 86
+            },
+            {
+                "id": 1885,
+                "count": 43
+            },
+            {
+                "id": 4042,
+                "count": 43
+            },
+            {
+                "id": 5550,
+                "count": 172
+            },
+            {
+                "id": 1460,
+                "count": 419
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8325,
+        "name": "Recipe: Doom Crusher (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7902,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8325,
+                "count": 1
+            },
+            {
+                "id": 8349,
+                "count": 14
+            },
+            {
+                "id": 5554,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 292
+            },
+            {
+                "id": 1888,
+                "count": 146
+            },
+            {
+                "id": 1885,
+                "count": 73
+            },
+            {
+                "id": 4042,
+                "count": 73
+            },
+            {
+                "id": 5550,
+                "count": 292
+            },
+            {
+                "id": 1461,
+                "count": 366
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8326,
+        "name": "Recipe: Doom Crusher (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 540000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7902,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8326,
+                "count": 1
+            },
+            {
+                "id": 8349,
+                "count": 14
+            },
+            {
+                "id": 4045,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 148
+            },
+            {
+                "id": 1888,
+                "count": 74
+            },
+            {
+                "id": 1885,
+                "count": 37
+            },
+            {
+                "id": 4042,
+                "count": 37
+            },
+            {
+                "id": 5550,
+                "count": 148
+            },
+            {
+                "id": 1461,
+                "count": 193
+            },
+            {
+                "id": 2133,
+                "count": 74
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8487,
+        "name": "Recipe: Destroyer Hammer (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 366000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 7899,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8487,
+                "count": 1
+            },
+            {
+                "id": 8346,
+                "count": 13
+            },
+            {
+                "id": 4045,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 84
+            },
+            {
+                "id": 1888,
+                "count": 42
+            },
+            {
+                "id": 1885,
+                "count": 21
+            },
+            {
+                "id": 4042,
+                "count": 21
+            },
+            {
+                "id": 5550,
+                "count": 84
+            },
+            {
+                "id": 1460,
+                "count": 222
+            },
+            {
+                "id": 2132,
+                "count": 143
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8644,
+        "name": "Recipe: Elixir of Life (A-Grade) (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 2500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8626,
+            "count": 10
+        },
+        "ingredients": [
+            {
+                "id": 1785,
+                "count": 480
+            },
+            {
+                "id": 8658,
+                "count": 50
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8650,
+        "name": "Recipe: Elixir of Mental Strength (A-Grade) (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 2880,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8632,
+            "count": 10
+        },
+        "ingredients": [
+            {
+                "id": 3031,
+                "count": 315
+            },
+            {
+                "id": 4043,
+                "count": 2
+            },
+            {
+                "id": 8658,
+                "count": 60
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8656,
+        "name": "Recipe: Elixir of CP (A-Grade) (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8638,
+            "count": 10
+        },
+        "ingredients": [
+            {
+                "id": 1785,
+                "count": 180
+            },
+            {
+                "id": 8658,
+                "count": 50
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8690,
+        "name": "Recipe: Sirra's Blade (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8678,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8690,
+                "count": 1
+            },
+            {
+                "id": 8712,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 5550,
+                "count": 102
+            },
+            {
+                "id": 1890,
+                "count": 204
+            },
+            {
+                "id": 1888,
+                "count": 204
+            },
+            {
+                "id": 4042,
+                "count": 102
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8691,
+        "name": "Recipe: Sirra's Blade (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8678,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8691,
+                "count": 1
+            },
+            {
+                "id": 8712,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 5550,
+                "count": 210
+            },
+            {
+                "id": 1890,
+                "count": 420
+            },
+            {
+                "id": 1888,
+                "count": 420
+            },
+            {
+                "id": 4042,
+                "count": 210
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8692,
+        "name": "Recipe: Sword of Ipos (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8679,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8692,
+                "count": 1
+            },
+            {
+                "id": 8713,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 226
+            },
+            {
+                "id": 5550,
+                "count": 113
+            },
+            {
+                "id": 1888,
+                "count": 113
+            },
+            {
+                "id": 4042,
+                "count": 113
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8693,
+        "name": "Recipe: Sword of Ipos (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8679,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8693,
+                "count": 1
+            },
+            {
+                "id": 8713,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 468
+            },
+            {
+                "id": 5550,
+                "count": 234
+            },
+            {
+                "id": 1888,
+                "count": 234
+            },
+            {
+                "id": 4042,
+                "count": 234
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8694,
+        "name": "Recipe: Barakiel's Axe (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8680,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8694,
+                "count": 1
+            },
+            {
+                "id": 8714,
+                "count": 15
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 136
+            },
+            {
+                "id": 5550,
+                "count": 272
+            },
+            {
+                "id": 1888,
+                "count": 136
+            },
+            {
+                "id": 1885,
+                "count": 68
+            },
+            {
+                "id": 4042,
+                "count": 68
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8695,
+        "name": "Recipe: Barakiel's Axe (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8680,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8695,
+                "count": 1
+            },
+            {
+                "id": 8714,
+                "count": 15
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 264
+            },
+            {
+                "id": 5550,
+                "count": 528
+            },
+            {
+                "id": 1888,
+                "count": 264
+            },
+            {
+                "id": 1885,
+                "count": 132
+            },
+            {
+                "id": 4042,
+                "count": 132
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8696,
+        "name": "Recipe: Behemoth's Tuning Fork (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8681,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8696,
+                "count": 1
+            },
+            {
+                "id": 8715,
+                "count": 15
+            },
+            {
+                "id": 4045,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 208
+            },
+            {
+                "id": 5550,
+                "count": 208
+            },
+            {
+                "id": 1888,
+                "count": 104
+            },
+            {
+                "id": 1885,
+                "count": 52
+            },
+            {
+                "id": 4042,
+                "count": 52
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8697,
+        "name": "Recipe: Behemoth's Tuning Fork (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8681,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8697,
+                "count": 1
+            },
+            {
+                "id": 8715,
+                "count": 15
+            },
+            {
+                "id": 5554,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 404
+            },
+            {
+                "id": 5550,
+                "count": 404
+            },
+            {
+                "id": 1888,
+                "count": 202
+            },
+            {
+                "id": 1885,
+                "count": 101
+            },
+            {
+                "id": 4042,
+                "count": 101
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8698,
+        "name": "Recipe: Naga Storm (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8682,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8698,
+                "count": 1
+            },
+            {
+                "id": 8716,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 5550,
+                "count": 102
+            },
+            {
+                "id": 1890,
+                "count": 204
+            },
+            {
+                "id": 1888,
+                "count": 204
+            },
+            {
+                "id": 4042,
+                "count": 102
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8699,
+        "name": "Recipe: Naga Storm (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8682,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8699,
+                "count": 1
+            },
+            {
+                "id": 8716,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 5550,
+                "count": 210
+            },
+            {
+                "id": 1890,
+                "count": 420
+            },
+            {
+                "id": 1888,
+                "count": 420
+            },
+            {
+                "id": 4042,
+                "count": 210
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8700,
+        "name": "Recipe: Tiphon's Spear (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8683,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8700,
+                "count": 1
+            },
+            {
+                "id": 8717,
+                "count": 15
+            },
+            {
+                "id": 4045,
+                "count": 4
+            },
+            {
+                "id": 1890,
+                "count": 208
+            },
+            {
+                "id": 5550,
+                "count": 208
+            },
+            {
+                "id": 1888,
+                "count": 104
+            },
+            {
+                "id": 1885,
+                "count": 52
+            },
+            {
+                "id": 4042,
+                "count": 52
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8701,
+        "name": "Recipe: Tiphon's Spear (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8683,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8701,
+                "count": 1
+            },
+            {
+                "id": 8717,
+                "count": 15
+            },
+            {
+                "id": 5554,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 404
+            },
+            {
+                "id": 5550,
+                "count": 404
+            },
+            {
+                "id": 1888,
+                "count": 202
+            },
+            {
+                "id": 1885,
+                "count": 101
+            },
+            {
+                "id": 4042,
+                "count": 101
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8702,
+        "name": "Recipe: Shyeed's Bow (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 706000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8684,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8702,
+                "count": 1
+            },
+            {
+                "id": 8718,
+                "count": 15
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 340
+            },
+            {
+                "id": 5550,
+                "count": 136
+            },
+            {
+                "id": 1885,
+                "count": 68
+            },
+            {
+                "id": 1889,
+                "count": 68
+            },
+            {
+                "id": 4042,
+                "count": 68
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8703,
+        "name": "Recipe: Shyeed's Bow (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 706000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8684,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8703,
+                "count": 1
+            },
+            {
+                "id": 8718,
+                "count": 15
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 665
+            },
+            {
+                "id": 5550,
+                "count": 266
+            },
+            {
+                "id": 1885,
+                "count": 133
+            },
+            {
+                "id": 1889,
+                "count": 133
+            },
+            {
+                "id": 4042,
+                "count": 133
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8704,
+        "name": "Recipe: Sobekk's Hurricane (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8685,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8704,
+                "count": 1
+            },
+            {
+                "id": 8719,
+                "count": 15
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1890,
+                "count": 136
+            },
+            {
+                "id": 5550,
+                "count": 272
+            },
+            {
+                "id": 1888,
+                "count": 136
+            },
+            {
+                "id": 1885,
+                "count": 68
+            },
+            {
+                "id": 4042,
+                "count": 68
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8705,
+        "name": "Recipe: Sobekk's Hurricane (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8685,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8705,
+                "count": 1
+            },
+            {
+                "id": 8719,
+                "count": 15
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1890,
+                "count": 264
+            },
+            {
+                "id": 5550,
+                "count": 528
+            },
+            {
+                "id": 1888,
+                "count": 264
+            },
+            {
+                "id": 1885,
+                "count": 132
+            },
+            {
+                "id": 4042,
+                "count": 132
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8706,
+        "name": "Recipe: Themis' Tongue (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8686,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8706,
+                "count": 1
+            },
+            {
+                "id": 8720,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 3
+            },
+            {
+                "id": 5550,
+                "count": 102
+            },
+            {
+                "id": 1890,
+                "count": 204
+            },
+            {
+                "id": 1888,
+                "count": 204
+            },
+            {
+                "id": 4042,
+                "count": 102
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8707,
+        "name": "Recipe: Themis' Tongue (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8686,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8707,
+                "count": 1
+            },
+            {
+                "id": 8720,
+                "count": 15
+            },
+            {
+                "id": 4047,
+                "count": 4
+            },
+            {
+                "id": 5550,
+                "count": 210
+            },
+            {
+                "id": 1890,
+                "count": 420
+            },
+            {
+                "id": 1888,
+                "count": 420
+            },
+            {
+                "id": 4042,
+                "count": 210
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8708,
+        "name": "Recipe: Cabrio's Hand (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8687,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8708,
+                "count": 1
+            },
+            {
+                "id": 8721,
+                "count": 15
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1893,
+                "count": 106
+            },
+            {
+                "id": 5550,
+                "count": 212
+            },
+            {
+                "id": 1881,
+                "count": 212
+            },
+            {
+                "id": 1889,
+                "count": 106
+            },
+            {
+                "id": 4042,
+                "count": 106
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8709,
+        "name": "Recipe: Cabrio's Hand (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8687,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8709,
+                "count": 1
+            },
+            {
+                "id": 8721,
+                "count": 15
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1893,
+                "count": 207
+            },
+            {
+                "id": 5550,
+                "count": 414
+            },
+            {
+                "id": 1881,
+                "count": 414
+            },
+            {
+                "id": 1889,
+                "count": 207
+            },
+            {
+                "id": 4042,
+                "count": 207
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8710,
+        "name": "Recipe: Daimon Crystal (60%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8688,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8710,
+                "count": 1
+            },
+            {
+                "id": 8722,
+                "count": 15
+            },
+            {
+                "id": 4045,
+                "count": 3
+            },
+            {
+                "id": 1893,
+                "count": 106
+            },
+            {
+                "id": 5550,
+                "count": 212
+            },
+            {
+                "id": 1881,
+                "count": 212
+            },
+            {
+                "id": 1889,
+                "count": 106
+            },
+            {
+                "id": 4042,
+                "count": 106
+            },
+            {
+                "id": 1461,
+                "count": 254
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 60,
+        "grade": "agrade"
+    },
+    {
+        "type": "Recipe",
+        "id": 8711,
+        "name": "Recipe: Daimon Crystal (100%)",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "product": {
+            "id": 8688,
+            "count": 1
+        },
+        "ingredients": [
+            {
+                "id": 8711,
+                "count": 1
+            },
+            {
+                "id": 8722,
+                "count": 15
+            },
+            {
+                "id": 5554,
+                "count": 2
+            },
+            {
+                "id": 1893,
+                "count": 207
+            },
+            {
+                "id": 5550,
+                "count": 414
+            },
+            {
+                "id": 1881,
+                "count": 414
+            },
+            {
+                "id": 1889,
+                "count": 207
+            },
+            {
+                "id": 4042,
+                "count": 207
+            },
+            {
+                "id": 1461,
+                "count": 480
+            },
+            {
+                "id": 2133,
+                "count": 100
+            }
+        ],
+        "successRate": 100,
+        "grade": "agrade"
+    }
+]

@@ -1,0 +1,4338 @@
+[
+    {
+        "type": "Shield",
+        "id": 104,
+        "name": "Shield of Victory",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 105,
+        "name": "Implosion Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 106,
+        "name": "Dark Dragon Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 108,
+        "name": "Masterpiece Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 109,
+        "name": "Shield of Solar Eclipse",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 110,
+        "name": "Doom Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade",
+        "setGroupId": 28
+    },
+    {
+        "type": "Shield",
+        "id": 111,
+        "name": "Shield of Pledge",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 357,
+        "name": "Zubei's Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 2080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 157,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "bgrade",
+        "setGroupId": 19
+    },
+    {
+        "type": "Armor",
+        "id": 358,
+        "name": "Blue Wolf Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 3220000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 166,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "bgrade",
+        "setGroupId": 25
+    },
+    {
+        "type": "Armor",
+        "id": 359,
+        "name": "Shining Dragon Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 301,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 360,
+        "name": "Armor of Victory",
+        "description": "",
+        "assetPath": "",
+        "price": 3220000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 175,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 361,
+        "name": "Breastplate of Valor",
+        "description": "",
+        "assetPath": "",
+        "price": 4630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 185,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 362,
+        "name": "Glorious Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 4710000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 284,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 363,
+        "name": "Red Flame Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 301,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 364,
+        "name": "Elven Crystal Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 3220000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 175,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 366,
+        "name": "Implosion Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 4710000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 284,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 367,
+        "name": "Dark Dragon Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 301,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 368,
+        "name": "Elven Vagian Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 4710000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 284,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 369,
+        "name": "Dark Vagian Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 301,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 370,
+        "name": "Complete Set of Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 4710000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 284,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 371,
+        "name": "Hell Plate",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 301,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 372,
+        "name": "Art of Plate",
+        "description": "",
+        "assetPath": "",
+        "price": 4710000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 284,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 373,
+        "name": "Masterpiece Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 301,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 383,
+        "name": "Zubei's Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 1300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 98,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade",
+        "setGroupId": 19
+    },
+    {
+        "type": "Armor",
+        "id": 384,
+        "name": "Wolf Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 2010000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 109,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 385,
+        "name": "Gaiters of Victory",
+        "description": "",
+        "assetPath": "",
+        "price": 2010000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 109,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 386,
+        "name": "Gaiters of Valor",
+        "description": "",
+        "assetPath": "",
+        "price": 2890000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 116,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 387,
+        "name": "Elven Crystal Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 2010000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 109,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 402,
+        "name": "Chain Mail of Silence",
+        "description": "",
+        "assetPath": "",
+        "price": 3530000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 213,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 403,
+        "name": "Gust Chain Mail",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 225,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 404,
+        "name": "Prairie Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 131,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 405,
+        "name": "Leather Armor of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 139,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 406,
+        "name": "Leather Suit of Concentration",
+        "description": "",
+        "assetPath": "",
+        "price": 3530000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 213,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 407,
+        "name": "Ace's Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 225,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 408,
+        "name": "Guardian's Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 131,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 409,
+        "name": "Marksman's Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 139,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 421,
+        "name": "Prairie Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 82,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 422,
+        "name": "Gaiters of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 423,
+        "name": "Guardian's Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 82,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 424,
+        "name": "Marksman's Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 443,
+        "name": "Tunic of Mana",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 444,
+        "name": "Sage's Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 150,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 445,
+        "name": "Paradia Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 446,
+        "name": "Inferno Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 92,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 447,
+        "name": "Tunic of Solar Eclipse",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 448,
+        "name": "Robe of Black Ore",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 150,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 449,
+        "name": "Tunic of Summoning",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 450,
+        "name": "Otherworldly Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 150,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 451,
+        "name": "Elemental Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 452,
+        "name": "Tunic of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 92,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 453,
+        "name": "Tunic of Grace",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 454,
+        "name": "Robe of Holy Spirit",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 150,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 455,
+        "name": "Phoenix Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 456,
+        "name": "Cerberus Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 92,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 457,
+        "name": "Tunic of Aid",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 87,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 458,
+        "name": "Robe of Blessing",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 150,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 474,
+        "name": "Stockings of Mana",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 475,
+        "name": "Paradia Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 476,
+        "name": "Inferno Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 477,
+        "name": "Stockings of Solar Eclipse",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 478,
+        "name": "Stockings of Summoning",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 479,
+        "name": "Elemental Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 480,
+        "name": "Stockings of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 481,
+        "name": "Stockings of Grace",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 482,
+        "name": "Phoenix Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 483,
+        "name": "Cerberus Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 58,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 484,
+        "name": "Stockings of Aid",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 55,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 501,
+        "name": "Armet",
+        "description": "",
+        "assetPath": "",
+        "price": 1030000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 503,
+        "name": "Zubei's Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade",
+        "setGroupId": 21
+    },
+    {
+        "type": "Armor",
+        "id": 505,
+        "name": "Wolf Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 506,
+        "name": "Shining Dragon Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 67,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 507,
+        "name": "Helmet of Victory",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 508,
+        "name": "Helmet of Valor",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 67,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 511,
+        "name": "Elven Crystal Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 513,
+        "name": "Implosion Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 514,
+        "name": "Dark Dragon Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 67,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 519,
+        "name": "Art of Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 521,
+        "name": "Helmet of Silence",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 522,
+        "name": "Gust Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 67,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 523,
+        "name": "Prairie Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 524,
+        "name": "Helm of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 67,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 525,
+        "name": "Helmet of Concentration",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 526,
+        "name": "Ace's Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 67,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 527,
+        "name": "Guardian's Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 528,
+        "name": "Marksman Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 67,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 530,
+        "name": "Sage's Cap",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 532,
+        "name": "Inferno Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 534,
+        "name": "Hood of Black Ore",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 536,
+        "name": "Otherworldly Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 538,
+        "name": "Hood of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 540,
+        "name": "Hood of Holy Spirit",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 542,
+        "name": "Cerberus Hood",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 544,
+        "name": "Hood of Blessing",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 546,
+        "name": "Helm of Bravery",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 548,
+        "name": "Absolute Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 550,
+        "name": "Helm of Doom",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 552,
+        "name": "Divine Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 554,
+        "name": "Zubei's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 556,
+        "name": "Wolf Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 557,
+        "name": "Shining Dragon Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 558,
+        "name": "Boots of Victory",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 559,
+        "name": "Boots of Valor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 560,
+        "name": "Glorious Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 562,
+        "name": "Elven Crystal Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 564,
+        "name": "Implosion Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 565,
+        "name": "Dark Dragon Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 566,
+        "name": "Elven Vagian Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 567,
+        "name": "Dark Vagian Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 568,
+        "name": "Composite Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 569,
+        "name": "Hell Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 570,
+        "name": "Art of Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 571,
+        "name": "Masterpiece Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 572,
+        "name": "Boots of Silence",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 574,
+        "name": "Prairie Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 576,
+        "name": "Boots of Concentration",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 577,
+        "name": "Ace's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 578,
+        "name": "Guardian's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 579,
+        "name": "Marksman Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 580,
+        "name": "Boots of Mana",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 581,
+        "name": "Sage's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 582,
+        "name": "Paradia Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 584,
+        "name": "Boots of Solar Eclipse",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 585,
+        "name": "Boots of Black Ore",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 586,
+        "name": "Boots of Summoning",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 587,
+        "name": "Otherworldly Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 588,
+        "name": "Elemental Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 590,
+        "name": "Boots of Grace",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 591,
+        "name": "Boots of Holy Spirit",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 594,
+        "name": "Boots of Aid",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 595,
+        "name": "Boots of Blessing",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 596,
+        "name": "Flame Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 597,
+        "name": "Boots of Bravery",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 599,
+        "name": "Absolute Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 600,
+        "name": "Avadon Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 601,
+        "name": "Boots of Doom",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 602,
+        "name": "Boots of Pledge",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 610,
+        "name": "Saint Knight's Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 611,
+        "name": "Soul Leech Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 612,
+        "name": "Zubei's Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 633,
+        "name": "Zubei's Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 635,
+        "name": "Wolf Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 636,
+        "name": "Shining Dragon Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 637,
+        "name": "Shield of Valor",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 638,
+        "name": "Glorious Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 639,
+        "name": "Red Flame Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 640,
+        "name": "Elven Crystal Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 642,
+        "name": "Elven Vagian Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 643,
+        "name": "Dark Vagian Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 644,
+        "name": "Hell Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 645,
+        "name": "Art of Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 646,
+        "name": "Shield of Silence",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 647,
+        "name": "Gust Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 648,
+        "name": "Prairie Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 649,
+        "name": "Shield of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 650,
+        "name": "Shield of Concentration",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 651,
+        "name": "Ace's Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 652,
+        "name": "Guardian's Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 653,
+        "name": "Marksman Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 654,
+        "name": "Shield of Mana",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 655,
+        "name": "Sage's Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 656,
+        "name": "Paradia Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 657,
+        "name": "Inferno Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 658,
+        "name": "Shield of Black Ore",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 659,
+        "name": "Shield of Summoning",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 660,
+        "name": "Otherworldly Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 661,
+        "name": "Elemental Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 662,
+        "name": "Shield of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 663,
+        "name": "Shield of Grace",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 664,
+        "name": "Shield of Holy Spirit",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 665,
+        "name": "Phoenix Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 666,
+        "name": "Cerberus Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 667,
+        "name": "Shield of Aid",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 668,
+        "name": "Shield of Blessing",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 669,
+        "name": "Flame Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 670,
+        "name": "Shield of Bravery",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 671,
+        "name": "Blood Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 672,
+        "name": "Absolute Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 673,
+        "name": "Avadon Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 545000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade",
+        "setGroupId": 22
+    },
+    {
+        "type": "Shield",
+        "id": 674,
+        "name": "Divine Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 845000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 230,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2376,
+        "name": "Avadon Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 2080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 157,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "bgrade",
+        "setGroupId": 22
+    },
+    {
+        "type": "Armor",
+        "id": 2379,
+        "name": "Avadon Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 1300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 98,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade",
+        "setGroupId": 22
+    },
+    {
+        "type": "Armor",
+        "id": 2380,
+        "name": "Blue Wolf Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 2010000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 104,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade",
+        "setGroupId": 25
+    },
+    {
+        "type": "Armor",
+        "id": 2381,
+        "name": "Doom Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 4710000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 270,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "bgrade",
+        "setGroupId": 28
+    },
+    {
+        "type": "Armor",
+        "id": 2384,
+        "name": "Zubei's Leather Shirt",
+        "description": "",
+        "assetPath": "",
+        "price": 1560000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 117,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "bgrade",
+        "setGroupId": 20
+    },
+    {
+        "type": "Armor",
+        "id": 2388,
+        "name": "Zubei's Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 973000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 73,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "bgrade",
+        "setGroupId": 20
+    },
+    {
+        "type": "Armor",
+        "id": 2390,
+        "name": "Avadon Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 2280000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 191,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "bgrade",
+        "setGroupId": 23
+    },
+    {
+        "type": "Armor",
+        "id": 2391,
+        "name": "Blue Wolf Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 3530000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 202,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "bgrade",
+        "setGroupId": 26
+    },
+    {
+        "type": "Armor",
+        "id": 2392,
+        "name": "Leather Armor of Doom",
+        "description": "",
+        "assetPath": "",
+        "price": 3530000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 202,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "bgrade",
+        "setGroupId": 29
+    },
+    {
+        "type": "Armor",
+        "id": 2397,
+        "name": "Tunic of Zubei",
+        "description": "",
+        "assetPath": "",
+        "price": 1560000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 78,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade",
+        "setGroupId": 21
+    },
+    {
+        "type": "Armor",
+        "id": 2398,
+        "name": "Blue Wolf Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade",
+        "setGroupId": 27
+    },
+    {
+        "type": "Armor",
+        "id": 2399,
+        "name": "Tunic of Doom",
+        "description": "",
+        "assetPath": "",
+        "price": 2410000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 83,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade",
+        "setGroupId": 30
+    },
+    {
+        "type": "Armor",
+        "id": 2402,
+        "name": "Stockings of Zubei",
+        "description": "",
+        "assetPath": "",
+        "price": 973000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade",
+        "setGroupId": 21
+    },
+    {
+        "type": "Armor",
+        "id": 2403,
+        "name": "Blue Wolf Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 52,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade",
+        "setGroupId": 27
+    },
+    {
+        "type": "Armor",
+        "id": 2404,
+        "name": "Stockings of Doom",
+        "description": "",
+        "assetPath": "",
+        "price": 1510000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 52,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade",
+        "setGroupId": 30
+    },
+    {
+        "type": "Armor",
+        "id": 2406,
+        "name": "Avadon Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 2280000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 127,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "bgrade",
+        "setGroupId": 24
+    },
+    {
+        "type": "Armor",
+        "id": 2415,
+        "name": "Avadon Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 778000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade",
+        "setGroupId": 24
+    },
+    {
+        "type": "Armor",
+        "id": 2416,
+        "name": "Blue Wolf Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade",
+        "setGroupId": 27
+    },
+    {
+        "type": "Armor",
+        "id": 2417,
+        "name": "Doom Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1210000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 66,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade",
+        "setGroupId": 30
+    },
+    {
+        "type": "Armor",
+        "id": 2439,
+        "name": "Blue Wolf Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2464,
+        "name": "Avadon Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2465,
+        "name": "Chain Gloves of Silence",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2466,
+        "name": "Guardian's Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2467,
+        "name": "Gloves of Blessing",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2475,
+        "name": "Doom Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2480,
+        "name": "Elemental Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2481,
+        "name": "Gloves of Grace",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2485,
+        "name": "Implosion Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2486,
+        "name": "Paradia Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2487,
+        "name": "Blue Wolf Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5709,
+        "name": "Sealed Zubei's Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5710,
+        "name": "Zubei's Gauntlets - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 19
+    },
+    {
+        "type": "Armor",
+        "id": 5711,
+        "name": "Zubei's Gauntlets - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 20
+    },
+    {
+        "type": "Armor",
+        "id": 5712,
+        "name": "Zubei's Gauntlets - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 21
+    },
+    {
+        "type": "Armor",
+        "id": 5713,
+        "name": "Sealed Avadon Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5714,
+        "name": "Avadon Gloves - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 22
+    },
+    {
+        "type": "Armor",
+        "id": 5715,
+        "name": "Avadon Gloves - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 23
+    },
+    {
+        "type": "Armor",
+        "id": 5716,
+        "name": "Avadon Gloves - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 24
+    },
+    {
+        "type": "Armor",
+        "id": 5717,
+        "name": "Sealed Blue Wolf Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5718,
+        "name": "Blue Wolf Gloves - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 25
+    },
+    {
+        "type": "Armor",
+        "id": 5719,
+        "name": "Blue Wolf Gloves - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 26
+    },
+    {
+        "type": "Armor",
+        "id": 5720,
+        "name": "Blue Wolf Gloves - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 27
+    },
+    {
+        "type": "Armor",
+        "id": 5721,
+        "name": "Sealed Doom Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5722,
+        "name": "Doom Gloves - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 28
+    },
+    {
+        "type": "Armor",
+        "id": 5723,
+        "name": "Doom Gloves - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 29
+    },
+    {
+        "type": "Armor",
+        "id": 5724,
+        "name": "Doom Gloves - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade",
+        "setGroupId": 30
+    },
+    {
+        "type": "Armor",
+        "id": 5725,
+        "name": "Sealed Zubei's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5726,
+        "name": "Zubei's Boots - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 19
+    },
+    {
+        "type": "Armor",
+        "id": 5727,
+        "name": "Zubei's Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 20
+    },
+    {
+        "type": "Armor",
+        "id": 5728,
+        "name": "Zubei's Boots - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 21
+    },
+    {
+        "type": "Armor",
+        "id": 5729,
+        "name": "Sealed Avadon Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5730,
+        "name": "Avadon Boots - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 22
+    },
+    {
+        "type": "Armor",
+        "id": 5731,
+        "name": "Avadon Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 23
+    },
+    {
+        "type": "Armor",
+        "id": 5732,
+        "name": "Avadon Boots - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 519000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 24
+    },
+    {
+        "type": "Armor",
+        "id": 5733,
+        "name": "Sealed Blue Wolf Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5734,
+        "name": "Blue Wolf Boots - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 25
+    },
+    {
+        "type": "Armor",
+        "id": 5735,
+        "name": "Blue Wolf Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 26
+    },
+    {
+        "type": "Armor",
+        "id": 5736,
+        "name": "Blue Wolf Boots - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 27
+    },
+    {
+        "type": "Armor",
+        "id": 5737,
+        "name": "Sealed Boots of Doom",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5738,
+        "name": "Doom Boots - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 28
+    },
+    {
+        "type": "Armor",
+        "id": 5739,
+        "name": "Doom Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 29
+    },
+    {
+        "type": "Armor",
+        "id": 5740,
+        "name": "Doom Boots - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 804000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 44,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade",
+        "setGroupId": 30
+    },
+    {
+        "type": "Armor",
+        "id": 9067,
+        "name": "Shadow Item: Zubei's Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 157,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9068,
+        "name": "Shadow Item: Zubei's Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 98,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9069,
+        "name": "Shadow Item: Zubei's Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 62,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Shield",
+        "id": 9070,
+        "name": "Shadow Item: Zubei's Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 216,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9071,
+        "name": "Shadow Item: Zubei's Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9072,
+        "name": "Shadow Item: Zubei's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9073,
+        "name": "Shadow Item: Zubei's Leather Shirt",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 117,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9074,
+        "name": "Shadow Item: Zubei's Leather Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 73,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9075,
+        "name": "Shadow Item: Zubei's Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9076,
+        "name": "Shadow Item: Zubei's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9077,
+        "name": "Shadow Item: Tunic of Zubei",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 78,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9078,
+        "name": "Shadow Item: Stockings of Zubei",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9079,
+        "name": "Shadow Item: Zubei's Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "bgrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9080,
+        "name": "Shadow Item: Zubei's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 41,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "bgrade"
+    }
+]

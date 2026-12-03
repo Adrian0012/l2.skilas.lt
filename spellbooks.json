@@ -1,6 +1,182 @@
 [
     {
         "type": "Spellbook",
+        "id": 1048,
+        "name": "Spellbook: Might",
+        "description": "Teaches the skill Might.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1068,
+            "name": "Might"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1049,
+        "name": "Spellbook: Ice Bolt",
+        "description": "Teaches the skill Ice Bolt.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1184,
+            "name": "Ice Bolt"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1050,
+        "name": "Spellbook: Battle Heal",
+        "description": "Teaches the skill Battle Heal.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1015,
+            "name": "Battle Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1051,
+        "name": "Spellbook: Vampiric Touch",
+        "description": "Teaches the skill Vampiric Touch.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1147,
+            "name": "Vampiric Touch"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1052,
+        "name": "Spellbook: Flame Strike",
+        "description": "Teaches the skill Flame Strike.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1181,
+            "name": "Flame Strike"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1053,
+        "name": "Spellbook: Cure Poison",
+        "description": "Teaches the skill Cure Poison.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1012,
+            "name": "Cure Poison"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1054,
+        "name": "Spellbook: Group Heal",
+        "description": "Teaches the skill Group Heal.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1027,
+            "name": "Group Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1055,
+        "name": "Spellbook: Curse: Poison",
+        "description": "Teaches the skill Curse: Poison.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1168,
+            "name": "Curse: Poison"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1056,
+        "name": "Spellbook: Curse: Weakness",
+        "description": "Teaches the skill Curse: Weakness.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1164,
+            "name": "Curse: Weakness"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1058,
+        "name": "Spellbook: Shield",
+        "description": "Teaches the skill Shield.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1040,
+            "name": "Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1095,
+        "name": "Spellbook: Attack Aura",
+        "description": "Teaches the skill Attack Aura.",
+        "assetPath": "",
+        "price": 75,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 77,
+            "name": "Attack Aura"
+        }
+    },
+    {
+        "type": "Spellbook",
         "id": 1096,
         "name": "Spellbook: Elemental Heal",
         "description": "Teaches the skill Elemental Heal.",
@@ -17,6 +193,1462 @@
     },
     {
         "type": "Spellbook",
+        "id": 1097,
+        "name": "Spellbook: Drain Health",
+        "description": "Teaches the skill Drain Health.",
+        "assetPath": "",
+        "price": 550,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 70,
+            "name": "Drain Health"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1098,
+        "name": "Spellbook: Wind Walk",
+        "description": "Teaches the skill Wind Walk.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1204,
+            "name": "Wind Walk"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1099,
+        "name": "Spellbook: Wind Shackle",
+        "description": "Teaches the skill Wind Shackle.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1206,
+            "name": "Wind Shackle"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1152,
+        "name": "Spellbook: Heal",
+        "description": "Teaches the skill Heal.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1011,
+            "name": "Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1294,
+        "name": "Spellbook: Defense Aura",
+        "description": "Teaches the skill Defense Aura.",
+        "assetPath": "",
+        "price": 75,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 91,
+            "name": "Defense Aura"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1370,
+        "name": "Spellbook: Aqua Swirl",
+        "description": "Teaches the skill Aqua Swirl.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1175,
+            "name": "Aqua Swirl"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1371,
+        "name": "Spellbook: Twister",
+        "description": "Teaches the skill Twister.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1178,
+            "name": "Twister"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1372,
+        "name": "Spellbook: Blaze",
+        "description": "Teaches the skill Blaze.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1220,
+            "name": "Blaze"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1377,
+        "name": "Spellbook: Poison Recovery",
+        "description": "Teaches the skill Poison Recovery.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 21,
+            "name": "Poison Recovery"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1378,
+        "name": "Spellbook: Divine Heal",
+        "description": "Teaches the skill Divine Heal.",
+        "assetPath": "",
+        "price": 1600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 45,
+            "name": "Divine Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1379,
+        "name": "Spellbook: Cure Bleeding",
+        "description": "Teaches the skill Cure Bleeding.",
+        "assetPath": "",
+        "price": 1150,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 61,
+            "name": "Cure Bleeding"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1380,
+        "name": "Spellbook: Entangle",
+        "description": "Teaches the skill Entangle.",
+        "assetPath": "",
+        "price": 500,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 102,
+            "name": "Entangle"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1381,
+        "name": "Spellbook: Freezing Strike",
+        "description": "Teaches the skill Freezing Strike.",
+        "assetPath": "",
+        "price": 2600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 105,
+            "name": "Freezing Strike"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1382,
+        "name": "Spellbook: Power Break",
+        "description": "Teaches the skill Power Break.",
+        "assetPath": "",
+        "price": 2600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 115,
+            "name": "Power Break"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1383,
+        "name": "Spellbook: Poison",
+        "description": "Teaches the skill Poison.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 129,
+            "name": "Poison"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1384,
+        "name": "Spellbook: Sprint",
+        "description": "Teaches the skill Sprint.",
+        "assetPath": "",
+        "price": 2600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 230,
+            "name": "Sprint"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1385,
+        "name": "Spellbook: Recharge",
+        "description": "Teaches the skill Recharge.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1013,
+            "name": "Recharge"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1386,
+        "name": "Spellbook: Disrupt Undead",
+        "description": "Teaches the skill Disrupt Undead.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1031,
+            "name": "Disrupt Undead"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1387,
+        "name": "Spellbook: Resist Poison",
+        "description": "Teaches the skill Resist Poison.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1033,
+            "name": "Resist Poison"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1388,
+        "name": "Spellbook: Mental Shield",
+        "description": "Teaches the skill Mental Shield.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1035,
+            "name": "Mental Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1389,
+        "name": "Spellbook: Holy Weapon",
+        "description": "Teaches the skill Holy Weapon.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1043,
+            "name": "Holy Weapon"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1390,
+        "name": "Spellbook: Regeneration",
+        "description": "Teaches the skill Regeneration.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1044,
+            "name": "Regeneration"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1391,
+        "name": "Spellbook: Empower",
+        "description": "Teaches the skill Greater Empower.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1059,
+            "name": "Greater Empower"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1392,
+        "name": "Spellbook: Berserker Spirit",
+        "description": "Teaches the skill Berserker Spirit.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1062,
+            "name": "Berserker Spirit"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1394,
+        "name": "Spellbook: Sleep",
+        "description": "Teaches the skill Sleep.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1069,
+            "name": "Sleep"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1397,
+        "name": "Spellbook: Peace",
+        "description": "Teaches the skill Peace.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1075,
+            "name": "Peace"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1398,
+        "name": "Spellbook: Focus",
+        "description": "Teaches the skill Focus.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1077,
+            "name": "Focus"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1399,
+        "name": "Spellbook: Concentration",
+        "description": "Teaches the skill Concentration.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1078,
+            "name": "Concentration"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1401,
+        "name": "Spellbook: Acumen",
+        "description": "Teaches the skill Acumen.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1085,
+            "name": "Acumen"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1402,
+        "name": "Spellbook: Agility",
+        "description": "Teaches the skill Agility.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1087,
+            "name": "Agility"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1403,
+        "name": "Spellbook: Summon Kat the Cat",
+        "description": "Teaches the skill Summon Kat the Cat.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1111,
+            "name": "Summon Kat the Cat"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1404,
+        "name": "Spellbook: Servitor Recharge",
+        "description": "Teaches the skill Servitor Recharge.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1126,
+            "name": "Servitor Recharge"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1405,
+        "name": "Spellbook: Servitor Heal",
+        "description": "Teaches the skill Servitor Heal.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1127,
+            "name": "Servitor Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1406,
+        "name": "Spellbook: Servitor Wind Walk",
+        "description": "Teaches the skill Fast Servitor.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1144,
+            "name": "Fast Servitor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1407,
+        "name": "Spellbook: Servitor Magic Boost",
+        "description": "Teaches the skill Bright Servitor.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1145,
+            "name": "Bright Servitor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1408,
+        "name": "Spellbook: Mighty Servitor",
+        "description": "Teaches the skill Mighty Servitor.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1146,
+            "name": "Mighty Servitor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1409,
+        "name": "Spellbook: Slow",
+        "description": "Teaches the skill Slow.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1160,
+            "name": "Slow"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1410,
+        "name": "Spellbook: Poisonous Cloud",
+        "description": "Teaches the skill Poisonous Cloud.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1167,
+            "name": "Poisonous Cloud"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1411,
+        "name": "Spellbook: Aura Burn",
+        "description": "Teaches the skill Aura Burn.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1172,
+            "name": "Aura Burn"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1412,
+        "name": "Spellbook: Resist Aqua",
+        "description": "Teaches the skill Resist Aqua.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1182,
+            "name": "Resist Aqua"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1413,
+        "name": "Spellbook: Resist Wind",
+        "description": "Teaches the skill Resist Wind.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1189,
+            "name": "Resist Wind"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1414,
+        "name": "Spellbook: Resist Fire",
+        "description": "Teaches the skill Resist Fire.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1191,
+            "name": "Resist Fire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1415,
+        "name": "Spellbook: Dryad Root",
+        "description": "Teaches the skill Dryad Root.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1201,
+            "name": "Dryad Root"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1416,
+        "name": "Spellbook: Curse of Chaos",
+        "description": "Teaches the skill Curse Chaos.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1222,
+            "name": "Curse Chaos"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1417,
+        "name": "Spellbook: Surrender To Earth",
+        "description": "Teaches the skill Surrender To Earth.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1223,
+            "name": "Surrender To Earth"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1418,
+        "name": "Spellbook: Surrender To Poison",
+        "description": "Teaches the skill Surrender To Poison.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1224,
+            "name": "Surrender To Poison"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1512,
+        "name": "Spellbook: Confusion",
+        "description": "Teaches the skill Confusion.",
+        "assetPath": "",
+        "price": 1150,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 2,
+            "name": "Confusion"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1513,
+        "name": "Spellbook: Charm",
+        "description": "Teaches the skill Charm.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 15,
+            "name": "Charm"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1514,
+        "name": "Spellbook: Resurrection",
+        "description": "Teaches the skill Resurrection.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1016,
+            "name": "Resurrection"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1515,
+        "name": "Spellbook: Kiss of Eva",
+        "description": "Teaches the skill Kiss of Eva.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1073,
+            "name": "Kiss of Eva"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1516,
+        "name": "Spellbook: Corpse Life Drain",
+        "description": "Teaches the skill Corpse Life Drain.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1151,
+            "name": "Corpse Life Drain"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1517,
+        "name": "Spellbook: Body To Mind",
+        "description": "Teaches the skill Body To Mind.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1157,
+            "name": "Body To Mind"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1518,
+        "name": "Amulet: Flame Chant",
+        "description": "Teaches the skill Flame Chant.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1002,
+            "name": "Flame Chant"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1519,
+        "name": "Amulet: Pa'agrio's Gift",
+        "description": "Teaches the skill Pa'agrian Gift.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1003,
+            "name": "Pa'agrian Gift"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1520,
+        "name": "Amulet: Pa'agrio's Blessing",
+        "description": "Teaches the skill Blessings of Pa'agrio.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1005,
+            "name": "Blessings of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1521,
+        "name": "Amulet: Chant of Fire",
+        "description": "Teaches the skill Chant of Fire.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1006,
+            "name": "Chant of Fire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1522,
+        "name": "Amulet: Chant of Battle",
+        "description": "Teaches the skill Chant of Battle.",
+        "assetPath": "",
+        "price": 750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1007,
+            "name": "Chant of Battle"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1523,
+        "name": "Amulet: Chant of Shielding",
+        "description": "Teaches the skill Chant of Shielding.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1009,
+            "name": "Chant of Shielding"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1524,
+        "name": "Amulet: Soul Shield",
+        "description": "Teaches the skill Soul Shield.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1010,
+            "name": "Soul Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1525,
+        "name": "Amulet: Life Drain",
+        "description": "Teaches the skill Life Drain.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1090,
+            "name": "Life Drain"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1526,
+        "name": "Amulet: Fear",
+        "description": "Teaches the skill Fear.",
+        "assetPath": "",
+        "price": 400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1092,
+            "name": "Fear"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1527,
+        "name": "Amulet: Venom",
+        "description": "Teaches the skill Venom.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1095,
+            "name": "Venom"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1528,
+        "name": "Amulet: Seal of Chaos",
+        "description": "Teaches the skill Seal of Chaos.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1096,
+            "name": "Seal of Chaos"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1529,
+        "name": "Amulet: Dreaming Spirit",
+        "description": "Teaches the skill Dreaming Spirit.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1097,
+            "name": "Dreaming Spirit"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1530,
+        "name": "Amulet: Seal of Slow",
+        "description": "Teaches the skill Seal of Slow.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1099,
+            "name": "Seal of Slow"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1531,
+        "name": "Amulet: Chill Flame",
+        "description": "Teaches the skill Chill Flame.",
+        "assetPath": "",
+        "price": 100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1100,
+            "name": "Chill Flame"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1532,
+        "name": "Amulet: Blaze Quake",
+        "description": "Teaches the skill Blaze Quake.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1101,
+            "name": "Blaze Quake"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1533,
+        "name": "Amulet: Aura Sink",
+        "description": "Teaches the skill Aura Sink.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1102,
+            "name": "Aura Sink"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1534,
+        "name": "Amulet: Madness",
+        "description": "Teaches the skill Madness.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1105,
+            "name": "Madness"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1535,
+        "name": "Amulet: Frost Flame",
+        "description": "Teaches the skill Frost Flame.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1107,
+            "name": "Frost Flame"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1536,
+        "name": "Amulet: Seal of Binding",
+        "description": "Teaches the skill Seal of Binding.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1208,
+            "name": "Seal of Binding"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1537,
+        "name": "Amulet: Seal of Poison",
+        "description": "Teaches the skill Seal of Poison.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1209,
+            "name": "Seal of Poison"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1667,
+        "name": "Spellbook: Summon Shadow",
+        "description": "Teaches the skill Summon Shadow.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1128,
+            "name": "Summon Shadow"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1668,
+        "name": "Spellbook: Summon Mew the Cat",
+        "description": "Teaches the skill Summon Mew the Cat.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1225,
+            "name": "Summon Mew the Cat"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1669,
+        "name": "Spellbook: Summon Boxer the Unicorn",
+        "description": "Teaches the skill Summon Boxer the Unicorn.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1226,
+            "name": "Summon Boxer the Unicorn"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1670,
+        "name": "Spellbook: Summon Mirage the Unicorn",
+        "description": "Teaches the skill Summon Mirage the Unicorn.",
+        "assetPath": "",
+        "price": 1250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1227,
+            "name": "Summon Mirage the Unicorn"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1671,
+        "name": "Spellbook: Summon Silhouette",
+        "description": "Teaches the skill Summon Silhouette.",
+        "assetPath": "",
+        "price": 800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1228,
+            "name": "Summon Silhouette"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 1856,
+        "name": "Amulet: Chant of Life",
+        "description": "Teaches the skill Chant of Life.",
+        "assetPath": "",
+        "price": 1600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1229,
+            "name": "Chant of Life"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3038,
+        "name": "Blueprint: Summon Mechanic Golem",
+        "description": "Teaches the skill Summon Mechanic Golem.",
+        "assetPath": "",
+        "price": 1550,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 25,
+            "name": "Summon Mechanic Golem"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3039,
+        "name": "Spellbook: Summon Storm Cubic",
+        "description": "Teaches the skill Summon Storm Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 10,
+            "name": "Summon Storm Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3040,
+        "name": "Spellbook: Summon Vampiric Cubic",
+        "description": "Teaches the skill Summon Vampiric Cubic.",
+        "assetPath": "",
+        "price": 3700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 22,
+            "name": "Summon Vampiric Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3041,
+        "name": "Spellbook: Summon Phantom Cubic",
+        "description": "Teaches the skill Summon Phantom Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 33,
+            "name": "Summon Phantom Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3042,
+        "name": "Spellbook: Life Scavenge",
+        "description": "Teaches the skill Life Scavenge.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 46,
+            "name": "Life Scavenge"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3043,
+        "name": "Spellbook: Holy Strike",
+        "description": "Teaches the skill Holy Strike.",
+        "assetPath": "",
+        "price": 4250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 49,
+            "name": "Holy Strike"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3044,
+        "name": "Spellbook: Horror",
+        "description": "Teaches the skill Horror.",
+        "assetPath": "",
+        "price": 4250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 65,
+            "name": "Horror"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3045,
+        "name": "Spellbook: Summon Life Cubic",
+        "description": "Teaches the skill Summon Life Cubic.",
+        "assetPath": "",
+        "price": 3700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 67,
+            "name": "Summon Life Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3046,
+        "name": "Spellbook: Sacrifice",
+        "description": "Teaches the skill Sacrifice.",
+        "assetPath": "",
+        "price": 5400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 69,
+            "name": "Sacrifice"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3047,
+        "name": "Spellbook: Iron Will",
+        "description": "Teaches the skill Iron Will.",
+        "assetPath": "",
+        "price": 3700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 72,
+            "name": "Iron Will"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3048,
+        "name": "Spellbook: Reflect Damage",
+        "description": "Teaches the skill Reflect Damage.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 86,
+            "name": "Reflect Damage"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3049,
+        "name": "Spellbook: Corpse Plague",
+        "description": "Teaches the skill Corpse Plague.",
+        "assetPath": "",
+        "price": 4250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 103,
+            "name": "Corpse Plague"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3050,
+        "name": "Spellbook: Hex",
+        "description": "Teaches the skill Hex.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 122,
+            "name": "Hex"
+        }
+    },
+    {
+        "type": "Spellbook",
         "id": 3051,
         "name": "Spellbook: Spirit Barrier",
         "description": "Teaches the skill Spirit Barrier.",
@@ -29,6 +1661,3686 @@
         "skill": {
             "id": 123,
             "name": "Spirit Barrier"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3052,
+        "name": "Spellbook: Hamstring",
+        "description": "Teaches the skill Hamstring.",
+        "assetPath": "",
+        "price": 3700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 127,
+            "name": "Hamstring"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3053,
+        "name": "Spellbook: Holy Blessing",
+        "description": "Teaches the skill Holy Blessing.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 262,
+            "name": "Holy Blessing"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3054,
+        "name": "Spellbook: Summon Viper Cubic",
+        "description": "Teaches the skill Summon Viper Cubic.",
+        "assetPath": "",
+        "price": 4800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 278,
+            "name": "Summon Viper Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3055,
+        "name": "Spellbook: Lightning Strike",
+        "description": "Teaches the skill Lightning Strike.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 279,
+            "name": "Lightning Strike"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3056,
+        "name": "Spellbook: Summon Dark Panther",
+        "description": "Teaches the skill Summon Dark Panther.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 283,
+            "name": "Summon Dark Panther"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3057,
+        "name": "Spellbook: Summon Reanimated Man",
+        "description": "Teaches the skill Summon Reanimated Man.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1129,
+            "name": "Summon Reanimated Man"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3058,
+        "name": "Spellbook: Summon Corrupted Man",
+        "description": "Teaches the skill Summon Corrupted Man.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1154,
+            "name": "Summon Corrupted Man"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3059,
+        "name": "Spellbook: Corpse Burst",
+        "description": "Teaches the skill Corpse Burst.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1155,
+            "name": "Corpse Burst"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3060,
+        "name": "Spellbook: Forget",
+        "description": "Teaches the skill Forget.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1156,
+            "name": "Forget"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3061,
+        "name": "Spellbook: Curse Discord",
+        "description": "Teaches the skill Curse Discord.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1163,
+            "name": "Curse Discord"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3062,
+        "name": "Spellbook: Curse Fear",
+        "description": "Teaches the skill Curse Fear.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1169,
+            "name": "Curse Fear"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3063,
+        "name": "Spellbook: Anchor",
+        "description": "Teaches the skill Anchor.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1170,
+            "name": "Anchor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3064,
+        "name": "Spellbook: Silence",
+        "description": "Teaches the skill Silence.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1064,
+            "name": "Silence"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3065,
+        "name": "Spellbook: Death Spike",
+        "description": "Teaches the skill Death Spike.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1148,
+            "name": "Death Spike"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3066,
+        "name": "Spellbook: Curse Death Link",
+        "description": "Teaches the skill Curse Death Link.",
+        "assetPath": "",
+        "price": 5400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1159,
+            "name": "Curse Death Link"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3067,
+        "name": "Spellbook: Vampiric Claw",
+        "description": "Teaches the skill Vampiric Claw.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1234,
+            "name": "Vampiric Claw"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3068,
+        "name": "Spellbook: Vitalize",
+        "description": "Teaches the skill Vitalize.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1020,
+            "name": "Vitalize"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3069,
+        "name": "Spellbook: Repose",
+        "description": "Teaches the skill Repose.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1034,
+            "name": "Repose"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3070,
+        "name": "Spellbook: Hold Undead",
+        "description": "Teaches the skill Hold Undead.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1042,
+            "name": "Hold Undead"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3071,
+        "name": "Spellbook: Requiem",
+        "description": "Teaches the skill Requiem.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1049,
+            "name": "Requiem"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3072,
+        "name": "Spellbook: Purify",
+        "description": "Teaches the skill Purify.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1018,
+            "name": "Purify"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3073,
+        "name": "Spellbook: Might of Heaven",
+        "description": "Teaches the skill Might of Heaven.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1028,
+            "name": "Might of Heaven"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3074,
+        "name": "Spellbook: Surrender to Wind",
+        "description": "Teaches the skill Surrender To Wind.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1074,
+            "name": "Surrender To Wind"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3075,
+        "name": "Spellbook: Blazing Circle",
+        "description": "Teaches the skill Blazing Circle.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1171,
+            "name": "Blazing Circle"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3076,
+        "name": "Spellbook: Prominence",
+        "description": "Teaches the skill Prominence.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1230,
+            "name": "Prominence"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3077,
+        "name": "Spellbook: Blazing Skin",
+        "description": "Teaches the skill Blazing Skin.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1232,
+            "name": "Blazing Skin"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3078,
+        "name": "Spellbook: Decay",
+        "description": "Teaches the skill Decay.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1233,
+            "name": "Decay"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3079,
+        "name": "Spellbook: Cancel",
+        "description": "Teaches the skill Cancellation.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1056,
+            "name": "Cancellation"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3080,
+        "name": "Spellbook: Sleeping Cloud",
+        "description": "Teaches the skill Sleeping Cloud.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1072,
+            "name": "Sleeping Cloud"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3081,
+        "name": "Spellbook: Aura Flare",
+        "description": "Teaches the skill Aura Flare.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1231,
+            "name": "Aura Flare"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3082,
+        "name": "Spellbook: Surrender to Water",
+        "description": "Teaches the skill Surrender To Water.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1071,
+            "name": "Surrender To Water"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3083,
+        "name": "Spellbook: Frost Wall",
+        "description": "Teaches the skill Frost Wall.",
+        "assetPath": "",
+        "price": 5400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1174,
+            "name": "Frost Wall"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3084,
+        "name": "Spellbook: Freezing Shackle",
+        "description": "Teaches the skill Freezing Shackle.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1183,
+            "name": "Freezing Shackle"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3085,
+        "name": "Spellbook: Hydro Blast",
+        "description": "Teaches the skill Hydro Blast.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1235,
+            "name": "Hydro Blast"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3086,
+        "name": "Spellbook: Frost Bolt",
+        "description": "Teaches the skill Frost Bolt.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1236,
+            "name": "Frost Bolt"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3087,
+        "name": "Spellbook: Ice Dagger",
+        "description": "Teaches the skill Ice Dagger.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1237,
+            "name": "Ice Dagger"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3088,
+        "name": "Spellbook: Freezing Skin",
+        "description": "Teaches the skill Freezing Skin.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1238,
+            "name": "Freezing Skin"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3089,
+        "name": "Spellbook: Tempest",
+        "description": "Teaches the skill Tempest.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1176,
+            "name": "Tempest"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3090,
+        "name": "Spellbook: Hurricane",
+        "description": "Teaches the skill Hurricane.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1239,
+            "name": "Hurricane"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3091,
+        "name": "Spellbook: Servitor Magic Shield",
+        "description": "Teaches the skill Servitor Magic Shield.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1139,
+            "name": "Servitor Magic Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3092,
+        "name": "Spellbook: Servitor Physical Shield",
+        "description": "Teaches the skill Servitor Physical Shield.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1140,
+            "name": "Servitor Physical Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3093,
+        "name": "Spellbook: Servitor Haste",
+        "description": "Teaches the skill Servitor Haste.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1141,
+            "name": "Servitor Haste"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3094,
+        "name": "Spellbook: Invigor",
+        "description": "Teaches the skill Invigor.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1032,
+            "name": "Invigor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3095,
+        "name": "Spellbook: Magic Barrier",
+        "description": "Teaches the skill Magic Barrier.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1036,
+            "name": "Magic Barrier"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3096,
+        "name": "Spellbook: Blessed Body",
+        "description": "Teaches the skill Blessed Body.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1045,
+            "name": "Blessed Body"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3097,
+        "name": "Spellbook: Blessed Soul",
+        "description": "Teaches the skill Blessed Soul.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1048,
+            "name": "Blessed Soul"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3098,
+        "name": "Spellbook: Return",
+        "description": "Teaches the skill Return.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1050,
+            "name": "Return"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3099,
+        "name": "Spellbook: Haste",
+        "description": "Teaches the skill Haste.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1086,
+            "name": "Haste"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3100,
+        "name": "Spellbook: Guidance",
+        "description": "Teaches the skill Guidance.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1240,
+            "name": "Guidance"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3101,
+        "name": "Spellbook: Death Whisper",
+        "description": "Teaches the skill Death Whisper.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1242,
+            "name": "Death Whisper"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3102,
+        "name": "Spellbook: Bless Shield",
+        "description": "Teaches the skill Bless Shield.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1243,
+            "name": "Bless Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3103,
+        "name": "Amulet: Pa'agrio's Wisdom",
+        "description": "Teaches the skill The Wisdom of Pa'agrio.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1004,
+            "name": "The Wisdom of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3104,
+        "name": "Amulet: Pa'agrio's Glory",
+        "description": "Teaches the skill The Glory of Pa'agrio.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1008,
+            "name": "The Glory of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3105,
+        "name": "Amulet: Seal of Winter",
+        "description": "Teaches the skill Seal of Winter.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1104,
+            "name": "Seal of Winter"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3106,
+        "name": "Amulet: Seal of Flame",
+        "description": "Teaches the skill Seal of Flame.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1108,
+            "name": "Seal of Flame"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3107,
+        "name": "Amulet: Seal of Gloom",
+        "description": "Teaches the skill Seal of Gloom.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1210,
+            "name": "Seal of Gloom"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3108,
+        "name": "Amulet: Seal of Mirage",
+        "description": "Teaches the skill Seal of Mirage.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1213,
+            "name": "Seal of Mirage"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3109,
+        "name": "Amulet: Seal of Silence",
+        "description": "Teaches the skill Seal of Silence.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1246,
+            "name": "Seal of Silence"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3110,
+        "name": "Amulet: Seal of Scourge",
+        "description": "Teaches the skill Seal of Scourge.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1247,
+            "name": "Seal of Scourge"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3111,
+        "name": "Amulet: Seal of Suspension",
+        "description": "Teaches the skill Seal of Suspension.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1248,
+            "name": "Seal of Suspension"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3112,
+        "name": "Amulet: Pa'agrio's Vision",
+        "description": "Teaches the skill The Vision of Pa'agrio.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1249,
+            "name": "The Vision of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3113,
+        "name": "Amulet: Pa'agrio's Protection",
+        "description": "Teaches the skill Under the Protection of Pa'agrio.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1250,
+            "name": "Under the Protection of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3114,
+        "name": "Amulet: Steal Essence",
+        "description": "Teaches the skill Steal Essence.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1245,
+            "name": "Steal Essence"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3115,
+        "name": "Amulet: Freezing Flame",
+        "description": "Teaches the skill Freezing Flame.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1244,
+            "name": "Freezing Flame"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3116,
+        "name": "Amulet: Chant of Fury",
+        "description": "Teaches the skill Chant of Fury.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1251,
+            "name": "Chant of Fury"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3117,
+        "name": "Amulet: Chant of Evasion",
+        "description": "Teaches the skill Chant of Evasion.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1252,
+            "name": "Chant of Evasion"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3118,
+        "name": "Amulet: Chant of Rage",
+        "description": "Teaches the skill Chant of Rage.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1253,
+            "name": "Chant of Rage"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3429,
+        "name": "Spellbook: Greater Heal",
+        "description": "Teaches the skill Greater Heal.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1217,
+            "name": "Greater Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3430,
+        "name": "Spellbook: Greater Battle Heal",
+        "description": "Teaches the skill Greater Battle Heal.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1218,
+            "name": "Greater Battle Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3431,
+        "name": "Spellbook: Greater Group Heal",
+        "description": "Teaches the skill Greater Group Heal.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1219,
+            "name": "Greater Group Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3432,
+        "name": "Spellbook: Remedy",
+        "description": "Teaches the skill Remedy.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 44,
+            "name": "Remedy"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3940,
+        "name": "Blueprint: Summon Siege Golem",
+        "description": "Teaches the skill Summon Siege Golem.",
+        "assetPath": "",
+        "price": 4800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 13,
+            "name": "Summon Siege Golem"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3941,
+        "name": "Spellbook: Mass Resurrection",
+        "description": "Teaches the skill Mass Resurrection.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1254,
+            "name": "Mass Resurrection"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3943,
+        "name": "Amulet: Pa'agrio's Heart",
+        "description": "Teaches the skill The Heart of Pa'agrio.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1256,
+            "name": "The Heart of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 3944,
+        "name": "Spellbook: Decrease Weight",
+        "description": "Teaches the skill Decrease Weight.",
+        "assetPath": "",
+        "price": 2450,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1257,
+            "name": "Decrease Weight"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4200,
+        "name": "Spellbook: Restore Life",
+        "description": "Teaches the skill Restore Life.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1258,
+            "name": "Restore Life"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4201,
+        "name": "Spellbook: Resist Shock",
+        "description": "Teaches the skill Resist Shock.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1259,
+            "name": "Resist Shock"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4203,
+        "name": "Spellbook: Life Leech",
+        "description": "Teaches the skill Life Leech.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 289,
+            "name": "Life Leech"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4204,
+        "name": "Amulet: Pa'agrio's Tact",
+        "description": "Teaches the skill The Tact of Pa'agrio.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1260,
+            "name": "The Tact of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4205,
+        "name": "Amulet: Pa'agrio's Rage",
+        "description": "Teaches the skill The Rage of Pa'agrio.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1261,
+            "name": "The Rage of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4206,
+        "name": "Spellbook: Transfer Pain",
+        "description": "Teaches the skill Transfer Pain.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1262,
+            "name": "Transfer Pain"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4207,
+        "name": "Spellbook: Mana Regeneration",
+        "description": "Teaches the skill Mana Regeneration.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1047,
+            "name": "Mana Regeneration"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4208,
+        "name": "Spellbook: Curse Gloom",
+        "description": "Teaches the skill Curse Gloom.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1263,
+            "name": "Curse Gloom"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4906,
+        "name": "Spellbook: Solar Spark",
+        "description": "Teaches the skill Solar Spark.",
+        "assetPath": "",
+        "price": 900,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1264,
+            "name": "Solar Spark"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4907,
+        "name": "Spellbook: Solar Flare",
+        "description": "Teaches the skill Solar Flare.",
+        "assetPath": "",
+        "price": 900,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1265,
+            "name": "Solar Flare"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4908,
+        "name": "Spellbook: Shadow Spark",
+        "description": "Teaches the skill Shadow Spark.",
+        "assetPath": "",
+        "price": 900,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1266,
+            "name": "Shadow Spark"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4909,
+        "name": "Spellbook: Shadow Flare",
+        "description": "Teaches the skill Shadow Flare.",
+        "assetPath": "",
+        "price": 900,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1267,
+            "name": "Shadow Flare"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4910,
+        "name": "Spellbook: Vampiric Rage",
+        "description": "Teaches the skill Vampiric Rage.",
+        "assetPath": "",
+        "price": 1800,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1268,
+            "name": "Vampiric Rage"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4911,
+        "name": "Spellbook: Curse Disease",
+        "description": "Teaches the skill Curse Disease.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1269,
+            "name": "Curse Disease"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4912,
+        "name": "Spellbook: Benediction",
+        "description": "Teaches the skill Benediction.",
+        "assetPath": "",
+        "price": 8200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1271,
+            "name": "Benediction"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4913,
+        "name": "Spellbook: Word of Fear",
+        "description": "Teaches the skill Word of Fear.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1272,
+            "name": "Word of Fear"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4914,
+        "name": "Spellbook: Serenade of Eva",
+        "description": "Teaches the skill Serenade of Eva.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1273,
+            "name": "Serenade of Eva"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4915,
+        "name": "Blueprint: Summon Wild Hog Cannon",
+        "description": "Teaches the skill Summon Wild Hog Cannon.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 299,
+            "name": "Summon Wild Hog Cannon"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4916,
+        "name": "Spellbook: Energy Bolt",
+        "description": "Teaches the skill Energy Bolt.",
+        "assetPath": "",
+        "price": 900,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1274,
+            "name": "Energy Bolt"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4917,
+        "name": "Spellbook: Aura Bolt",
+        "description": "Teaches the skill Aura Bolt.",
+        "assetPath": "",
+        "price": 900,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1275,
+            "name": "Aura Bolt"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4918,
+        "name": "Spellbook: Summon Kai the Cat",
+        "description": "Teaches the skill Summon Kai the Cat.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1276,
+            "name": "Summon Kai the Cat"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4919,
+        "name": "Spellbook: Summon Merrow the Unicorn",
+        "description": "Teaches the skill Summon Merrow the Unicorn.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1277,
+            "name": "Summon Merrow the Unicorn"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4920,
+        "name": "Spellbook: Summon Soulless",
+        "description": "Teaches the skill Summon Soulless.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1278,
+            "name": "Summon Soulless"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4921,
+        "name": "Blueprint: Summon Big Boom",
+        "description": "Teaches the skill Summon Big Boom.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 301,
+            "name": "Summon Big Boom"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4922,
+        "name": "Spellbook: Summon Binding Cubic",
+        "description": "Teaches the skill Summon Binding Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1279,
+            "name": "Summon Binding Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4923,
+        "name": "Spellbook: Summon Aqua Cubic",
+        "description": "Teaches the skill Summon Aqua Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1280,
+            "name": "Summon Aqua Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4924,
+        "name": "Spellbook: Summon Spark Cubic",
+        "description": "Teaches the skill Summon Spark Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1281,
+            "name": "Summon Spark Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4925,
+        "name": "Amulet: Pa'agrio's Haste",
+        "description": "Teaches the skill Pa'agrian Haste.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1282,
+            "name": "Pa'agrian Haste"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4926,
+        "name": "Amulet: Soul Guard",
+        "description": "Teaches the skill Soul Guard.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1283,
+            "name": "Soul Guard"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4927,
+        "name": "Amulet: Chant of Revenge",
+        "description": "Teaches the skill Chant of Revenge.",
+        "assetPath": "",
+        "price": 7700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1284,
+            "name": "Chant of Revenge"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4928,
+        "name": "Spellbook: Seed of Fire",
+        "description": "Teaches the skill Seed of Fire.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1285,
+            "name": "Seed of Fire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4929,
+        "name": "Spellbook: Seed of Water",
+        "description": "Teaches the skill Seed of Water.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1286,
+            "name": "Seed of Water"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4930,
+        "name": "Spellbook: Seed of Wind",
+        "description": "Teaches the skill Seed of Wind.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1287,
+            "name": "Seed of Wind"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4931,
+        "name": "Spellbook: Aura Symphony",
+        "description": "Teaches the skill Aura Symphony.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1288,
+            "name": "Aura Symphony"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4932,
+        "name": "Spellbook: Inferno",
+        "description": "Teaches the skill Inferno.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1289,
+            "name": "Inferno"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4933,
+        "name": "Spellbook: Blizzard",
+        "description": "Teaches the skill Blizzard.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1290,
+            "name": "Blizzard"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 4934,
+        "name": "Spellbook: Demon Wind",
+        "description": "Teaches the skill Demon Wind.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1291,
+            "name": "Demon Wind"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5013,
+        "name": "Spellbook: Elemental Assault",
+        "description": "Teaches the skill Elemental Assault.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1292,
+            "name": "Elemental Assault"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5014,
+        "name": "Spellbook: Elemental Symphony",
+        "description": "Teaches the skill Elemental Symphony.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1293,
+            "name": "Elemental Symphony"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5015,
+        "name": "Spellbook: Elemental Storm",
+        "description": "Teaches the skill Elemental Storm.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1294,
+            "name": "Elemental Storm"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5809,
+        "name": "Spellbook: Aqua Splash",
+        "description": "Teaches the skill Aqua Splash.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1295,
+            "name": "Aqua Splash"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5810,
+        "name": "Spellbook: Rain of Fire",
+        "description": "Teaches the skill Rain of Fire.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1296,
+            "name": "Rain of Fire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5811,
+        "name": "Spellbook: Mass Slow",
+        "description": "Teaches the skill Mass Slow.",
+        "assetPath": "",
+        "price": 7700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1298,
+            "name": "Mass Slow"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5812,
+        "name": "Spellbook: Servitor Empowerment",
+        "description": "Teaches the skill Servitor Empowerment.",
+        "assetPath": "",
+        "price": 5400,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1299,
+            "name": "Servitor Empowerment"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5813,
+        "name": "Spellbook: Servitor Cure",
+        "description": "Teaches the skill Servitor Cure.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1300,
+            "name": "Servitor Cure"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5814,
+        "name": "Spellbook: Servitor Blessing",
+        "description": "Teaches the skill Servitor Blessing.",
+        "assetPath": "",
+        "price": 7700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1301,
+            "name": "Servitor Blessing"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5815,
+        "name": "Spellbook: Wild Magic",
+        "description": "Teaches the skill Wild Magic.",
+        "assetPath": "",
+        "price": 7700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1303,
+            "name": "Wild Magic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 5816,
+        "name": "Spellbook: Advanced Block",
+        "description": "Teaches the skill Advanced Block.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1304,
+            "name": "Advanced Block"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 6350,
+        "name": "Amulet: Pa'agrio's Honor",
+        "description": "Teaches the skill The Honor of Pa'agrio.",
+        "assetPath": "",
+        "price": 8700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1305,
+            "name": "The Honor of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 6351,
+        "name": "Amulet: Ritual of Life",
+        "description": "Teaches the skill Ritual of Life.",
+        "assetPath": "",
+        "price": 8200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1306,
+            "name": "Ritual of Life"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 6352,
+        "name": "Spellbook: Prayer",
+        "description": "Teaches the skill Prayer.",
+        "assetPath": "",
+        "price": 8700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1307,
+            "name": "Prayer"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 6395,
+        "name": "Amulet: Chant of Predator",
+        "description": "Teaches the skill Chant of Predator.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1308,
+            "name": "Chant of Predator"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 6396,
+        "name": "Amulet: Chant of Eagle",
+        "description": "Teaches the skill Chant of Eagle.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1309,
+            "name": "Chant of Eagle"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 6397,
+        "name": "Amulet: Chant of Vampire",
+        "description": "Teaches the skill Chant of Vampire.",
+        "assetPath": "",
+        "price": 3850,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1310,
+            "name": "Chant of Vampire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 6398,
+        "name": "Spellbook: Body of Avatar",
+        "description": "Teaches the skill Body Of Avatar.",
+        "assetPath": "",
+        "price": 4600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1311,
+            "name": "Body Of Avatar"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7638,
+        "name": "Spellbook - Mass Summon Storm Cubic",
+        "description": "Teaches the skill Mass Summon Storm Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1328,
+            "name": "Mass Summon Storm Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7639,
+        "name": "Spellbook - Mass Summon Aqua Cubic",
+        "description": "Teaches the skill Mass Summon Aqua Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1329,
+            "name": "Mass Summon Aqua Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7640,
+        "name": "Spellbook - Mass Summon Phantom Cubic",
+        "description": "Teaches the skill Mass Summon Phantom Cubic.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1330,
+            "name": "Mass Summon Phantom Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7641,
+        "name": "Spellbook - Summon Feline Queen",
+        "description": "Teaches the skill Summon Feline Queen.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1331,
+            "name": "Summon Feline Queen"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7642,
+        "name": "Spellbook - Summon Unicorn Seraphim",
+        "description": "Teaches the skill Summon Unicorn Seraphim.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1332,
+            "name": "Summon Unicorn Seraphim"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7643,
+        "name": "Spellbook - Summon Nightshade",
+        "description": "Teaches the skill Summon Nightshade.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1333,
+            "name": "Summon Nightshade"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7644,
+        "name": "Spellbook - Summon Cursed Man",
+        "description": "Teaches the skill Summon Cursed Man.",
+        "assetPath": "",
+        "price": 3200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1334,
+            "name": "Summon Cursed Man"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7645,
+        "name": "Spellbook - Balance Life",
+        "description": "Teaches the skill Balance Life.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1335,
+            "name": "Balance Life"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7646,
+        "name": "Spellbook - Curse of Doom",
+        "description": "Teaches the skill Curse of Doom.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1336,
+            "name": "Curse of Doom"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7647,
+        "name": "Spellbook - Curse of Abyss",
+        "description": "Teaches the skill Curse of Abyss.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1337,
+            "name": "Curse of Abyss"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7648,
+        "name": "Spellbook - Arcane Chaos",
+        "description": "Teaches the skill Arcane Chaos.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1338,
+            "name": "Arcane Chaos"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7649,
+        "name": "Spellbook - Fire Vortex",
+        "description": "Teaches the skill Fire Vortex.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1339,
+            "name": "Fire Vortex"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7650,
+        "name": "Spellbook - Ice Vortex",
+        "description": "Teaches the skill Ice Vortex.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1340,
+            "name": "Ice Vortex"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7651,
+        "name": "Spellbook - Wind Vortex",
+        "description": "Teaches the skill Wind Vortex.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1341,
+            "name": "Wind Vortex"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7652,
+        "name": "Spellbook - Light Vortex",
+        "description": "Teaches the skill Light Vortex.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1342,
+            "name": "Light Vortex"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7653,
+        "name": "Spellbook - Dark Vortex",
+        "description": "Teaches the skill Dark Vortex.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1343,
+            "name": "Dark Vortex"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7654,
+        "name": "Spellbook - Mass Warrior Bane",
+        "description": "Teaches the skill Mass Warrior Bane.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1344,
+            "name": "Mass Warrior Bane"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7655,
+        "name": "Spellbook - Mass Mage Bane",
+        "description": "Teaches the skill Mass Mage Bane.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1345,
+            "name": "Mass Mage Bane"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7656,
+        "name": "Spellbook - Warrior Servitor",
+        "description": "Teaches the skill Warrior Servitor.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1346,
+            "name": "Warrior Servitor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7657,
+        "name": "Spellbook - Wizard Servitor",
+        "description": "Teaches the skill Wizard Servitor.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1347,
+            "name": "Wizard Servitor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7658,
+        "name": "Spellbook - Assassin Servitor",
+        "description": "Teaches the skill Assassin Servitor.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1348,
+            "name": "Assassin Servitor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7659,
+        "name": "Spellbook - Final Servitor",
+        "description": "Teaches the skill Final Servitor.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1349,
+            "name": "Final Servitor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7660,
+        "name": "Spellbook - Warrior Bane",
+        "description": "Teaches the skill Warrior Bane.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1350,
+            "name": "Warrior Bane"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7661,
+        "name": "Spellbook - Mage Bane",
+        "description": "Teaches the skill Mage Bane.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1351,
+            "name": "Mage Bane"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7662,
+        "name": "Spellbook - Elemental Protection",
+        "description": "Teaches the skill Elemental Protection.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1352,
+            "name": "Elemental Protection"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7663,
+        "name": "Spellbook - Divine Protection",
+        "description": "Teaches the skill Divine Protection.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1353,
+            "name": "Divine Protection"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7664,
+        "name": "Spellbook - Arcane Protection",
+        "description": "Teaches the skill Arcane Protection.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1354,
+            "name": "Arcane Protection"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7665,
+        "name": "Spellbook - Prophecy of Water",
+        "description": "Teaches the skill Prophecy of Water.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1355,
+            "name": "Prophecy of Water"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7666,
+        "name": "Spellbook - Prophecy of Fire",
+        "description": "Teaches the skill Prophecy of Fire.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1356,
+            "name": "Prophecy of Fire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7667,
+        "name": "Spellbook - Prophecy of Wind",
+        "description": "Teaches the skill Prophecy of Wind.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1357,
+            "name": "Prophecy of Wind"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7668,
+        "name": "Spellbook - Block Shield",
+        "description": "Teaches the skill Block Shield.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1358,
+            "name": "Block Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7669,
+        "name": "Spellbook - Block Wind Walk",
+        "description": "Teaches the skill Block Wind Walk.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1359,
+            "name": "Block Wind Walk"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7670,
+        "name": "Spellbook - Mass Block Shield",
+        "description": "Teaches the skill Mass Block Shield.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1360,
+            "name": "Mass Block Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7671,
+        "name": "Spellbook - Mass Block Wind Walk",
+        "description": "Teaches the skill Mass Block Wind Walk.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1361,
+            "name": "Mass Block Wind Walk"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7672,
+        "name": "Amulet - Chant of Spirit",
+        "description": "Teaches the skill Chant of Spirit.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1362,
+            "name": "Chant of Spirit"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7673,
+        "name": "Amulet - Chant of Victory",
+        "description": "Teaches the skill Chant of Victory.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1363,
+            "name": "Chant of Victory"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7674,
+        "name": "Amulet - Pa'agrio's Eye",
+        "description": "Teaches the skill The Eye of Pa'agrio.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1364,
+            "name": "The Eye of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7675,
+        "name": "Amulet - Pa'agrio's Soul",
+        "description": "Teaches the skill The Soul of Pa'agrio.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1365,
+            "name": "The Soul of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7676,
+        "name": "Amulet - Seal of Despair",
+        "description": "Teaches the skill Seal of Despair.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1366,
+            "name": "Seal of Despair"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 7835,
+        "name": "Amulet: Seal of Disease",
+        "description": "Teaches the skill Seal of Disease.",
+        "assetPath": "",
+        "price": 11600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1367,
+            "name": "Seal of Disease"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8380,
+        "name": "Spellbook: Betray",
+        "description": "Teaches the skill Betray.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1380,
+            "name": "Betray"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8381,
+        "name": "Spellbook: Mass Curse Fear",
+        "description": "Teaches the skill Mass Fear.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1381,
+            "name": "Mass Fear"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8382,
+        "name": "Spellbook: Mass Curse Gloom",
+        "description": "Teaches the skill Mass Gloom.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1382,
+            "name": "Mass Gloom"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8383,
+        "name": "Spellbook: Mass Surrender to Fire",
+        "description": "Teaches the skill Mass Surrender to Fire.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1383,
+            "name": "Mass Surrender to Fire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8384,
+        "name": "Spellbook: Mass Surrender to Water",
+        "description": "Teaches the skill Mass Surrender to Water.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1384,
+            "name": "Mass Surrender to Water"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8385,
+        "name": "Spellbook: Mass Surrender to Wind",
+        "description": "Teaches the skill Mass Surrender to Wind.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1385,
+            "name": "Mass Surrender to Wind"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8386,
+        "name": "Spellbook - Arcane Disruption",
+        "description": "Teaches the skill Arcane Distruption.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1386,
+            "name": "Arcane Distruption"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8387,
+        "name": "Spellbook - Summon Cursed Bones",
+        "description": "Teaches the skill Summon Cursed Bones.",
+        "assetPath": "",
+        "price": 7200,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1387,
+            "name": "Summon Cursed Bones"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8388,
+        "name": "Spellbook: Greater Might",
+        "description": "Teaches the skill Greater Might.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1388,
+            "name": "Greater Might"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8389,
+        "name": "Spellbook: Greater Shield",
+        "description": "Teaches the skill Greater Shield.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1389,
+            "name": "Greater Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8390,
+        "name": "Amulet: War Chant",
+        "description": "Teaches the skill War Chant.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1390,
+            "name": "War Chant"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8391,
+        "name": "Amulet: Earth Chant",
+        "description": "Teaches the skill Earth Chant.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1391,
+            "name": "Earth Chant"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8392,
+        "name": "Spellbook: Holy Resistance",
+        "description": "Teaches the skill Holy Resistance.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1392,
+            "name": "Holy Resistance"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8393,
+        "name": "Spellbook: Unholy Resistance",
+        "description": "Teaches the skill Unholy Resistance.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1393,
+            "name": "Unholy Resistance"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8394,
+        "name": "Spellbook: Trance",
+        "description": "Teaches the skill Trance.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1394,
+            "name": "Trance"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8395,
+        "name": "Spellbook: Erase",
+        "description": "Teaches the skill Erase.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1395,
+            "name": "Erase"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8396,
+        "name": "Spellbook: Magical Backfire",
+        "description": "Teaches the skill Magical Backfire.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1396,
+            "name": "Magical Backfire"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8397,
+        "name": "Spellbook: Clarity",
+        "description": "Teaches the skill Clarity.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1397,
+            "name": "Clarity"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8398,
+        "name": "Spellbook: Mana Burn",
+        "description": "Teaches the skill Mana Burn.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1398,
+            "name": "Mana Burn"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8399,
+        "name": "Spellbook: Mana Storm",
+        "description": "Teaches the skill Mana Storm.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1399,
+            "name": "Mana Storm"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8400,
+        "name": "Spellbook: Turn Undead",
+        "description": "Teaches the skill Turn Undead.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1400,
+            "name": "Turn Undead"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8401,
+        "name": "Spellbook: Major Heal",
+        "description": "Teaches the skill Major Heal.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1401,
+            "name": "Major Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8402,
+        "name": "Spellbook: Major Group Heal",
+        "description": "Teaches the skill Major Group Heal.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1402,
+            "name": "Major Group Heal"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8616,
+        "name": "Spellbook: Summon Friend",
+        "description": "Teaches the skill Summon Friend.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1403,
+            "name": "Summon Friend"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8617,
+        "name": "Spellbook: Word of Invitation",
+        "description": "Teaches the skill Word of Invitation.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1404,
+            "name": "Word of Invitation"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8877,
+        "name": "Spellbook: Soul of the Phoenix",
+        "description": "Teaches the skill Soul of the Phoenix.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 438,
+            "name": "Soul of the Phoenix"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8878,
+        "name": "Spellbook: Summon Feline King",
+        "description": "Teaches the skill Summon Feline King.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1406,
+            "name": "Summon Feline King"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8879,
+        "name": "Spellbook: Summon Magnus the Unicorn",
+        "description": "Teaches the skill Summon Magnus the Unicorn.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1407,
+            "name": "Summon Magnus the Unicorn"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8880,
+        "name": "Spellbook: Summon Spectral Knight",
+        "description": "Teaches the skill Summon Spectral Lord.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1408,
+            "name": "Summon Spectral Lord"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8881,
+        "name": "Spellbook: Cleanse",
+        "description": "Teaches the skill Cleanse.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1409,
+            "name": "Cleanse"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8882,
+        "name": "Spellbook: Salvation",
+        "description": "Teaches the skill Salvation.",
+        "assetPath": "",
+        "price": 110000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1410,
+            "name": "Salvation"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8883,
+        "name": "Spellbook: Mystic Immunity",
+        "description": "Teaches the skill Mystic Immunity.",
+        "assetPath": "",
+        "price": 110000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1411,
+            "name": "Mystic Immunity"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8884,
+        "name": "Spellbook: Spell Turning",
+        "description": "Teaches the skill Spell Turning.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1412,
+            "name": "Spell Turning"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8885,
+        "name": "Amulet: Magnus' Chant",
+        "description": "Teaches the skill Magnus' Chant.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1413,
+            "name": "Magnus' Chant"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8886,
+        "name": "Amulet: Victories of Pa'agrio",
+        "description": "Teaches the skill Victories of Pa'agrio.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1414,
+            "name": "Victories of Pa'agrio"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8887,
+        "name": "Amulet: Pa'agrio's Emblem",
+        "description": "Teaches the skill Pa'agrio's Emblem.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1415,
+            "name": "Pa'agrio's Emblem"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8888,
+        "name": "Amulet: Pa'agrio's Fist",
+        "description": "Teaches the skill Pa'agrio's Fist.",
+        "assetPath": "",
+        "price": 110000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1416,
+            "name": "Pa'agrio's Fist"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8889,
+        "name": "Amulet: Gate Chant",
+        "description": "Teaches the skill Gate Chant.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1429,
+            "name": "Gate Chant"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8890,
+        "name": "Spellbook: Summon Attractive Cubic",
+        "description": "Teaches the skill Summon Attractive Cubic.",
+        "assetPath": "",
+        "price": 7700,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 449,
+            "name": "Summon Attractive Cubic"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8891,
+        "name": "Spellbook: Aura Flash",
+        "description": "Teaches the skill Aura Flash.",
+        "assetPath": "",
+        "price": 6750,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1417,
+            "name": "Aura Flash"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8892,
+        "name": "Ancient Tactical Manual: Symbol of Defense",
+        "description": "Teaches the skill Symbol of Defense.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 454,
+            "name": "Symbol of Defense"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8893,
+        "name": "Ancient Tactical Manual: Symbol of Noise",
+        "description": "Teaches the skill Symbol of Noise.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 455,
+            "name": "Symbol of Noise"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8894,
+        "name": "Ancient Tactical Manual: Symbol of Resistance",
+        "description": "Teaches the skill Symbol of Resistance.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 456,
+            "name": "Symbol of Resistance"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8895,
+        "name": "Ancient Tactical Manual: Symbol of Honor",
+        "description": "Teaches the skill Symbol of Honor.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 457,
+            "name": "Symbol of Honor"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8896,
+        "name": "Ancient Tactical Manual: Symbol of Energy",
+        "description": "Teaches the skill Symbol of Energy.",
+        "assetPath": "",
+        "price": 120000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 458,
+            "name": "Symbol of Energy"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8897,
+        "name": "Ancient Tactical Manual: Symbol of the Sniper",
+        "description": "Teaches the skill Symbol of the Sniper.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 459,
+            "name": "Symbol of the Sniper"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8898,
+        "name": "Ancient Tactical Manual: Symbol of the Assassin",
+        "description": "Teaches the skill Symbol of the Assassin.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 460,
+            "name": "Symbol of the Assassin"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8899,
+        "name": "Ancient Spellbook: Volcano",
+        "description": "Teaches the skill Volcano.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1419,
+            "name": "Volcano"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8900,
+        "name": "Ancient Spellbook: Cyclone",
+        "description": "Teaches the skill Cyclone.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1420,
+            "name": "Cyclone"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8901,
+        "name": "Ancient Spellbook: Raging Waves",
+        "description": "Teaches the skill Raging Waves.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1421,
+            "name": "Raging Waves"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8902,
+        "name": "Ancient Spellbook: Day of Doom",
+        "description": "Teaches the skill Day of Doom.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1422,
+            "name": "Day of Doom"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8903,
+        "name": "Ancient Spellbook: Gehenna",
+        "description": "Teaches the skill Gehenna.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1423,
+            "name": "Gehenna"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8904,
+        "name": "Ancient Spellbook: Anti-Summoning Field",
+        "description": "Teaches the skill Anti-Summoning Field.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1424,
+            "name": "Anti-Summoning Field"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8905,
+        "name": "Ancient Spellbook: Purification Field",
+        "description": "Teaches the skill Purification Field.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1425,
+            "name": "Purification Field"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8906,
+        "name": "Ancient Spellbook: Miracle",
+        "description": "Teaches the skill Miracle.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1426,
+            "name": "Miracle"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8907,
+        "name": "Ancient Spellbook: Flames of Invincibility",
+        "description": "Teaches the skill Flames of Invincibility.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1427,
+            "name": "Flames of Invincibility"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8908,
+        "name": "Ancient Spellbook: Mass Recharge",
+        "description": "Teaches the skill Mass Recharge.",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1428,
+            "name": "Mass Recharge"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8909,
+        "name": "Blueprint: Summon Swoop Cannon",
+        "description": "Teaches the skill Summon Swoop Cannon.",
+        "assetPath": "",
+        "price": 9600,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 448,
+            "name": "Summon Swoop Cannon"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8945,
+        "name": "Spellbook: Celestial Shield",
+        "description": "Teaches the skill Celestial Shield.",
+        "assetPath": "",
+        "price": 8100,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1418,
+            "name": "Celestial Shield"
+        }
+    },
+    {
+        "type": "Spellbook",
+        "id": 8946,
+        "name": "Spellbook: Invocation",
+        "description": "Teaches the skill Invocation.",
+        "assetPath": "",
+        "price": 6250,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "skill": {
+            "id": 1430,
+            "name": "Invocation"
         }
     }
 ]

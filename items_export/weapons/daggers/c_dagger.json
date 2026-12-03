@@ -1,0 +1,668 @@
+[
+    {
+        "type": "Weapon",
+        "id": 226,
+        "name": "Cursed Dagger",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 227,
+        "name": "Stiletto",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 107,
+        "mAtk": 68,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 228,
+        "name": "Crystal Dagger",
+        "description": "",
+        "assetPath": "",
+        "price": 6130000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 136,
+        "mAtk": 83,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 230,
+        "name": "Wolverine Needle",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 231,
+        "name": "Grace Dagger",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 232,
+        "name": "Dark Elven Dagger",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 233,
+        "name": "Dark Screamer",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 242,
+        "name": "Soulfire Dirk",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 86,
+        "mAtk": 91,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4759,
+        "name": "Cursed Dagger - Critical Bleed",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4760,
+        "name": "Cursed Dagger - Critical Poison",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4761,
+        "name": "Cursed Dagger - Rsk. Haste",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4762,
+        "name": "Dark Elven Dagger - Focus",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4763,
+        "name": "Dark Elven Dagger - Back Blow",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4764,
+        "name": "Dark Elven Dagger - Mortal Strike",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4765,
+        "name": "Stiletto - Critical Bleed",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 107,
+        "mAtk": 68,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4766,
+        "name": "Stiletto - Critical Poison",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 107,
+        "mAtk": 68,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4767,
+        "name": "Stiletto - Mortal Strike",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 107,
+        "mAtk": 68,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4768,
+        "name": "Grace Dagger - Evasion",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4769,
+        "name": "Grace Dagger - Focus",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4770,
+        "name": "Grace Dagger - Back Blow",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4771,
+        "name": "Dark Screamer - Evasion",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4772,
+        "name": "Dark Screamer - Focus",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4773,
+        "name": "Dark Screamer - Critical Bleed",
+        "description": "",
+        "assetPath": "",
+        "price": 4300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4774,
+        "name": "Crystal Dagger - Critical Bleed",
+        "description": "",
+        "assetPath": "",
+        "price": 6130000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 136,
+        "mAtk": 83,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4775,
+        "name": "Crystal Dagger - Critical Poison",
+        "description": "",
+        "assetPath": "",
+        "price": 6130000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 136,
+        "mAtk": 83,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 4776,
+        "name": "Crystal Dagger - Mortal Strike",
+        "description": "",
+        "assetPath": "",
+        "price": 6130000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 136,
+        "mAtk": 83,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 6356,
+        "name": "Dark Elven Dagger - Rsk. Haste",
+        "description": "",
+        "assetPath": "",
+        "price": 2290000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 94,
+        "mAtk": 61,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 6357,
+        "name": "Stiletto - Rsk. Haste",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 107,
+        "mAtk": 68,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 6358,
+        "name": "Crystal Dagger - Critical Damage",
+        "description": "",
+        "assetPath": "",
+        "price": 6130000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 136,
+        "mAtk": 83,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 7810,
+        "name": "Soulfire Dirk - Mana Up",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 86,
+        "mAtk": 91,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 7811,
+        "name": "Soulfire Dirk - Magic Hold",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 86,
+        "mAtk": 91,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 7812,
+        "name": "Soulfire Dirk - Magic Silence",
+        "description": "",
+        "assetPath": "",
+        "price": 2870000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 86,
+        "mAtk": 91,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 8833,
+        "name": "Shadow Item: Stiletto",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 107,
+        "mAtk": 68,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 8834,
+        "name": "Shadow Item: Soulfire Dirk",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 86,
+        "mAtk": 91,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 8844,
+        "name": "Shadow Item: Dark Screamer",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 8931,
+        "name": "Shadow Item: Dark Screamer",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    },
+    {
+        "type": "Weapon",
+        "id": 8996,
+        "name": "Shadow Item: Dark Screamer",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pAtk": 122,
+        "mAtk": 76,
+        "baseCritRate": 120,
+        "weaponType": "dagger",
+        "slot": "lHand",
+        "grade": "cgrade"
+    }
+]

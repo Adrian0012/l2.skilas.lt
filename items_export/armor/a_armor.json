@@ -1,0 +1,2941 @@
+[
+    {
+        "type": "Armor",
+        "id": 365,
+        "name": "Dark Crystal Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 4630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 171,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "agrade",
+        "setGroupId": 31
+    },
+    {
+        "type": "Armor",
+        "id": 374,
+        "name": "Armor of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 10300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 293,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 37
+    },
+    {
+        "type": "Armor",
+        "id": 388,
+        "name": "Dark Crystal Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 2890000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 107,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "agrade",
+        "setGroupId": 31
+    },
+    {
+        "type": "Armor",
+        "id": 410,
+        "name": "Unicorn Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 238,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 459,
+        "name": "Dasparion's Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 158,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 502,
+        "name": "Close Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1560000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 64,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 509,
+        "name": "Glorious Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 2040000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 65,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 510,
+        "name": "Red Flame Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 71,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 512,
+        "name": "Dark Crystal Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade",
+        "setGroupId": 33
+    },
+    {
+        "type": "Armor",
+        "id": 515,
+        "name": "Elven Vagian Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 2040000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 65,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 516,
+        "name": "Dark Vagian Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 71,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 518,
+        "name": "Hell Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 71,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 520,
+        "name": "Masterpiece Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 71,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 547,
+        "name": "Tallum Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade",
+        "setGroupId": 36
+    },
+    {
+        "type": "Armor",
+        "id": 555,
+        "name": "Dragon Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 561,
+        "name": "Red Flame Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 563,
+        "name": "Dark Crystal Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 573,
+        "name": "Gust Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 575,
+        "name": "Boots of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 583,
+        "name": "Majestic Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 589,
+        "name": "Boots of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 592,
+        "name": "Phoenix Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 593,
+        "name": "Cerberus Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 598,
+        "name": "Blood Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 613,
+        "name": "Sand Dragon Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Shield",
+        "id": 641,
+        "name": "Dark Crystal Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 1220000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 243,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "agrade",
+        "setGroupId": 31
+    },
+    {
+        "type": "Armor",
+        "id": 2382,
+        "name": "Tallum Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 278,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 34
+    },
+    {
+        "type": "Armor",
+        "id": 2383,
+        "name": "Majestic Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 10300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 293,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 40
+    },
+    {
+        "type": "Armor",
+        "id": 2385,
+        "name": "Dark Crystal Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 128,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "agrade",
+        "setGroupId": 32
+    },
+    {
+        "type": "Armor",
+        "id": 2389,
+        "name": "Dark Crystal Leggings",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 80,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "agrade",
+        "setGroupId": 32
+    },
+    {
+        "type": "Armor",
+        "id": 2393,
+        "name": "Tallum Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 209,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 35
+    },
+    {
+        "type": "Armor",
+        "id": 2394,
+        "name": "Nightmarish Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 220,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 38
+    },
+    {
+        "type": "Armor",
+        "id": 2395,
+        "name": "Majestic Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 220,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 41
+    },
+    {
+        "type": "Armor",
+        "id": 2400,
+        "name": "Tallum Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 86,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "agrade",
+        "setGroupId": 36
+    },
+    {
+        "type": "Armor",
+        "id": 2405,
+        "name": "Tallum Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 53,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "agrade",
+        "setGroupId": 36
+    },
+    {
+        "type": "Armor",
+        "id": 2407,
+        "name": "Dark Crystal Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 139,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 33
+    },
+    {
+        "type": "Armor",
+        "id": 2408,
+        "name": "Nightmare Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 147,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 39
+    },
+    {
+        "type": "Armor",
+        "id": 2409,
+        "name": "Majestic Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 147,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 42
+    },
+    {
+        "type": "Armor",
+        "id": 2418,
+        "name": "Helm of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 73,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade",
+        "setGroupId": 39
+    },
+    {
+        "type": "Armor",
+        "id": 2419,
+        "name": "Majestic Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 73,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade",
+        "setGroupId": 42
+    },
+    {
+        "type": "Armor",
+        "id": 2440,
+        "name": "Boots of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2441,
+        "name": "Dark Legion Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2442,
+        "name": "Dasparion's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2445,
+        "name": "Dragon Scale Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2469,
+        "name": "Gloves of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2470,
+        "name": "Gloves of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2471,
+        "name": "Dark Legion Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2472,
+        "name": "Dark Crystal Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2474,
+        "name": "Dasparion's Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2478,
+        "name": "Tallum Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2479,
+        "name": "Gauntlets of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2482,
+        "name": "Majestic Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2483,
+        "name": "Gust Bracer",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2484,
+        "name": "Cerberus Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2488,
+        "name": "Phoenix Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 2489,
+        "name": "Gloves of Black Ore",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Shield",
+        "id": 2498,
+        "name": "Shield of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 1850000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 256,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "agrade",
+        "setGroupId": 37
+    },
+    {
+        "type": "Armor",
+        "id": 5287,
+        "name": "Sealed Dark Crystal breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 4630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 171,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5288,
+        "name": "Sealed Dark Crystal Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 2890000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 107,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5289,
+        "name": "Sealed Dark Crystal Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5290,
+        "name": "Sealed Dark Crystal Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5291,
+        "name": "Sealed Dark Crystal Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Shield",
+        "id": 5292,
+        "name": "Sealed Dark Crystal Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 1220000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 243,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5293,
+        "name": "Sealed Tallum Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 6770000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 278,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5294,
+        "name": "Sealed Tallum Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 1740000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5295,
+        "name": "Sealed Tallum Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5296,
+        "name": "Sealed Tallum Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5297,
+        "name": "Sealed Dark Crystal Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 128,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5298,
+        "name": "Sealed Dark Crystal Leggings",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 80,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5299,
+        "name": "Sealed Gloves of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5300,
+        "name": "Sealed Boots of The Underworld",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5301,
+        "name": "Sealed Tallum Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 209,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5302,
+        "name": "Sealed Gust Bracer",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5303,
+        "name": "Sealed Gust Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5304,
+        "name": "Sealed Tallum Tunic",
+        "description": "",
+        "assetPath": "",
+        "price": 3470000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 86,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "chest",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5305,
+        "name": "Sealed Tallum Stockings",
+        "description": "",
+        "assetPath": "",
+        "price": 2170000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 53,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "legs",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5306,
+        "name": "Sealed Gloves of Black Ore",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5307,
+        "name": "Sealed Red Flame Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5308,
+        "name": "Sealed Dark Crystal Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 5080000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 139,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5309,
+        "name": "Sealed Phoenix Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5310,
+        "name": "Sealed Phoenix Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1070000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 45,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5311,
+        "name": "Sealed Armor of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 10300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 293,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5312,
+        "name": "Sealed Helm of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 73,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5313,
+        "name": "Sealed Gauntlets of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5314,
+        "name": "Sealed Boots of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Shield",
+        "id": 5315,
+        "name": "Sealed Shield of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 1850000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 256,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5316,
+        "name": "Sealed Majestic Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 10300000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 293,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5317,
+        "name": "Sealed Majestic Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 2640000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 73,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5318,
+        "name": "Sealed Majestic Gauntlets",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5319,
+        "name": "Sealed Majestic Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5320,
+        "name": "Sealed Leather Armor of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 220,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5321,
+        "name": "Sealed Dark Legion Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5322,
+        "name": "Sealed Dark Legion Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5323,
+        "name": "Sealed Majestic Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 220,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5324,
+        "name": "Sealed Gloves of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5325,
+        "name": "Sealed Boots of Phantom",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5326,
+        "name": "Sealed Nightmare Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 147,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5327,
+        "name": "Sealed Cerberus Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5328,
+        "name": "Sealed Cerberus Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5329,
+        "name": "Sealed Majestic Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 7730000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 147,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5330,
+        "name": "Sealed Dasparion's Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5331,
+        "name": "Sealed Dasparion's Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 1630000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 48,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 5765,
+        "name": "Dark Crystal Gloves - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 31
+    },
+    {
+        "type": "Armor",
+        "id": 5766,
+        "name": "Dark Crystal Gloves - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 32
+    },
+    {
+        "type": "Armor",
+        "id": 5767,
+        "name": "Dark Crystal Gloves - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 33
+    },
+    {
+        "type": "Armor",
+        "id": 5768,
+        "name": "Tallum Gloves - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 34
+    },
+    {
+        "type": "Armor",
+        "id": 5769,
+        "name": "Tallum Gloves - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 35
+    },
+    {
+        "type": "Armor",
+        "id": 5770,
+        "name": "Tallum Gloves - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 36
+    },
+    {
+        "type": "Armor",
+        "id": 5771,
+        "name": "Gauntlets of Nightmare - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 37
+    },
+    {
+        "type": "Armor",
+        "id": 5772,
+        "name": "Gauntlets of Nightmare - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 38
+    },
+    {
+        "type": "Armor",
+        "id": 5773,
+        "name": "Gauntlets of Nightmare - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 39
+    },
+    {
+        "type": "Armor",
+        "id": 5774,
+        "name": "Majestic Gauntlets - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 40
+    },
+    {
+        "type": "Armor",
+        "id": 5775,
+        "name": "Majestic Gauntlets - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 41
+    },
+    {
+        "type": "Armor",
+        "id": 5776,
+        "name": "Majestic Gauntlets - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 42
+    },
+    {
+        "type": "Armor",
+        "id": 5777,
+        "name": "Dark Crystal Boots - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 31
+    },
+    {
+        "type": "Armor",
+        "id": 5778,
+        "name": "Dark Crystal Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 32
+    },
+    {
+        "type": "Armor",
+        "id": 5779,
+        "name": "Dark Crystal Boots - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 33
+    },
+    {
+        "type": "Armor",
+        "id": 5780,
+        "name": "Tallum Boots - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 34
+    },
+    {
+        "type": "Armor",
+        "id": 5781,
+        "name": "Tallum Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 35
+    },
+    {
+        "type": "Armor",
+        "id": 5782,
+        "name": "Tallum Boots - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1160000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 36
+    },
+    {
+        "type": "Armor",
+        "id": 5783,
+        "name": "Boots of Nightmare - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 37
+    },
+    {
+        "type": "Armor",
+        "id": 5784,
+        "name": "Boots of Nightmare - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 38
+    },
+    {
+        "type": "Armor",
+        "id": 5785,
+        "name": "Boots of Nightmare - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 39
+    },
+    {
+        "type": "Armor",
+        "id": 5786,
+        "name": "Majestic Boots - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 40
+    },
+    {
+        "type": "Armor",
+        "id": 5787,
+        "name": "Majestic Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 41
+    },
+    {
+        "type": "Armor",
+        "id": 5788,
+        "name": "Majestic Boots - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 1760000,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 42
+    },
+    {
+        "type": "Armor",
+        "id": 7860,
+        "name": "Apella Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade",
+        "setGroupId": 51
+    },
+    {
+        "type": "Armor",
+        "id": 7861,
+        "name": "Apella Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 278,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 49
+    },
+    {
+        "type": "Armor",
+        "id": 7862,
+        "name": "Apella Gauntlet - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 49
+    },
+    {
+        "type": "Armor",
+        "id": 7863,
+        "name": "Apella Solleret - Heavy Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 49
+    },
+    {
+        "type": "Armor",
+        "id": 7864,
+        "name": "Apella Brigandine",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 209,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 50
+    },
+    {
+        "type": "Armor",
+        "id": 7865,
+        "name": "Apella Leather Gloves - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 50
+    },
+    {
+        "type": "Armor",
+        "id": 7866,
+        "name": "Apella Boots - Light Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 50
+    },
+    {
+        "type": "Armor",
+        "id": 7867,
+        "name": "Apella Doublet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 139,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade",
+        "setGroupId": 51
+    },
+    {
+        "type": "Armor",
+        "id": 7868,
+        "name": "Apella Silk Gloves - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade",
+        "setGroupId": 51
+    },
+    {
+        "type": "Armor",
+        "id": 7869,
+        "name": "Apella Sandals - Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade",
+        "setGroupId": 51
+    },
+    {
+        "type": "Armor",
+        "id": 7870,
+        "name": "Sealed Apella Helm",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7871,
+        "name": "Sealed Apella Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 278,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7872,
+        "name": "Sealed Apella Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7873,
+        "name": "Sealed Apella Solleret",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7874,
+        "name": "Sealed Apella Brigandine",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 209,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7875,
+        "name": "Sealed Apella Leather Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7876,
+        "name": "Sealed Apella Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7877,
+        "name": "Sealed Apella Doublet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 139,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7878,
+        "name": "Sealed Apella Silk Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 7879,
+        "name": "Sealed Apella Sandals",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9081,
+        "name": "Shadow Item: Dark Crystal Breastplate",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 171,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "chest",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9082,
+        "name": "Shadow Item: Dark Crystal Gaiters",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 107,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "legs",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9083,
+        "name": "Shadow Item: Dark Crystal Helmet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 69,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Shield",
+        "id": 9084,
+        "name": "Shadow Item: Dark Crystal Shield",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 243,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9085,
+        "name": "Shadow Item: Dark Crystal Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9086,
+        "name": "Shadow Item: Dark Crystal Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9087,
+        "name": "Shadow Item: Dark Crystal Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 128,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "chest",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9088,
+        "name": "Shadow Item: Dark Crystal Leggings",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 80,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "legs",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9089,
+        "name": "Shadow Item: Dark Crystal Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9090,
+        "name": "Shadow Item: Dark Crystal Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9091,
+        "name": "Shadow Item: Dark Crystal Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 139,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9092,
+        "name": "Shadow Item: Dark Crystal Gloves",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9093,
+        "name": "Shadow Item: Dark Crystal Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 46,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9094,
+        "name": "Shadow Item: Majestic Plate Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 293,
+        "mDef": 0,
+        "armorType": "heavy",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9095,
+        "name": "Shadow Item: Majestic Circlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 73,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "head",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9096,
+        "name": "Shadow Item: Majestic Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9097,
+        "name": "Shadow Item: Majestic Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9098,
+        "name": "Shadow Item: Majestic Leather Armor",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 220,
+        "mDef": 0,
+        "armorType": "light",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9099,
+        "name": "Shadow Item: Majestic Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9100,
+        "name": "Shadow Item: Majestic Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9101,
+        "name": "Shadow Item: Majestic Robe",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 147,
+        "mDef": 0,
+        "armorType": "magic",
+        "slot": "fullArmor",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9102,
+        "name": "Shadow Item: Majestic Gauntlet",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "gloves",
+        "grade": "agrade"
+    },
+    {
+        "type": "Armor",
+        "id": 9103,
+        "name": "Shadow Item: Majestic Boots",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 49,
+        "mDef": 0,
+        "armorType": "none",
+        "slot": "feet",
+        "grade": "agrade"
+    },
+    {
+        "type": "Shield",
+        "id": 9129,
+        "name": "Shadow Item: Shield of Nightmare",
+        "description": "",
+        "assetPath": "",
+        "price": 0,
+        "element": {
+            "element": "none",
+            "value": 0
+        },
+        "pDef": 256,
+        "blockRate": 20,
+        "slot": "rHand",
+        "grade": "agrade"
+    }
+]
