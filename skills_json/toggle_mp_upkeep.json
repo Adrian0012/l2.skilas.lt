@@ -1,0 +1,720 @@
+[
+    {
+        "id": 196,
+        "name": "Holy Blade",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            8
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "0100-0199.xml"
+    },
+    {
+        "id": 197,
+        "name": "Holy Armor",
+        "levels": 2,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            7,
+            9
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0,
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "0100-0199.xml"
+    },
+    {
+        "id": 221,
+        "name": "Silent Move",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            7
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "SilentMove",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "15",
+                "upkeep": [
+                    15
+                ]
+            }
+        ],
+        "sourceXml": "0200-0299.xml"
+    },
+    {
+        "id": 222,
+        "name": "Fist Fury",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            8
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "DamOverTime",
+                "upkeepType": "hp",
+                "time": null,
+                "rawVal": "13",
+                "upkeep": [
+                    13
+                ]
+            }
+        ],
+        "sourceXml": "0200-0299.xml"
+    },
+    {
+        "id": 226,
+        "name": "Relax",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            2
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "Relax",
+                "upkeepType": "mp",
+                "time": 2,
+                "rawVal": "2",
+                "upkeep": [
+                    2
+                ]
+            }
+        ],
+        "sourceXml": "0200-0299.xml"
+    },
+    {
+        "id": 256,
+        "name": "Accuracy",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            1
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 5,
+                "rawVal": "4.8",
+                "upkeep": [
+                    4.8
+                ]
+            }
+        ],
+        "sourceXml": "0200-0299.xml"
+    },
+    {
+        "id": 288,
+        "name": "Guard Stance",
+        "levels": 4,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            8,
+            10,
+            12,
+            13
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 5,
+                "rawVal": "#val",
+                "upkeep": [
+                    43,
+                    52,
+                    62,
+                    70
+                ]
+            }
+        ],
+        "sourceXml": "0200-0299.xml"
+    },
+    {
+        "id": 296,
+        "name": "Chameleon Rest",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            9
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ChameleonRest",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "6",
+                "upkeep": [
+                    6
+                ]
+            }
+        ],
+        "sourceXml": "0200-0299.xml"
+    },
+    {
+        "id": 312,
+        "name": "Vicious Stance",
+        "levels": 20,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 5,
+                "rawVal": "#val",
+                "upkeep": [
+                    8,
+                    9.6,
+                    11.2,
+                    12.8,
+                    14.4,
+                    16,
+                    17.2,
+                    18.4,
+                    19.6,
+                    20.8,
+                    22,
+                    23.2,
+                    24,
+                    24.8,
+                    25.6,
+                    26.4,
+                    27.2,
+                    28,
+                    28.8,
+                    29.6
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 318,
+        "name": "Aegis Stance",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 2,
+                "rawVal": "9",
+                "upkeep": [
+                    9
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 322,
+        "name": "Shield Fortress",
+        "levels": 6,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 5,
+                "rawVal": "#val",
+                "upkeep": [
+                    25.6,
+                    26.4,
+                    27.2,
+                    28,
+                    28.8,
+                    29.6
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 334,
+        "name": "Focus Skill Mastery",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            36
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 5,
+                "rawVal": "36",
+                "upkeep": [
+                    36
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 335,
+        "name": "Fortitude",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            35
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "35",
+                "upkeep": [
+                    35
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 336,
+        "name": "Arcane Wisdom",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            36
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "DamOverTime",
+                "upkeepType": "hp",
+                "time": 3,
+                "rawVal": "150",
+                "upkeep": [
+                    150
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 337,
+        "name": "Arcane Power",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            36
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "DamOverTime",
+                "upkeepType": "hp",
+                "time": 3,
+                "rawVal": "150",
+                "upkeep": [
+                    150
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 338,
+        "name": "Arcane Agility",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            36
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "DamOverTime",
+                "upkeepType": "hp",
+                "time": 3,
+                "rawVal": "150",
+                "upkeep": [
+                    150
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 339,
+        "name": "Parry Stance",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            36
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "36",
+                "upkeep": [
+                    36
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 340,
+        "name": "Riposte Stance",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            35
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "35",
+                "upkeep": [
+                    35
+                ]
+            }
+        ],
+        "sourceXml": "0300-0399.xml"
+    },
+    {
+        "id": 422,
+        "name": "Polearm Accuracy",
+        "levels": 3,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [
+            11,
+            13,
+            14
+        ],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 2,
+                "rawVal": "#mpConsume",
+                "upkeep": [
+                    11,
+                    13,
+                    14
+                ]
+            }
+        ],
+        "sourceXml": "0400-0499.xml"
+    },
+    {
+        "id": 424,
+        "name": "War Frenzy",
+        "levels": 3,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "#mpConsume",
+                "upkeep": [
+                    13,
+                    14,
+                    15
+                ]
+            }
+        ],
+        "sourceXml": "0400-0499.xml"
+    },
+    {
+        "id": 1001,
+        "name": "Soul Cry",
+        "levels": 10,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "#mdot",
+                "upkeep": [
+                    3,
+                    6,
+                    9,
+                    12,
+                    15,
+                    18,
+                    21,
+                    24,
+                    27,
+                    30
+                ]
+            }
+        ],
+        "sourceXml": "1000-1099.xml"
+    },
+    {
+        "id": 1262,
+        "name": "Transfer Pain",
+        "levels": 5,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0.2",
+                "upkeep": [
+                    0.2,
+                    0.2,
+                    0.2,
+                    0.2,
+                    0.2
+                ]
+            }
+        ],
+        "sourceXml": "1200-1299.xml"
+    },
+    {
+        "id": 1283,
+        "name": "Soul Guard",
+        "levels": 13,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "#mdot",
+                "upkeep": [
+                    15,
+                    18,
+                    18,
+                    21,
+                    24,
+                    24,
+                    24,
+                    24,
+                    27,
+                    27,
+                    27,
+                    30,
+                    30
+                ]
+            }
+        ],
+        "sourceXml": "1200-1299.xml"
+    },
+    {
+        "id": 4517,
+        "name": "Quest - BOSS Defend",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "4500-4599.xml"
+    },
+    {
+        "id": 4518,
+        "name": "Quest - BOSS Rampage",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "4500-4599.xml"
+    },
+    {
+        "id": 4519,
+        "name": "Quest - BOSS Defend",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "4500-4599.xml"
+    },
+    {
+        "id": 4520,
+        "name": "Quest - BOSS Rampage",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "4500-4599.xml"
+    },
+    {
+        "id": 4525,
+        "name": "Quest - BOSS Defend",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "4500-4599.xml"
+    },
+    {
+        "id": 4532,
+        "name": "Quest - BOSS Reflect",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "4500-4599.xml"
+    },
+    {
+        "id": 4545,
+        "name": "Quest - BOSS Reflect",
+        "levels": 1,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 3,
+                "rawVal": "0",
+                "upkeep": [
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "4500-4599.xml"
+    },
+    {
+        "id": 7029,
+        "name": "Super Haste",
+        "levels": 4,
+        "operateType": "OP_TOGGLE",
+        "skillType": "CONT",
+        "mpConsume": [],
+        "upkeepEffects": [
+            {
+                "effectName": "ManaDamOverTime",
+                "upkeepType": "mp",
+                "time": 10,
+                "rawVal": "0",
+                "upkeep": [
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ],
+        "sourceXml": "7000-7099.xml"
+    }
+]
